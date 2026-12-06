@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0] - 2026-12-06
+
+### Changed
+- Port Disk View from Crystal (preserved on the `legacy-cr` branch at `0.1.7`) to C# (.NET 10) using the latest Gir.Core GTK4 and libadwaita bindings (`GirCore.Adw-1`), preserving full parity for drive/partition discovery, UDisks2 mount/unmount, preferences, CLI text/JSON reports, in-app updater, and all 44 gettext translations.
+- Replace external `curl`/`wget`/`python3` updater fallbacks with native `.NET HttpClient` and built-in `SHA256` verification.
+- Update repository URLs to `magynhard/disk-view` and port offline AppImage, Flatpak (`x86_64` & `aarch64`), and CI packaging to SHA-256-pinned .NET 10 SDK tarballs and NuGet packages.
+
 ## [0.1.7] - 2026-12-03
 
 ### Fixed

@@ -4,14 +4,14 @@
 
 # Disk View
 
-[![GitHub Release](https://img.shields.io/github/v/release/magynhard/disk-view.cr?style=plastic&color=blue&label=GitHub&logo=github)](https://github.com/magynhard/disk-view.cr/releases)
-[![Crystal](https://img.shields.io/badge/_-Crystal-Sub?style=plastic&color=gray&logo=crystal&logoColor=white)](https://crystal-lang.org/)
+[![GitHub Release](https://img.shields.io/github/v/release/magynhard/disk-view?style=plastic&color=blue&label=GitHub&logo=github)](https://github.com/magynhard/disk-view/releases)
+[![.NET](https://img.shields.io/badge/_-.NET%2010-512BD4?style=plastic&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![GTK](https://img.shields.io/badge/_-GTK4-Sub?style=plastic&color=gray&logo=gtk&logoColor=green)](https://www.gtk.org/)
 [![libadwaita](https://img.shields.io/badge/_-libadwaita-Sub?style=plastic&color=gray&logo=gnome&logoColor=white)](https://gnome.pages.gitlab.gnome.org/libadwaita/)
 [![Linux](https://img.shields.io/badge/_-Linux-Sub?style=plastic&color=gray&logo=linux&logoColor=white)](#requirements)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg?style=plastic&logo=mit)](LICENSE)
 
-A small GTK4/libadwaita application written in Crystal for Linux.
+A small GTK4/libadwaita application written in C# (.NET 10) for Linux.
 The interface follows your system language. Disk usage is displayed using
 native horizontal GTK progress bars.
 
@@ -93,7 +93,7 @@ flatpak install --user --from https://flatpak.magynhard.de/disk-view/de.magynhar
 ### Install standalone packages
 
 Download the Linux x86_64 AppImage or standalone x86_64 / ARM64 Flatpak bundle from
-[GitHub Releases](https://github.com/magynhard/disk-view.cr/releases). All packages
+[GitHub Releases](https://github.com/magynhard/disk-view/releases). All packages
 include all 44 application languages and have separate SHA-256 files.
 
 The AppImage bundles GTK4, libadwaita and the other application libraries. It

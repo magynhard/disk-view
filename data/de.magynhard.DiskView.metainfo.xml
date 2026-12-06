@@ -144,9 +144,9 @@
   </description>
   <launchable type="desktop-id">de.magynhard.DiskView.desktop</launchable>
   <translation type="gettext">de.magynhard.DiskView</translation>
-  <url type="homepage">https://github.com/magynhard/disk-view.cr</url>
-  <url type="bugtracker">https://github.com/magynhard/disk-view.cr/issues</url>
-  <url type="vcs-browser">https://github.com/magynhard/disk-view.cr</url>
+  <url type="homepage">https://github.com/magynhard/disk-view</url>
+  <url type="bugtracker">https://github.com/magynhard/disk-view/issues</url>
+  <url type="vcs-browser">https://github.com/magynhard/disk-view</url>
   <update_contact>disk-view.github.com@mail.magynhard.de</update_contact>
   <categories>
     <category>System</category>
@@ -206,10 +206,59 @@
       <caption xml:lang="bn">ড্রাইভের দল, পার্টিশন ও ফাইল সিস্টেমের ব্যবহার</caption>
       <caption xml:lang="ur">ڈرائیو گروپس، پارٹیشنز اور فائل سسٹم کا استعمال</caption>
       <caption xml:lang="ta">இயக்கிக் குழுக்கள், பகிர்வுகள் மற்றும் கோப்பு முறைமைப் பயன்பாடு</caption>
-      <image>https://raw.githubusercontent.com/magynhard/disk-view.cr/master/doc/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/magynhard/disk-view/master/doc/screenshot.png</image>
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.5.0" date="2026-12-06">
+      <description>
+        <p>Ported Disk View to C# (.NET 10) with Gir.Core GTK4 and libadwaita bindings, preserving drive and partition discovery, UDisks2 mount controls, CLI text/JSON reports, in-app updates, and all 44 translations.</p>
+        <p xml:lang="de">Disk View wurde auf C# (.NET 10) mit Gir.Core GTK4- und libadwaita-Bindings portiert und behält Laufwerks- und Partitionserkennung, UDisks2-Einhängefunktionen, CLI-Text-/JSON-Berichte, In-App-Updates und alle 44 Übersetzungen bei.</p>
+        <p xml:lang="ar">تم نقل Disk View إلى C# (.NET 10) باستخدام ارتباطات Gir.Core لـ GTK4 وlibadwaita مع الحفاظ على اكتشاف الأقراص والأقسام وعناصر تحكم UDisks2 وتقارير CLI النصية وJSON والتحديثات داخل التطبيق وجميع الترجمات الـ44.</p>
+        <p xml:lang="bg">Disk View беше портиран на C# (.NET 10) с Gir.Core GTK4 и libadwaita връзки, като запазва откриването на дискове и дялове, управлението на монтирането чрез UDisks2, CLI текстови/JSON отчети, вградените актуализации и всички 44 превода.</p>
+        <p xml:lang="bn">Gir.Core GTK4 এবং libadwaita বাইন্ডিংসহ Disk View-কে C# (.NET 10)-এ পোর্ট করা হয়েছে, যেখানে ড্রাইভ ও পার্টিশন শনাক্তকরণ, UDisks2 মাউন্ট নিয়ন্ত্রণ, CLI টেক্সট/JSON রিপোর্ট, ইন-অ্যাপ আপডেট এবং সব ৪৪টি অনুবাদ অক্ষুণ্ণ রাখা হয়েছে।</p>
+        <p xml:lang="cs">Disk View byl portován do C# (.NET 10) s vazbami Gir.Core pro GTK4 a libadwaita při zachování rozpoznávání disků a oddílů, připojování přes UDisks2, CLI textových/JSON výpisů, vestavěných aktualizací a všech 44 překladů.</p>
+        <p xml:lang="da">Disk View er blevet porteret til C# (.NET 10) med Gir.Core GTK4- og libadwaita-bindinger og bevarer drev- og partitionsgenkendelse, UDisks2-montering, CLI-tekst-/JSON-rapporter, indbyggede opdateringer og alle 44 oversættelser.</p>
+        <p xml:lang="el">Το Disk View μεταφέρθηκε σε C# (.NET 10) με δεσμεύσεις Gir.Core για GTK4 και libadwaita, διατηρώντας την ανίχνευση δίσκων και κατατμήσεων, τον έλεγχο προσάρτησης UDisks2, τις αναφορές CLI σε κείμενο/JSON, τις ενσωματωμένες ενημερώσεις και όλες τις 44 μεταφράσεις.</p>
+        <p xml:lang="es">Disk View se ha portado a C# (.NET 10) con los enlaces Gir.Core para GTK4 y libadwaita, conservando la detección de unidades y particiones, los controles de montaje UDisks2, los informes CLI en texto/JSON, las actualizaciones integradas y las 44 traducciones.</p>
+        <p xml:lang="et">Disk View on porditud C# (.NET 10) platvormile koos Gir.Core GTK4 ja libadwaita sidumistega, säilitades ketaste ja partitsioonide tuvastuse, UDisks2 haakimise, CLI teksti-/JSON-aruanded, rakendusesisesed uuendused ja kõik 44 tõlget.</p>
+        <p xml:lang="fa">برنامهٔ Disk View به C# (.NET 10) با پیوندهای Gir.Core برای GTK4 و libadwaita منتقل شد و شناسایی دیسک‌ها و افرازها، کنترل‌های سوارسازی UDisks2، گزارش‌های متنی/JSON خط فرمان، به‌روزرسانی درون‌برنامه‌ای و هر ۴۴ ترجمه حفظ شدند.</p>
+        <p xml:lang="fi">Disk View on siirretty C#:lle (.NET 10) Gir.Core GTK4- ja libadwaita-sidoksilla säilyttäen asemien ja osioiden tunnistuksen, UDisks2-liitännän, komentorivin teksti-/JSON-raportit, sovelluksen sisäiset päivitykset ja kaikki 44 käännöstä.</p>
+        <p xml:lang="fr">Disk View a été porté vers C# (.NET 10) avec les liaisons Gir.Core pour GTK4 et libadwaita, en conservant la détection des disques et partitions, le montage via UDisks2, les rapports CLI texte/JSON, les mises à jour intégrées et les 44 traductions.</p>
+        <p xml:lang="ga">Aistríodh Disk View go C# (.NET 10) le ceangail Gir.Core GTK4 agus libadwaita, ag caomhnú braite tiomántán agus deighiltí, rialuithe gléasta UDisks2, tuairiscí téacs/JSON CLI, nuashonruithe san aip agus na 44 aistriúchán go léir.</p>
+        <p xml:lang="he">‏Disk View הוסב ל־C# (.NET 10) עם קישורי Gir.Core ל־GTK4 ול־libadwaita, תוך שמירה על זיהוי כוננים ומחיצות, פקדי עגינה של UDisks2, דוחות טקסט/JSON משורת הפקודה, עדכונים מתוך היישום וכל 44 התרגומים.</p>
+        <p xml:lang="hi">Disk View को Gir.Core GTK4 और libadwaita बाइंडिंग के साथ C# (.NET 10) में पोर्ट किया गया है, जिसमें ड्राइव व विभाजन पहचान, UDisks2 माउंट नियंत्रण, CLI टेक्स्ट/JSON रिपोर्ट, इन-ऐप अपडेट और सभी 44 अनुवाद सुरक्षित हैं।</p>
+        <p xml:lang="hr">Disk View je prenesen na C# (.NET 10) s Gir.Core GTK4 i libadwaita vezanjima, uz očuvanje prepoznavanja diskova i particija, UDisks2 montiranja, CLI tekstualnih/JSON izvješća, ugrađenih ažuriranja i svih 44 prijevoda.</p>
+        <p xml:lang="hu">A Disk View C# (.NET 10) alapokra került Gir.Core GTK4 és libadwaita kötésekkel, megőrizve a meghajtó- és partíciófelismerést, az UDisks2 csatolásvezérlést, a CLI szöveges/JSON jelentéseket, az alkalmazáson belüli frissítéseket és mind a 44 fordítást.</p>
+        <p xml:lang="id">Disk View telah diporting ke C# (.NET 10) dengan binding Gir.Core GTK4 dan libadwaita, mempertahankan deteksi drive dan partisi, kontrol kait UDisks2, laporan CLI teks/JSON, pembaruan dalam aplikasi, dan seluruh 44 terjemahan.</p>
+        <p xml:lang="is">Disk View hefur verið flutt yfir í C# (.NET 10) með Gir.Core GTK4 og libadwaita tengingum, með drif- og disksneiðagreiningu, UDisks2 tengingastýringum, texta-/JSON-skipanalínuskýrslum, uppfærslum í forriti og öllum 44 þýðingum óbreyttum.</p>
+        <p xml:lang="it">Disk View è stato portato su C# (.NET 10) con i binding Gir.Core per GTK4 e libadwaita, mantenendo il rilevamento di unità e partizioni, i controlli di montaggio UDisks2, i report CLI in testo/JSON, gli aggiornamenti integrati e tutte le 44 traduzioni.</p>
+        <p xml:lang="ja">Disk View を Gir.Core GTK4 および libadwaita バインディングを用いた C# (.NET 10) へ移植し、ドライブやパーティション検出、UDisks2 マウント操作、CLI テキスト/JSON レポート、アプリ内更新、全 44 言語の翻訳を維持しました。</p>
+        <p xml:lang="ko">Disk View를 Gir.Core GTK4 및 libadwaita 바인딩을 사용하는 C# (.NET 10)으로 포팅했으며, 드라이브 및 파티션 감지, UDisks2 마운트 제어, CLI 텍스트/JSON 보고서, 앱 내 업데이트 및 44개 번역을 모두 유지했습니다.</p>
+        <p xml:lang="lt">„Disk View“ perkelta į C# (.NET 10) su „Gir.Core“ GTK4 ir „libadwaita“ sąsajomis, išsaugant diskų ir skaidinių aptikimą, „UDisks2“ prijungimo valdymą, CLI teksto/JSON ataskaitas, naujinimus programoje ir visus 44 vertimus.</p>
+        <p xml:lang="lv">Disk View ir pārnests uz C# (.NET 10) ar Gir.Core GTK4 un libadwaita sasaistēm, saglabājot disku un nodalījumu noteikšanu, UDisks2 montēšanas vadību, CLI teksta/JSON pārskatus, atjauninājumus lietotnē un visus 44 tulkojumus.</p>
+        <p xml:lang="ms">Disk View telah dialihkan ke C# (.NET 10) dengan pengikatan Gir.Core GTK4 dan libadwaita, mengekalkan pengesanan pemacu dan sekatan, kawalan lekap UDisks2, laporan CLI teks/JSON, kemas kini dalam aplikasi dan semua 44 terjemahan.</p>
+        <p xml:lang="nb">Disk View er portert til C# (.NET 10) med Gir.Core GTK4- og libadwaita-bindinger, og beholder stasjons- og partisjonsgjenkjenning, UDisks2-montering, CLI tekst-/JSON-rapporter, innebygde oppdateringer og alle 44 oversettelsene.</p>
+        <p xml:lang="nl">Disk View is geport naar C# (.NET 10) met Gir.Core GTK4- en libadwaita-bindings, met behoud van schijf- en partitieherkenning, UDisks2-koppelbediening, CLI tekst-/JSON-rapporten, in-app updates en alle 44 vertalingen.</p>
+        <p xml:lang="pl">Przeniesiono Disk View na C# (.NET 10) z powiązaniami Gir.Core dla GTK4 i libadwaita, zachowując wykrywanie dysków i partycji, montowanie przez UDisks2, raporty CLI w tekście/JSON, wbudowane aktualizacje oraz wszystkie 44 tłumaczenia.</p>
+        <p xml:lang="pt">O Disk View foi portado para C# (.NET 10) com as ligações Gir.Core para GTK4 e libadwaita, mantendo a deteção de unidades e partições, os controlos de montagem UDisks2, os relatórios CLI em texto/JSON, as atualizações integradas e todas as 44 traduções.</p>
+        <p xml:lang="pt_BR">O Disk View foi portado para C# (.NET 10) com bindings Gir.Core para GTK4 e libadwaita, mantendo a detecção de unidades e partições, controles de montagem UDisks2, relatórios CLI em texto/JSON, atualizações no aplicativo e todas as 44 traduções.</p>
+        <p xml:lang="ro">Disk View a fost portat în C# (.NET 10) cu legături Gir.Core pentru GTK4 și libadwaita, păstrând detectarea unităților și partițiilor, controalele de montare UDisks2, rapoartele CLI text/JSON, actualizările integrate și toate cele 44 de traduceri.</p>
+        <p xml:lang="ru">Disk View перенесён на C# (.NET 10) с привязками Gir.Core для GTK4 и libadwaita с сохранением обнаружения накопителей и разделов, монтирования через UDisks2, текстовых и JSON-отчётов CLI, встроенных обновлений и всех 44 переводов.</p>
+        <p xml:lang="sk">Disk View bol portovaný do C# (.NET 10) s väzbami Gir.Core pre GTK4 a libadwaita pri zachovaní rozpoznávania diskov a oddielov, pripájania cez UDisks2, CLI textových/JSON výpisov, vstavaných aktualizácií a všetkých 44 prekladov.</p>
+        <p xml:lang="sr">Disk View је пренесен на C# (.NET 10) са Gir.Core GTK4 и libadwaita везама, уз очување препознавања дискова и партиција, UDisks2 монтирања, CLI текстуалних/JSON извештаја, уграђених ажурирања и свих 44 превода.</p>
+        <p xml:lang="sv">Disk View har porterats till C# (.NET 10) med Gir.Core GTK4- och libadwaita-bindningar och behåller enhets- och partitionsidentifiering, UDisks2-montering, CLI text-/JSON-rapporter, inbyggda uppdateringar och alla 44 översättningar.</p>
+        <p xml:lang="ta">Gir.Core GTK4 மற்றும் libadwaita பிணைப்புகளுடன் Disk View C# (.NET 10)-க்கு மாற்றப்பட்டுள்ளது; இயக்கி மற்றும் பகிர்வு கண்டறிதல், UDisks2 இணைப்பு கட்டுப்பாடுகள், CLI உரை/JSON அறிக்கைகள், செயலிக்குள் புதுப்பிப்புகள் மற்றும் அனைத்து 44 மொழிபெயர்ப்புகளும் தொடர்ந்து வழங்கப்படுகின்றன.</p>
+        <p xml:lang="th">พอร์ต Disk View ไปยัง C# (.NET 10) ด้วยไบน์ดิง Gir.Core สำหรับ GTK4 และ libadwaita โดยคงการตรวจจับไดรฟ์และพาร์ทิชัน การเมานต์ผ่าน UDisks2 รายงาน CLI แบบข้อความ/JSON ระบบอัปเดตในแอป และคำแปลทั้ง 44 ภาษาไว้ครบถ้วน</p>
+        <p xml:lang="tr">Disk View, Gir.Core GTK4 ve libadwaita bağlayıcılarıyla C# (.NET 10) platformuna taşındı; sürücü ve bölüm algılama, UDisks2 bağlama denetimleri, CLI metin/JSON raporları, uygulama içi güncellemeler ve 44 çevirinin tamamı korundu.</p>
+        <p xml:lang="uk">Disk View портовано на C# (.NET 10) з прив’язками Gir.Core для GTK4 і libadwaita зі збереженням виявлення накопичувачів і розділів, керування монтуванням через UDisks2, текстових/JSON-звітів CLI, вбудованих оновлень та всіх 44 перекладів.</p>
+        <p xml:lang="ur">Disk View کو Gir.Core GTK4 اور libadwaita بائنڈنگز کے ساتھ C# (.NET 10) میں پورٹ کر دیا گیا ہے، جبکہ ڈرائیو و پارٹیشن کی شناخت، UDisks2 ماؤنٹ کنٹرولز، CLI ٹیکسٹ/JSON رپورٹس، ایپ کے اندر اپ ڈیٹس اور تمام 44 تراجم برقرار رکھے گئے ہیں۔</p>
+        <p xml:lang="vi">Disk View đã được chuyển sang C# (.NET 10) với thư viện liên kết Gir.Core GTK4 và libadwaita, giữ nguyên tính năng phát hiện ổ đĩa và phân vùng, gắn kết UDisks2, báo cáo CLI văn bản/JSON, cập nhật trong ứng dụng và toàn bộ 44 bản dịch.</p>
+        <p xml:lang="zh_CN">Disk View 已使用 Gir.Core GTK4 与 libadwaita 绑定移植至 C# (.NET 10)，完整保留驱动器与分区检测、UDisks2 挂载控制、CLI 文本/JSON 报告、应用内更新及全部 44 种语言翻译。</p>
+        <p xml:lang="zh_TW">Disk View 已透過 Gir.Core GTK4 與 libadwaita 繫結移植至 C# (.NET 10)，完整保留磁碟與分割區偵測、UDisks2 掛載控制、CLI 純文字/JSON 報告、應用程式內更新與全部 44 種語言翻譯。</p>
+      </description>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.5.0</url>
+    </release>
     <release version="0.1.7" date="2026-12-03">
       <description>
         <p>Fix AppImage builds overriding host GSettings schema defaults so desktop window controls (minimize, maximize, close) and distribution defaults are preserved.</p>
@@ -257,7 +306,7 @@
         <p xml:lang="zh_CN">修复了 AppImage 构建覆盖宿主系统 GSettings 默认配置的问题，从而保留窗口按钮（最小化、最大化、关闭）及发行版默认设置。</p>
         <p xml:lang="zh_TW">修正 AppImage 套件覆寫主機系統 GSettings 預設值的問題，保留視窗按鈕（最小化、最大化、關閉）與發行版預設設定。</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.7</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.7</url>
     </release>
     <release version="0.1.6" date="2026-12-03">
       <description>
@@ -306,7 +355,7 @@
         <p xml:lang="zh_CN">为所有驱动器、分区和文件系统新增纯文本（支持 --units=gb|gib）和 JSON 格式的命令行报告（--summary 和 --details）。</p>
         <p xml:lang="zh_TW">為所有磁碟、分割區與檔案系統新增純文字（支援 --units=gb|gib）與 JSON 格式的命令列報告（--summary 與 --details）。</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.6</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.6</url>
     </release>
     <release version="0.1.5" date="2026-12-02">
       <description>
@@ -355,14 +404,14 @@
         <p xml:lang="zh_CN">新增支持 SHA-256 校验的应用内 AppImage 更新器、菜单中的“检查更新”选项（Flatpak 版本直接打开 GNOME 软件或 Discover）、CLI 更新参数以及已签名的多架构 Flatpak 仓库（.flatpakref）支持。</p>
         <p xml:lang="zh_TW">新增支援 SHA-256 驗證的應用程式內 AppImage 更新器、選單中的「檢查更新」項目（Flatpak 版本直接開啟 GNOME 軟體或 Discover）、CLI 更新參數，以及已簽署的多架構 Flatpak 軟體庫（.flatpakref）支援。</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.5</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.5</url>
     </release>
     <release version="0.1.4" date="2026-11-20">
       <description>
         <p>Add translations in 34 additional languages, bringing the total to 44, and expand localized application metadata.</p>
         <p xml:lang="de">Ergänzt Übersetzungen in 34 weiteren Sprachen, sodass Disk View nun insgesamt 44 Sprachen unterstützt, und erweitert die übersetzten Anwendungsinformationen.</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.4</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.4</url>
     </release>
     <release version="0.1.3" date="2026-11-14">
       <description>
@@ -377,7 +426,7 @@
         <p xml:lang="ko">제목 옆의 버튼으로 GiB와 GB를 즉시 전환할 수 있습니다. 기본 단위는 GB이며, 선택한 단위는 다시 시작한 후에도 유지되고 콘텐츠는 창의 전체 너비를 사용합니다.</p>
         <p xml:lang="ja">見出しの横にあるボタンで GiB と GB を即座に切り替えられます。既定の単位は GB で、選択した単位は再起動後も保持され、内容はウィンドウの幅全体に広がります。</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.3</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.3</url>
     </release>
     <release version="0.1.2" date="2026-10-27">
       <description>
@@ -392,7 +441,7 @@
         <p xml:lang="ko">SATA, NVMe, USB 및 SD/MMC 연결 유형을 표시하고 USB 장치와 메모리 카드에 잘못된 HDD 또는 SSD 표시가 나타나지 않도록 했습니다.</p>
         <p xml:lang="ja">SATA、NVMe、USB、SD/MMC の接続方式を表示し、USB デバイスやメモリーカードに誤解を招く HDD または SSD の表示が出ないようにしました。</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.2</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.2</url>
     </release>
     <release version="0.1.1" date="2026-10-26">
       <description>
@@ -407,7 +456,7 @@
         <p xml:lang="ko">마운트 및 마운트 해제 컨트롤을 추가하고 Windows 파티션 식별을 개선했으며, 번역된 메타데이터와 일관된 사용량 경고를 제공하는 AppImage 및 Flatpak 패키지를 도입했습니다.</p>
         <p xml:lang="ja">マウントとマウント解除の操作を追加し、Windows パーティションの識別を改善しました。また、翻訳済みメタデータと統一された使用量警告を備えた AppImage および Flatpak パッケージを導入しました。</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.1</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.1</url>
     </release>
     <release version="0.1.0" date="2026-10-25">
       <description>
@@ -422,7 +471,7 @@
         <p xml:lang="ko">계층형 디스크 사용량 개요와 10개 언어 번역을 제공하는 첫 번째 릴리스입니다.</p>
         <p xml:lang="ja">ディスク使用量の階層表示と 10 言語の翻訳に対応した初回リリースです。</p>
       </description>
-      <url>https://github.com/magynhard/disk-view.cr/releases/tag/0.1.0</url>
+      <url>https://github.com/magynhard/disk-view/releases/tag/0.1.0</url>
     </release>
   </releases>
 </component>
