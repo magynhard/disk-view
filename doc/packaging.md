@@ -4,12 +4,13 @@
 
 `make appimage` and `make flatpak` produce versioned files in the ignored `dist/`
 directory, with a separate SHA-256 file for each package. The version comes from
-`shard.yml`; the AppStream release version must match it.
+`Directory.Build.props` (and `src/DiskView.Core/VersionInfo.cs`); the AppStream
+release version must match it.
 
 | Format | Build environment | Runtime |
 | --- | --- | --- |
-| AppImage | Docker, Ubuntu 24.04, Crystal 1.21.0 | Linux x86_64, glibc 2.39 or newer; GTK/Adwaita and other app libraries are bundled |
-| Local Flatpak | GNOME SDK 51, Crystal 1.21.0 | Flatpak 1.17.0 or newer, GNOME Platform 51 |
+| AppImage | Docker, Ubuntu 24.04, .NET 10 SDK | Linux x86_64, glibc 2.39 or newer; GTK/Adwaita and trimmed .NET 10 runtime are bundled |
+| Local Flatpak | GNOME SDK 51, .NET 10 SDK | Flatpak 1.17.0 or newer, GNOME Platform 51 |
 
 UDisks2 and a desktop polkit agent remain host services for both formats.
 Neither package installs a second system daemon. Do not run the application as
@@ -37,7 +38,8 @@ Replace `0.1.0` with the current version. On hosts without a usable FUSE setup:
 ./dist/Disk_View-0.1.0-x86_64.AppImage --appimage-extract-and-run
 ```
 
-The builder pins Crystal, linuxdeploy, the GTK plugin and the AppImage runtime by
+The builder pins the .NET 10 SDK, NuGet packages, linuxdeploy, the GTK plugin
+and the AppImage runtime by
 SHA-256. It builds the application against Ubuntu 24.04 libraries rather than
 copying a binary from the developer's rolling-release distribution. The
 AppImage contains application translations, GTK/Adwaita catalogs when available,
@@ -45,7 +47,7 @@ GSettings schemas, dconf, icons, loader modules, licenses and build-package
 information. The runtime hook preserves Wayland and system-controlled dark/light
 style rather than forcing X11 or a fixed GTK theme.
 
-The tool and shard pins are in `packaging/sources.json`. Shared-library package
+The tool and NuGet pins are in `packaging/sources.json`. Shared-library package
 updates follow Ubuntu's supported repositories; builds are repeatable source
 builds, not a promise of bit-identical output across repository updates.
 
@@ -65,10 +67,10 @@ flatpak run de.magynhard.DiskView
 
 The local manifest is generated under `build/flatpak/` from a clean source
 snapshot and immutable dependency revisions. All downloads are declared as
-Flatpak sources. The actual compiler/generator/application build is offline;
-`shards install` is not run in the sandbox. The Boehm GC runtime is built from
-source. Compiler binaries are build tools, not prebuilt application binaries.
-All ten small app catalogs are included in the local bundle, without requiring
+Flatpak sources. The actual restore/test/publish build runs completely offline
+against the pinned `nuget-feed` directory. SDK archives are build tools, not
+prebuilt application binaries.
+All 44 small app catalogs are included in the local bundle, without requiring
 a separate app-specific Locale bundle.
 
 AppStream metadata is composed before export with PNG icons. The build checks
@@ -118,21 +120,22 @@ to Flathub.
 
 Before publishing a new version:
 
-1. Update `shard.yml`, add a new dated entry at the top of `CHANGELOG.md` and add
+1. Update `Directory.Build.props` and `src/DiskView.Core/VersionInfo.cs`, add a
+   new dated entry at the top of `CHANGELOG.md` and add
    the newest release before the historical entries in
    `data/de.magynhard.DiskView.metainfo.xml`, including its date, URL and notes in
-   all supported languages. The About dialog reads its version from `shard.yml`.
-2. If dependencies changed, update the immutable revisions/checksums in
-   `packaging/sources.json` to match `shard.lock`.
+   all supported languages.
+2. If dependencies changed, update the immutable NuGet/SDK checksums in
+   `packaging/sources.json` to match `PackageReference` entries.
 3. Run `python3 scripts/packaging.py verify`, `make validate-metadata`,
-   `make test`, `make test-packaging`, `crystal tool format --check src/ spec/`,
-   `make build` and `git diff --check`. Run both package builds locally when
+   `make test`, `make test-packaging`, `dotnet format DiskView.sln --verify-no-changes`,
+   `make build`, `make test-ui` and `git diff --check`. Run both package builds locally when
    changing packaging inputs; otherwise the push workflow validates both formats.
 4. Commit and push the changes to `master`. Check the `Linux packages` workflow
    for that exact commit and wait for both package jobs to succeed.
 5. Tag the tested commit and push that tag. Existing releases use numeric tags
    without `v`; the workflow also accepts a `v` prefix, but the numeric version
-   must match `shard.yml`.
+   must match `Directory.Build.props`.
 6. Publish a GitHub release for that tag. **A push, a tag or a draft release alone
    does not trigger the release upload.** The `release: published` event builds
    the packages again, runs `release-assets` after the package builds succeed,

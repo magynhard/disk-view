@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view.cr/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
 "POT-Creation-Date: 2026-12-02 17:57+0100\n"
 "Language: ta\n"
 "MIME-Version: 1.0\n"
@@ -52,10 +52,10 @@ msgstr "பயன்படுத்திய இடம் · ஒவ்வொர�
 #: src/window.cr:200
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
-"Built with Crystal, GTK4 and libadwaita."
+"Built with C#, GTK4 and libadwaita."
 msgstr ""
 "இயக்கிகள், பகிர்வுகள் மற்றும் வட்டுப் பயன்பாட்டின் கண்ணோட்டம்.\n"
-"Crystal, GTK4 மற்றும் libadwaita கொண்டு உருவாக்கப்பட்டது."
+"C#, GTK4 மற்றும் libadwaita கொண்டு உருவாக்கப்பட்டது."
 
 #: src/window.cr:229
 msgid "Other filesystems / Network"

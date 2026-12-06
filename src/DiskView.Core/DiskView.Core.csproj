@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>DiskView.Core</RootNamespace>
+    <AssemblyName>DiskView.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- GTK-free core: only GLib/GIO for D-Bus and filesystem usage queries.
+         NEVER reference GirCore.Gtk-4.0, GirCore.Adw-1, or legacy GtkSharp here. -->
+    <PackageReference Include="GirCore.Gio-2.0" Version="0.8.1" />
+  </ItemGroup>
+</Project>

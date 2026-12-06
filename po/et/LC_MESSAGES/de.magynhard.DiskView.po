@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view.cr/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
 "POT-Creation-Date: 2026-12-02 17:57+0100\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
@@ -52,10 +52,10 @@ msgstr "Kasutatud ruum · värskendatakse automaatselt iga 15 sekundi järel"
 #: src/window.cr:200
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
-"Built with Crystal, GTK4 and libadwaita."
+"Built with C#, GTK4 and libadwaita."
 msgstr ""
 "Ülevaade ketastest, partitsioonidest ja kettakasutusest.\n"
-"Loodud Crystali, GTK4 ja libadwaita abil."
+"Loodud C#i, GTK4 ja libadwaita abil."
 
 #: src/window.cr:229
 msgid "Other filesystems / Network"

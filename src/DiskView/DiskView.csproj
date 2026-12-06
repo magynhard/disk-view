@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>DiskView</RootNamespace>
+    <AssemblyName>disk-view</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../DiskView.Core/DiskView.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Always use the latest GirCore GTK4 + libadwaita bindings.
+         NEVER install or reference legacy GTK3 or GtkSharp packages. -->
+    <PackageReference Include="GirCore.Adw-1" Version="0.8.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <GResourceInputs Include="../../data/disk-view.gresource.xml;../../data/icons/*.svg" />
+    <EmbeddedResource Include="../../data/disk-view.gresource" LogicalName="disk-view.gresource" />
+    <EmbeddedResource Include="../../data/style.css" LogicalName="style.css" />
+  </ItemGroup>
+
+  <Target Name="CompileGResources" BeforeTargets="AssignTargetPaths;PrepareResources" Inputs="@(GResourceInputs)" Outputs="../../data/disk-view.gresource">
+    <Exec Command="glib-compile-resources --sourcedir=../../data --target=../../data/disk-view.gresource ../../data/disk-view.gresource.xml" />
+  </Target>
+</Project>
