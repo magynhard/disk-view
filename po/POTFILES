@@ -1,2 +1,3 @@
-src/window.cr
-src/mount_service.cr
+src/DiskView/MainWindow.cs
+src/DiskView/UpdateDialogs.cs
+src/DiskView.Core/Storage/MountService.cs

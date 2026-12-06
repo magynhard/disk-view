@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Disk View\n"
-"Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view.cr/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
 "POT-Creation-Date: 2026-12-02 17:57+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
@@ -61,7 +61,7 @@ msgstr ""
 #: src/window.cr:200
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
-"Built with Crystal, GTK4 and libadwaita."
+"Built with C#, GTK4 and libadwaita."
 msgstr ""
 
 #: src/window.cr:229
