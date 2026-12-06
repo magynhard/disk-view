@@ -1,18 +1,15 @@
 {
-  "crystal": {
-    "version": "1.21.0",
+  "dotnet": {
+    "version": "10.0.404",
+    "runtime_version": "10.0.15",
     "x86_64": {
-      "url": "https://github.com/crystal-lang/crystal/releases/download/1.21.0/crystal-1.21.0-1-linux-x86_64-bundled.tar.gz",
-      "sha256": "cc407bd071915cc7b5d9348281e669a911d20a1f4b9fac52a62088660eb22208"
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-x64.tar.gz",
+      "sha256": "c0610757a818fde4b960d27a0ac421f273068a05dc5ec7abafc01dbf84e9cb4d"
     },
     "aarch64": {
-      "url": "https://github.com/crystal-lang/crystal/releases/download/1.21.0/crystal-1.21.0-1-linux-aarch64-bundled.tar.gz",
-      "sha256": "87e042842baad7a03014dba819fe74bd81ba221d2a84200984433bcfb691d133"
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-arm64.tar.gz",
+      "sha256": "dcc820a4277ab6bb3f648c609d86f2a7912ba9a3d166545e7b95dff419c12f0f"
     }
-  },
-  "gc": {
-    "url": "https://github.com/bdwgc/bdwgc/releases/download/v8.2.12/gc-8.2.12.tar.gz",
-    "sha256": "42e5194ad06ab6ffb806c83eb99c03462b495d979cda782f3c72c08af833cd4e"
   },
   "linuxdeploy": {
     "url": "https://github.com/linuxdeploy/linuxdeploy/releases/download/1-alpha-20251107-1/linuxdeploy-x86_64.AppImage",
@@ -26,36 +23,242 @@
     "url": "https://github.com/AppImage/type2-runtime/releases/download/20251108/runtime-x86_64",
     "sha256": "2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d"
   },
-  "shards": {
-    "gettext": {
-      "version": "1.0.0",
-      "url": "https://github.com/GeopJr/gettext.cr.git",
-      "commit": "9374e7f42622bc917c42d5ff40488ae86ef99068"
+  "nuget": [
+    {
+      "id": "gircore.adw-1",
+      "version": "0.8.1",
+      "filename": "gircore.adw-1.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.adw-1/0.8.1/gircore.adw-1.0.8.1.nupkg",
+      "sha256": "4e185cba8ad3e5460030a791e1b998b990c764733b14d4fec125138c1e7e398c"
     },
-    "gi-crystal": {
-      "version": "0.26.0",
-      "url": "https://github.com/hugopl/gi-crystal.git",
-      "commit": "fcded7a9e80d42425d004764fdc79892c86d7dc0"
+    {
+      "id": "gircore.cairo-1.0",
+      "version": "0.8.1",
+      "filename": "gircore.cairo-1.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.cairo-1.0/0.8.1/gircore.cairo-1.0.0.8.1.nupkg",
+      "sha256": "3229e4c0dd0f28c24ad625f30fa900fff77e0c65662ca71f537773cca939bca2"
     },
-    "gtk4": {
-      "version": "0.18.0",
-      "url": "https://github.com/hugopl/gtk4.cr.git",
-      "commit": "b0be1f829b0ac3080fe607bde11ae37338736675"
+    {
+      "id": "gircore.freetype2-2.0",
+      "version": "0.8.1",
+      "filename": "gircore.freetype2-2.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.freetype2-2.0/0.8.1/gircore.freetype2-2.0.0.8.1.nupkg",
+      "sha256": "451501cd6d764d3ef12f86509719cc6d299b40671bdabbd23938f681d9fbdb6b"
     },
-    "harfbuzz": {
-      "version": "0.2.1",
-      "url": "https://github.com/hugopl/harfbuzz.cr.git",
-      "commit": "8f070deee7840c7dabeaf228513ac9d93807cdd2"
+    {
+      "id": "gircore.gdk-4.0",
+      "version": "0.8.1",
+      "filename": "gircore.gdk-4.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.gdk-4.0/0.8.1/gircore.gdk-4.0.0.8.1.nupkg",
+      "sha256": "d248675ca7f1ae3e0850cd339c0f937e4a6b1807ed2c7272e8d0e1326a1f135c"
     },
-    "libadwaita": {
-      "version": "0.1.0",
-      "url": "https://github.com/hugopl/libadwaita.cr.git",
-      "commit": "32d7c7de0d0a2bd9f4c0a03011f5cebf2868c859"
+    {
+      "id": "gircore.gdkpixbuf-2.0",
+      "version": "0.8.1",
+      "filename": "gircore.gdkpixbuf-2.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.gdkpixbuf-2.0/0.8.1/gircore.gdkpixbuf-2.0.0.8.1.nupkg",
+      "sha256": "db509b5554879f0b0be6ea91a67e6c0c763235a13cd8d79b7323ad09d2aa4e22"
     },
-    "pango": {
-      "version": "0.3.1",
-      "url": "https://github.com/hugopl/pango.cr.git",
-      "commit": "378511bc8c5a8278025a30e1330f948dc1c99e7c"
+    {
+      "id": "gircore.gio-2.0",
+      "version": "0.8.1",
+      "filename": "gircore.gio-2.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.gio-2.0/0.8.1/gircore.gio-2.0.0.8.1.nupkg",
+      "sha256": "4cfa5b1ae69ecd14b812fd3c2c8a5e7ebb746b0f3a93e6d2201a42f45e14e7bc"
+    },
+    {
+      "id": "gircore.glib-2.0",
+      "version": "0.8.1",
+      "filename": "gircore.glib-2.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.glib-2.0/0.8.1/gircore.glib-2.0.0.8.1.nupkg",
+      "sha256": "2a85d25c064b823022c2761b8fff2a1bc34d4bd66498d9eb9c29139216c836d3"
+    },
+    {
+      "id": "gircore.gobject-2.0",
+      "version": "0.8.1",
+      "filename": "gircore.gobject-2.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.gobject-2.0/0.8.1/gircore.gobject-2.0.0.8.1.nupkg",
+      "sha256": "edc0498e8ba429fa1f8e41aa2f407f1c29cd08aaaed39b2551050503b99b8222"
+    },
+    {
+      "id": "gircore.graphene-1.0",
+      "version": "0.8.1",
+      "filename": "gircore.graphene-1.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.graphene-1.0/0.8.1/gircore.graphene-1.0.0.8.1.nupkg",
+      "sha256": "3ddd0d541f91be2aab745d5c31e6d6b137be8298ccbc6a97fb67982e40c83279"
+    },
+    {
+      "id": "gircore.gsk-4.0",
+      "version": "0.8.1",
+      "filename": "gircore.gsk-4.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.gsk-4.0/0.8.1/gircore.gsk-4.0.0.8.1.nupkg",
+      "sha256": "9976eb4e7c988be2f7d87798046e79360b246a909a46b63738810e40054265db"
+    },
+    {
+      "id": "gircore.gtk-4.0",
+      "version": "0.8.1",
+      "filename": "gircore.gtk-4.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.gtk-4.0/0.8.1/gircore.gtk-4.0.0.8.1.nupkg",
+      "sha256": "d46536d73cda77ffa5b07ad9c02cc7e3f889efd59dc1b2ec38881b44bf69c16a"
+    },
+    {
+      "id": "gircore.harfbuzz-0.0",
+      "version": "0.8.1",
+      "filename": "gircore.harfbuzz-0.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.harfbuzz-0.0/0.8.1/gircore.harfbuzz-0.0.0.8.1.nupkg",
+      "sha256": "9a98a303627e3dccb4bec14f7cd9837c87b6e729446f4c7292f7090ef8608350"
+    },
+    {
+      "id": "gircore.pango-1.0",
+      "version": "0.8.1",
+      "filename": "gircore.pango-1.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.pango-1.0/0.8.1/gircore.pango-1.0.0.8.1.nupkg",
+      "sha256": "d4e650c0470918acd89d2f9858fd41c383fd2cf650d45e8b54647221af232dc1"
+    },
+    {
+      "id": "gircore.pangocairo-1.0",
+      "version": "0.8.1",
+      "filename": "gircore.pangocairo-1.0.0.8.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/gircore.pangocairo-1.0/0.8.1/gircore.pangocairo-1.0.0.8.1.nupkg",
+      "sha256": "12b097cc953aace78d81bfbbc6591ac4a21f02ab275877fc1c75475ac514cac2"
+    },
+    {
+      "id": "microsoft.aspnetcore.app.runtime.linux-arm64",
+      "version": "10.0.15",
+      "filename": "microsoft.aspnetcore.app.runtime.linux-arm64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-arm64/10.0.15/microsoft.aspnetcore.app.runtime.linux-arm64.10.0.15.nupkg",
+      "sha256": "a108f67e4399fe992da7899cd9e5d7d1b4858675eb4063aa68d8ec89d3c05987",
+      "arch": "aarch64"
+    },
+    {
+      "id": "microsoft.aspnetcore.app.runtime.linux-x64",
+      "version": "10.0.15",
+      "filename": "microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/10.0.15/microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "sha256": "68e9d3852c95670d001e05b0bee66bd5887efa25c63d12009f07863f97b97929",
+      "arch": "x86_64"
+    },
+    {
+      "id": "microsoft.codecoverage",
+      "version": "17.13.0",
+      "filename": "microsoft.codecoverage.17.13.0.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.codecoverage/17.13.0/microsoft.codecoverage.17.13.0.nupkg",
+      "sha256": "18aac8c5ec90a39033d66ced7d081e6b5906b49c289e734ead72bfd142dfbbca"
+    },
+    {
+      "id": "microsoft.net.illink.tasks",
+      "version": "10.0.15",
+      "filename": "microsoft.net.illink.tasks.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.net.illink.tasks/10.0.15/microsoft.net.illink.tasks.10.0.15.nupkg",
+      "sha256": "214a4264933e9143fc1c39ba31e37640d03b6b71b4ec834c21d2bc07987f2ed9"
+    },
+    {
+      "id": "microsoft.net.test.sdk",
+      "version": "17.13.0",
+      "filename": "microsoft.net.test.sdk.17.13.0.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.net.test.sdk/17.13.0/microsoft.net.test.sdk.17.13.0.nupkg",
+      "sha256": "b1cdb0bf257c7069b516b34fd86187108e7ce110af44fbb5e5ead80ac830e506"
+    },
+    {
+      "id": "microsoft.netcore.app.host.linux-arm64",
+      "version": "10.0.15",
+      "filename": "microsoft.netcore.app.host.linux-arm64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.host.linux-arm64/10.0.15/microsoft.netcore.app.host.linux-arm64.10.0.15.nupkg",
+      "sha256": "b4078e25eb2913c3c01e53ba4cfa3515e245906f8eced7136dc11aece034628d",
+      "arch": "aarch64"
+    },
+    {
+      "id": "microsoft.netcore.app.runtime.linux-arm64",
+      "version": "10.0.15",
+      "filename": "microsoft.netcore.app.runtime.linux-arm64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-arm64/10.0.15/microsoft.netcore.app.runtime.linux-arm64.10.0.15.nupkg",
+      "sha256": "d961065436d72ae4af7101d2b740e2c394102e8978d11731733ffd84377bd2a6",
+      "arch": "aarch64"
+    },
+    {
+      "id": "microsoft.netcore.app.runtime.linux-x64",
+      "version": "10.0.15",
+      "filename": "microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/10.0.15/microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "sha256": "4f48051ab89575999f426340665f1fa0f7545829b331902a9d993d513fe4a338",
+      "arch": "x86_64"
+    },
+    {
+      "id": "microsoft.testplatform.objectmodel",
+      "version": "17.13.0",
+      "filename": "microsoft.testplatform.objectmodel.17.13.0.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.testplatform.objectmodel/17.13.0/microsoft.testplatform.objectmodel.17.13.0.nupkg",
+      "sha256": "e92d1f8df8fcbc0fa1e9d2553702e2ea86616033bf23fea10596aad954d6f949"
+    },
+    {
+      "id": "microsoft.testplatform.testhost",
+      "version": "17.13.0",
+      "filename": "microsoft.testplatform.testhost.17.13.0.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.testplatform.testhost/17.13.0/microsoft.testplatform.testhost.17.13.0.nupkg",
+      "sha256": "2ff089ce8bbb761992854817ab76972f709a2d3265975ed0f896360c1754529a"
+    },
+    {
+      "id": "newtonsoft.json",
+      "version": "13.0.1",
+      "filename": "newtonsoft.json.13.0.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/newtonsoft.json/13.0.1/newtonsoft.json.13.0.1.nupkg",
+      "sha256": "2b6b52556e27e1b7913f33eedeb95568110c746bd64afff74357f1683878323a"
+    },
+    {
+      "id": "xunit",
+      "version": "2.9.3",
+      "filename": "xunit.2.9.3.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit/2.9.3/xunit.2.9.3.nupkg",
+      "sha256": "04fae949b8e5201ecfa07fa8702baca8c0eb3198114194b3793789cc72bf23d7"
+    },
+    {
+      "id": "xunit.abstractions",
+      "version": "2.0.3",
+      "filename": "xunit.abstractions.2.0.3.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit.abstractions/2.0.3/xunit.abstractions.2.0.3.nupkg",
+      "sha256": "d03d72fc2df8880448f7a81bddb00e1bcb5c18f323c7e7cc69b4cfa727469403"
+    },
+    {
+      "id": "xunit.analyzers",
+      "version": "1.18.0",
+      "filename": "xunit.analyzers.1.18.0.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit.analyzers/1.18.0/xunit.analyzers.1.18.0.nupkg",
+      "sha256": "0ce81a98b9df8bd51ae480e6dc9566f4c68e15b4926e6ab997c8f634f3b7a9dd"
+    },
+    {
+      "id": "xunit.assert",
+      "version": "2.9.3",
+      "filename": "xunit.assert.2.9.3.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit.assert/2.9.3/xunit.assert.2.9.3.nupkg",
+      "sha256": "bc760e75ef1b775d293a6afb89301836d3e5a87cec265e31dedd430ee61d0c20"
+    },
+    {
+      "id": "xunit.core",
+      "version": "2.9.3",
+      "filename": "xunit.core.2.9.3.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit.core/2.9.3/xunit.core.2.9.3.nupkg",
+      "sha256": "aa4550f09c3f2d95a6c62ae43cec22af2edbbd99f722e691ceefeca761fc6a7c"
+    },
+    {
+      "id": "xunit.extensibility.core",
+      "version": "2.9.3",
+      "filename": "xunit.extensibility.core.2.9.3.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit.extensibility.core/2.9.3/xunit.extensibility.core.2.9.3.nupkg",
+      "sha256": "99ca555fe9b447b1747aff426819db6a2f60b6ee0655caa28c4b91a9ef3d0f48"
+    },
+    {
+      "id": "xunit.extensibility.execution",
+      "version": "2.9.3",
+      "filename": "xunit.extensibility.execution.2.9.3.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit.extensibility.execution/2.9.3/xunit.extensibility.execution.2.9.3.nupkg",
+      "sha256": "dabc4cb360ede1c01c98e14cc0fe587774693f40679a22fc71794acac5d8d23c"
+    },
+    {
+      "id": "xunit.runner.visualstudio",
+      "version": "3.0.2",
+      "filename": "xunit.runner.visualstudio.3.0.2.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/xunit.runner.visualstudio/3.0.2/xunit.runner.visualstudio.3.0.2.nupkg",
+      "sha256": "4342310053bd1039c81b3465d8709606e8cf64bf24a8170d65ecf5636f618cf7"
     }
-  }
+  ]
 }

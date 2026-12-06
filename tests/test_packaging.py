@@ -34,22 +34,26 @@ class PackagingTests(unittest.TestCase):
             self.assertFalse((snapshot / ".env.local").exists())
             self.assertTrue((snapshot / "safe.txt").exists())
 
-    def test_shard_pins_and_appstream_version_match(self):
+    def test_nuget_pins_and_appstream_version_match(self):
         self.assertRegex(packaging.verify(), r"^\d+\.\d+\.\d+(?:[-+].+)?$")
 
     def test_downloads_have_sha256_and_https(self):
-        sources = [packaging.PINS[name] for name in ("gc", "linuxdeploy", "gtk_plugin", "appimage_runtime")]
-        sources += [packaging.PINS["crystal"][arch] for arch in ("x86_64", "aarch64")]
+        sources = [packaging.PINS[name] for name in ("linuxdeploy", "gtk_plugin", "appimage_runtime")]
+        sources += [packaging.PINS["dotnet"][arch] for arch in ("x86_64", "aarch64")]
+        sources += list(packaging.PINS["nuget"])
         for source in sources:
             self.assertRegex(source["sha256"], r"^[a-f0-9]{64}$")
             self.assertTrue(source["url"].startswith("https://"))
 
-    def test_lock_drift_is_rejected(self):
+    def test_package_reference_drift_is_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            (root / "shard.lock").write_text((ROOT / "shard.lock").read_text().replace("0.26.0", "0.25.0"))
-            (root / "shard.yml").write_text((ROOT / "shard.yml").read_text())
-            with self.assertRaisesRegex(ValueError, "gi-crystal"):
+            (root / "Directory.Build.props").write_text((ROOT / "Directory.Build.props").read_text())
+            (root / "src/DiskView").mkdir(parents=True)
+            (root / "tests").mkdir(parents=True)
+            csproj = (ROOT / "src/DiskView/DiskView.csproj").read_text().replace("0.8.1", "0.8.0")
+            (root / "src/DiskView/DiskView.csproj").write_text(csproj)
+            with self.assertRaisesRegex(ValueError, "gircore.adw-1"):
                 packaging.verify(root)
 
     def test_local_manifest_has_explicit_host_access_and_offline_sources(self):
@@ -69,12 +73,13 @@ class PackagingTests(unittest.TestCase):
             self.assertFalse(manifest["separate-locales"])
             self.assertIn("NOT a Flathub", manifest["x-local-development-only"])
             module = manifest["modules"][-1]
-            git_sources = [source for source in module["sources"] if source["type"] == "git"]
-            self.assertEqual(len(git_sources), len(packaging.PINS["shards"]))
-            for source in git_sources:
-                self.assertRegex(source["commit"], r"^[a-f0-9]{40}$")
+            self.assertEqual([item["name"] for item in manifest["modules"]], ["disk-view"])
+            nuget_sources = [source for source in module["sources"] if source["type"] == "file"]
+            self.assertEqual(len(nuget_sources), len(packaging.PINS["nuget"]))
+            for source in nuget_sources:
+                self.assertRegex(source["sha256"], r"^[a-f0-9]{64}$")
             snapshot = Path(module["sources"][0]["path"])
-            for name in (".git", "lib", "bin", "build", "dist"):
+            for name in (".git", "bin", "obj", "build", "dist"):
                 self.assertFalse((snapshot / name).exists(), name)
 
     def test_appimage_does_not_force_a_theme_or_display_backend(self):
