@@ -11,9 +11,9 @@
 [![Linux](https://img.shields.io/badge/_-Linux-Sub?style=plastic&color=gray&logo=linux&logoColor=white)](#requirements)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg?style=plastic&logo=mit)](LICENSE)
 
-A small GTK4/libadwaita application written in C# (.NET 10) for Linux.
-The interface follows your system language. Disk usage is displayed using
-native horizontal GTK progress bars.
+A small GTK4 and libadwaita application for Linux that shows your drives,
+partitions and disk usage at a glance. The interface follows your system
+language.
 
 > If all you want is a quick, simple overview of your drives and how much space
 > you're using, Disk View is for you.
