@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
-"POT-Creation-Date: 2026-12-02 17:57+0100\n"
+"POT-Creation-Date: 2026-12-08 06:23+0100\n"
 "Language: hr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -10,47 +10,95 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 
-#: src/window.cr:68 src/window.cr:75
+#: src/DiskView/MainWindow.cs:81 src/DiskView/MainWindow.cs:89
 msgid "Refresh"
 msgstr "Osvježi"
 
-#: src/window.cr:73
+#: src/DiskView/MainWindow.cs:87
 msgid "Main menu"
 msgstr "Glavni izbornik"
 
-#: src/window.cr:77
+#: src/DiskView/MainWindow.cs:90
+msgid "CLI Command…"
+msgstr "CLI naredba…"
+
+#: src/DiskView/MainWindow.cs:93
 msgid "Check for Updates"
 msgstr "Provjeri ažuriranja"
 
-#: src/window.cr:79
+#: src/DiskView/MainWindow.cs:96
 msgid "About Disk View"
 msgstr "O aplikaciji Disk View"
 
-#: src/window.cr:80 src/window.cr:325 src/window.cr:840
+#: src/DiskView/MainWindow.cs:97 src/DiskView/MainWindow.cs:545
+#: src/DiskView/UpdateDialogs.cs:263
 msgid "Close"
 msgstr "Zatvori"
 
-#: src/window.cr:91
+#: src/DiskView/MainWindow.cs:109
 msgid "Drives & Partitions"
 msgstr "Diskovi i particije"
 
-#: src/window.cr:97
+#: src/DiskView/MainWindow.cs:116
 msgid "Size units"
 msgstr "Jedinice veličine"
 
-#: src/window.cr:100
+#: src/DiskView/MainWindow.cs:120
 msgid "Gibibytes (GiB)"
 msgstr "Gibibajti (GiB)"
 
-#: src/window.cr:102
+#: src/DiskView/MainWindow.cs:122
 msgid "Gigabytes (GB)"
 msgstr "Gigabajti (GB)"
 
-#: src/window.cr:118
+#: src/DiskView/MainWindow.cs:148
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Iskorišteni prostor · automatsko osvježavanje svakih 15 sekundi"
 
-#: src/window.cr:200
+#: src/DiskView/MainWindow.cs:260
+msgid "Other filesystems / Network"
+msgstr "Ostali datotečni sustavi / Mreža"
+
+#: src/DiskView/MainWindow.cs:272
+msgid "%{count} drive"
+msgid_plural "%{count} drives"
+msgstr[0] "%{count} disk"
+msgstr[1] "%{count} diska"
+msgstr[2] "%{count} diskova"
+
+#: src/DiskView/MainWindow.cs:271
+msgid "%{drives} · Updated %{time}"
+msgstr "%{drives} · Ažurirano u %{time}"
+
+#: src/DiskView/MainWindow.cs:277
+msgid "Could not read drives: %{error}"
+msgstr "Nije moguće očitati diskove: %{error}"
+
+#: src/DiskView/MainWindow.cs:287
+msgid "Could not open %{app}."
+msgstr "Nije moguće otvoriti %{app}."
+
+#: src/DiskView/MainWindow.cs:302 src/DiskView/MainWindow.cs:315
+msgid "Checking for updates…"
+msgstr "Provjera ažuriranja…"
+
+#: src/DiskView/MainWindow.cs:347
+msgid "Version %{version} is available"
+msgstr "Dostupna je verzija %{version}"
+
+#: src/DiskView/MainWindow.cs:348
+msgid "Update…"
+msgstr "Ažuriraj…"
+
+#: src/DiskView/MainWindow.cs:362
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View je ažuran (%{version})."
+
+#: src/DiskView/MainWindow.cs:368
+msgid "Could not check for updates: %{reason}"
+msgstr "Nije moguće provjeriti ažuriranja: %{reason}"
+
+#: src/DiskView/MainWindow.cs:413
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with C#, GTK4 and libadwaita."
@@ -58,70 +106,51 @@ msgstr ""
 "Pregled diskova, particija i iskorištenosti prostora.\n"
 "Izrađeno pomoću C#a, GTK4 i libadwaite."
 
-#: src/window.cr:229
-msgid "Other filesystems / Network"
-msgstr "Ostali datotečni sustavi / Mreža"
-
-#: src/window.cr:237
-msgid "%{count} drive"
-msgid_plural "%{count} drives"
-msgstr[0] "%{count} disk"
-msgstr[1] "%{count} diska"
-msgstr[2] "%{count} diskova"
-
-#: src/window.cr:237
-msgid "%{drives} · Updated %{time}"
-msgstr "%{drives} · Ažurirano u %{time}"
-
-#: src/window.cr:239
-msgid "Could not read drives: %{error}"
-msgstr "Nije moguće očitati diskove: %{error}"
-
-#: src/window.cr:269
+#: src/DiskView/MainWindow.cs:464
 msgid "Reading …"
 msgstr "Učitavanje …"
 
-#: src/window.cr:296
+#: src/DiskView/MainWindow.cs:492
 msgid "System filesystems cannot be unmounted here."
 msgstr "Sistemski datotečni sustavi ovdje se ne mogu odmontirati."
 
-#: src/window.cr:298
+#: src/DiskView/MainWindow.cs:494
 msgid "No mountable filesystem"
 msgstr "Nema datotečnog sustava koji se može montirati"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Unmount all filesystems"
 msgstr "Odmontiraj sve datotečne sustave"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Mount all filesystems"
 msgstr "Montiraj sve datotečne sustave"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Unmount filesystem"
 msgstr "Odmontiraj datotečni sustav"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Mount filesystem"
 msgstr "Montiraj datotečni sustav"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:520
 msgid "Mounting filesystems …"
 msgstr "Montiranje datotečnih sustava …"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:521
 msgid "Unmounting filesystems …"
 msgstr "Odmontiranje datotečnih sustava …"
 
-#: src/window.cr:322
+#: src/DiskView/MainWindow.cs:538
 msgid "Filesystem operation completed"
 msgstr "Radnja nad datotečnim sustavom dovršena je"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:543
 msgid "Filesystem operation failed"
 msgstr "Radnja nad datotečnim sustavom nije uspjela"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:544
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -129,43 +158,44 @@ msgstr ""
 "Sljedeće radnje nisu uspjele:\n"
 "%{errors}"
 
-#: src/window.cr:384 src/window.cr:425 src/window.cr:464
+#: src/DiskView/MainWindow.cs:638 src/DiskView/MainWindow.cs:699
+#: src/DiskView/MainWindow.cs:772
 msgid "%{size} total"
 msgstr "Ukupno %{size}"
 
-#: src/window.cr:385 src/window.cr:451
+#: src/DiskView/MainWindow.cs:639 src/DiskView/MainWindow.cs:751
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Iskorištenost je nepoznata"
 
-#: src/window.cr:411
+#: src/DiskView/MainWindow.cs:678
 msgid "Not mounted · usage unavailable"
 msgstr "Nije montirano · podaci o iskorištenosti nisu dostupni"
 
-#: src/window.cr:413
+#: src/DiskView/MainWindow.cs:679
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Iskorištenost je nepoznata · nema mjerljivih datotečnih sustava"
 
-#: src/window.cr:417 src/window.cr:462
+#: src/DiskView/MainWindow.cs:685 src/DiskView/MainWindow.cs:768
 msgid "%{size} used (%{percent} %%)"
 msgstr "Iskorišteno %{size} (%{percent} %%)"
 
-#: src/window.cr:419
+#: src/DiskView/MainWindow.cs:686
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Iskorišteno najmanje %{size} (%{percent} %%)"
 
-#: src/window.cr:421 src/window.cr:463
+#: src/DiskView/MainWindow.cs:687 src/DiskView/MainWindow.cs:769
 msgid "%{size} available"
 msgstr "Dostupno %{size}"
 
-#: src/window.cr:422 src/window.cr:465
+#: src/DiskView/MainWindow.cs:690 src/DiskView/MainWindow.cs:777
 msgid "%{size} reserved"
 msgstr "Rezervirano %{size}"
 
-#: src/window.cr:423
+#: src/DiskView/MainWindow.cs:695
 msgid "%{known}/%{total} measured"
 msgstr "Izmjereno %{known}/%{total}"
 
-#: src/window.cr:427
+#: src/DiskView/MainWindow.cs:703
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -175,7 +205,7 @@ msgstr ""
 "datotečni sustavi i sustavi na više uređaja nisu uključeni u ukupni iznos. "
 "Neparticionirani prostor nije dostupan prostor datotečnog sustava."
 
-#: src/window.cr:428
+#: src/DiskView/MainWindow.cs:706
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -183,162 +213,242 @@ msgstr ""
 "Microsoftove rezervirane particije nemaju datotečni sustav i nisu uključene "
 "u ukupnu iskorištenost."
 
-#: src/window.cr:449
+#: src/DiskView/MainWindow.cs:750
 msgid "Reserved partition · no filesystem"
 msgstr "Rezervirana particija · nema datotečnog sustava"
 
-#: src/window.cr:453
+#: src/DiskView/MainWindow.cs:754
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Montirajte ovaj datotečni sustav za prikaz iskorištenosti prostora."
 
-#: src/window.cr:466
+#: src/DiskView/MainWindow.cs:781
 msgid "%{size} filesystem size"
 msgstr "Veličina datotečnog sustava: %{size}"
 
-#: src/window.cr:471
+#: src/DiskView/MainWindow.cs:788
 msgid "Usage unavailable"
 msgstr "Podaci o iskorištenosti nisu dostupni"
 
-#: src/window.cr:481
+#: src/DiskView/MainWindow.cs:798 src/DiskView/MainWindow.cs:802
 msgid "Not mounted"
 msgstr "Nije montirano"
 
-#: src/window.cr:483
+#: src/DiskView/MainWindow.cs:799
 msgid "Used by %{devices}"
 msgstr "Koristi %{devices}"
 
-#: src/window.cr:485
+#: src/DiskView/MainWindow.cs:800
 msgid "Swap (active)"
 msgstr "Zamjenski prostor (aktivan)"
 
-#: src/window.cr:487
+#: src/DiskView/MainWindow.cs:801
 msgid "Encrypted (locked)"
 msgstr "Šifrirano (zaključano)"
 
-#: src/window.cr:494
+#: src/DiskView/MainWindow.cs:807
 msgid "Microsoft reserved (MSR)"
 msgstr "Microsoftova rezervirana particija (MSR)"
 
-#: src/window.cr:495
+#: src/DiskView/MainWindow.cs:808
 msgid "Microsoft basic data"
 msgstr "Microsoftovi osnovni podaci"
 
-#: src/window.cr:496
+#: src/DiskView/MainWindow.cs:809
 msgid "Windows recovery"
 msgstr "Oporavak sustava Windows"
 
-#: src/window.cr:497
+#: src/DiskView/MainWindow.cs:810
 msgid "EFI system partition"
 msgstr "EFI sistemska particija"
 
-#: src/window.cr:510
-msgid "The filesystem does not report disk usage."
-msgstr "Datotečni sustav ne prijavljuje iskorištenost prostora."
-
-#: src/window.cr:523
-msgid "Could not read filesystem."
-msgstr "Nije moguće očitati datotečni sustav."
-
-#: src/window.cr:554
-msgid "Could not open %{app}."
-msgstr "Nije moguće otvoriti %{app}."
-
-#: src/window.cr:565 src/window.cr:573
-msgid "Checking for updates…"
-msgstr "Provjera ažuriranja…"
-
-#: src/window.cr:597
-msgid "Version %{version} is available"
-msgstr "Dostupna je verzija %{version}"
-
-#: src/window.cr:598
-msgid "Update…"
-msgstr "Ažuriraj…"
-
-#: src/window.cr:606
-msgid "Disk View is up to date (%{version})."
-msgstr "Disk View je ažuran (%{version})."
-
-#: src/window.cr:611
-msgid "Could not check for updates: %{reason}"
-msgstr "Nije moguće provjeriti ažuriranja: %{reason}"
-
-#: src/window.cr:626
+#: src/DiskView/UpdateDialogs.cs:25
 msgid "Update Available"
 msgstr "Dostupno ažuriranje"
 
-#: src/window.cr:642
+#: src/DiskView/UpdateDialogs.cs:42
 msgid "New Version"
 msgstr "Nova verzija"
 
-#: src/window.cr:648
+#: src/DiskView/UpdateDialogs.cs:50
 msgid "Package"
 msgstr "Paket"
 
-#: src/window.cr:655
+#: src/DiskView/UpdateDialogs.cs:61
 msgid "What's New"
 msgstr "Što je novo"
 
-#: src/window.cr:711 src/window.cr:800
+#: src/DiskView/UpdateDialogs.cs:120 src/DiskView/UpdateDialogs.cs:223
 msgid "Later"
 msgstr "Kasnije"
 
-#: src/window.cr:715
+#: src/DiskView/UpdateDialogs.cs:124
 msgid "Download & Install"
 msgstr "Preuzmi i instaliraj"
 
-#: src/window.cr:720
+#: src/DiskView/UpdateDialogs.cs:129
 msgid "Restart Now"
 msgstr "Ponovno pokreni sada"
 
-#: src/window.cr:729
+#: src/DiskView/UpdateDialogs.cs:140
 msgid "Cancelling update…"
 msgstr "Otkazivanje ažuriranja…"
 
-#: src/window.cr:751 src/window.cr:784
+#: src/DiskView/UpdateDialogs.cs:170 src/DiskView/UpdateDialogs.cs:198
 msgid "Downloading update…"
 msgstr "Preuzimanje ažuriranja…"
 
-#: src/window.cr:753
+#: src/DiskView/UpdateDialogs.cs:172
 msgid "Cancel"
 msgstr "Odustani"
 
-#: src/window.cr:785
+#: src/DiskView/UpdateDialogs.cs:199
 msgid "Verifying SHA-256 checksum…"
 msgstr "Provjera SHA-256 kontrolnog zbroja…"
 
-#: src/window.cr:786
+#: src/DiskView/UpdateDialogs.cs:200
 msgid "Installing update…"
 msgstr "Instaliranje ažuriranja…"
 
-#: src/window.cr:809
+#: src/DiskView/UpdateDialogs.cs:231
 msgid "Update installed. Restart Disk View to use version %{version}."
-msgstr "Ažuriranje je instalirano. Ponovno pokrenite Disk View za korištenje verzije %{version}."
+msgstr ""
+"Ažuriranje je instalirano. Ponovno pokrenite Disk View za korištenje verzije "
+"%{version}."
 
-#: src/window.cr:818
+#: src/DiskView/UpdateDialogs.cs:241
 msgid "Update failed."
 msgstr "Ažuriranje nije uspjelo."
 
-#: src/window.cr:834
+#: src/DiskView/UpdateDialogs.cs:257
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Ažuriranja unutar aplikacije dostupna su samo za AppImage paket."
 
-#: src/window.cr:844
+#: src/DiskView/UpdateDialogs.cs:267
 msgid "Open Release Page"
 msgstr "Otvori stranicu izdanja"
 
-#: src/window.cr:869
+#: src/DiskView/UpdateDialogs.cs:296
 msgid "Could not open release page."
 msgstr "Nije moguće otvoriti stranicu izdanja."
 
-#: src/mount_service.cr:32
-msgid "UDisks2 is unavailable."
-msgstr "UDisks2 nije dostupan."
+#: src/DiskView/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI naredba"
 
-#: src/mount_service.cr:46
+#: src/DiskView/CliCommandDialog.cs:27
+msgid ""
+"Make the disk-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Čini naredbu disk-view dostupnom u terminalu kako biste mogli izravno pokretati CLI naredbe bez upisivanja flatpak run ili putanje AppImage datoteke."
+
+#: src/DiskView/CliCommandDialog.cs:39
+msgid "Status"
+msgstr "Status"
+
+#: src/DiskView/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Trenutni korisnik"
+
+#: src/DiskView/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Za cijeli sustav"
+
+#: src/DiskView/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Ukloni"
+
+#: src/DiskView/CliCommandDialog.cs:72 src/DiskView/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Instaliraj za cijeli sustav"
+
+#: src/DiskView/CliCommandDialog.cs:76 src/DiskView/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Instaliraj za korisnika"
+
+#: src/DiskView/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Instalirano za cijeli sustav (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Instalirano za cijeli sustav, potrebno ažuriranje (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Instalirano za trenutnog korisnika (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Instalirano za trenutnog korisnika, potrebno ažuriranje (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Upravlja druga instalacija"
+
+#: src/DiskView/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Nije instalirano"
+
+#: src/DiskView/CliCommandDialog.cs:113 src/DiskView/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Postojeća neupravljana datoteka na %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:115 src/DiskView/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Zastarjelo na %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:116 src/DiskView/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Nije instalirano (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Napomena: %{dir} trenutno nije u vašem PATH-u. Instalirajte za cijeli sustav ili ga dodajte u profil ljuske."
+
+#: src/DiskView/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Ažuriraj za korisnika"
+
+#: src/DiskView/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Ažuriraj za cijeli sustav"
+
+#: src/DiskView/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Autorizacija je otkazana."
+
+#: src/DiskView/CliCommandDialog.cs:189 src/DiskView/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Nije moguće instalirati CLI naredbu."
+
+#: src/DiskView/CliCommandDialog.cs:191 src/DiskView/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI naredba instalirana na %{path}."
+
+#: src/DiskView/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Nije moguće ukloniti CLI naredbu."
+
+#: src/DiskView/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI naredba uklonjena."
+
+#: src/DiskView.Core/Storage/MountService.cs:72
+msgid "This filesystem cannot be mounted or unmounted here."
+msgstr "Ovaj datotečni sustav ovdje nije moguće montirati ni odmontirati."
+
+#: src/DiskView.Core/Storage/MountService.cs:127
 msgid "The filesystem is no longer available."
 msgstr "Datotečni sustav više nije dostupan."
 
-#: src/mount_service.cr:84
-msgid "This filesystem cannot be mounted or unmounted here."
-msgstr "Ovaj datotečni sustav ovdje nije moguće montirati ni odmontirati."
+#: src/DiskView.Core/Storage/MountService.cs:158
+msgid "UDisks2 is unavailable."
+msgstr "UDisks2 nije dostupan."
+
+#~ msgid "The filesystem does not report disk usage."
+#~ msgstr "Datotečni sustav ne prijavljuje iskorištenost prostora."
+
+#~ msgid "Could not read filesystem."
+#~ msgstr "Nije moguće očitati datotečni sustav."

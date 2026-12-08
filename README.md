@@ -123,8 +123,11 @@ For building and installing from source, see [Contributing](CONTRIBUTING.md).
 
 ## Usage
 
-Use the header-bar menu for **Refresh**, **Check for Updates**, **About Disk View**
-and **Close**. In AppImage builds, Disk View checks GitHub Releases automatically
+Use the header-bar menu for **Refresh**, **CLI Command…**, **Check for Updates**, **About Disk View**
+and **Close**. When you launch the **Flatpak** or **AppImage**, Disk View automatically sets up
+`~/.local/bin/disk-view` (without overwriting unmanaged files) so you can run `disk-view` directly
+in your terminal; you can also install it system-wide in `/usr/local/bin/disk-view` or remove it
+from **CLI Command…** or via `--cli-command`. In AppImage builds, Disk View checks GitHub Releases automatically
 at most once every 24 hours and can download, SHA-256-verify and replace itself in
 place. In Flatpak builds, **Check for Updates** opens GNOME Software or Discover on
 Disk View's page when available. Keyboard shortcuts: `Ctrl+R` to refresh, `F1` for
@@ -143,6 +146,9 @@ disk-view --details --units=gib
 disk-view --check-update
 disk-view --check-update --format=json
 disk-view --self-update --yes
+disk-view --cli-command
+disk-view --cli-command --install [--system]
+disk-view --cli-command --remove
 ```
 
 For Flatpak, use `flatpak run de.magynhard.DiskView` in place of `disk-view` and

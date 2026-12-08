@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
-"POT-Creation-Date: 2026-12-02 17:57+0100\n"
+"POT-Creation-Date: 2026-12-08 06:23+0100\n"
 "PO-Revision-Date: 2026-10-25 00:00+0000\n"
 "Last-Translator: Matthäus J. N. Beyrle\n"
 "Language-Team: Polish\n"
@@ -13,47 +13,95 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 "
 "|| n%100>14) ? 1 : 2);\n"
 
-#: src/window.cr:68 src/window.cr:75
+#: src/DiskView/MainWindow.cs:81 src/DiskView/MainWindow.cs:89
 msgid "Refresh"
 msgstr "Odśwież"
 
-#: src/window.cr:73
+#: src/DiskView/MainWindow.cs:87
 msgid "Main menu"
 msgstr "Menu główne"
 
-#: src/window.cr:77
+#: src/DiskView/MainWindow.cs:90
+msgid "CLI Command…"
+msgstr "Polecenie CLI…"
+
+#: src/DiskView/MainWindow.cs:93
 msgid "Check for Updates"
 msgstr "Sprawdź aktualizacje"
 
-#: src/window.cr:79
+#: src/DiskView/MainWindow.cs:96
 msgid "About Disk View"
 msgstr "O programie Disk View"
 
-#: src/window.cr:80 src/window.cr:325 src/window.cr:840
+#: src/DiskView/MainWindow.cs:97 src/DiskView/MainWindow.cs:545
+#: src/DiskView/UpdateDialogs.cs:263
 msgid "Close"
 msgstr "Zamknij"
 
-#: src/window.cr:91
+#: src/DiskView/MainWindow.cs:109
 msgid "Drives & Partitions"
 msgstr "Dyski i partycje"
 
-#: src/window.cr:97
+#: src/DiskView/MainWindow.cs:116
 msgid "Size units"
 msgstr "Jednostki rozmiaru"
 
-#: src/window.cr:100
+#: src/DiskView/MainWindow.cs:120
 msgid "Gibibytes (GiB)"
 msgstr "Gibibajty (GiB)"
 
-#: src/window.cr:102
+#: src/DiskView/MainWindow.cs:122
 msgid "Gigabytes (GB)"
 msgstr "Gigabajty (GB)"
 
-#: src/window.cr:118
+#: src/DiskView/MainWindow.cs:148
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Zajęte miejsce · automatyczne odświeżanie co 15 sekund"
 
-#: src/window.cr:200
+#: src/DiskView/MainWindow.cs:260
+msgid "Other filesystems / Network"
+msgstr "Inne systemy plików / Sieć"
+
+#: src/DiskView/MainWindow.cs:272
+msgid "%{count} drive"
+msgid_plural "%{count} drives"
+msgstr[0] "%{count} dysk"
+msgstr[1] "%{count} dyski"
+msgstr[2] "%{count} dysków"
+
+#: src/DiskView/MainWindow.cs:271
+msgid "%{drives} · Updated %{time}"
+msgstr "%{drives} · Zaktualizowano o %{time}"
+
+#: src/DiskView/MainWindow.cs:277
+msgid "Could not read drives: %{error}"
+msgstr "Nie można odczytać dysków: %{error}"
+
+#: src/DiskView/MainWindow.cs:287
+msgid "Could not open %{app}."
+msgstr "Nie udało się otworzyć %{app}."
+
+#: src/DiskView/MainWindow.cs:302 src/DiskView/MainWindow.cs:315
+msgid "Checking for updates…"
+msgstr "Sprawdzanie aktualizacji…"
+
+#: src/DiskView/MainWindow.cs:347
+msgid "Version %{version} is available"
+msgstr "Dostępna jest wersja %{version}"
+
+#: src/DiskView/MainWindow.cs:348
+msgid "Update…"
+msgstr "Aktualizuj…"
+
+#: src/DiskView/MainWindow.cs:362
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View jest aktualny (%{version})."
+
+#: src/DiskView/MainWindow.cs:368
+msgid "Could not check for updates: %{reason}"
+msgstr "Nie udało się sprawdzić aktualizacji: %{reason}"
+
+#: src/DiskView/MainWindow.cs:413
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with C#, GTK4 and libadwaita."
@@ -61,70 +109,51 @@ msgstr ""
 "Dyski, partycje i zajętość miejsca w jednym widoku.\n"
 "Opracowano przy użyciu C#, GTK4 i libadwaita."
 
-#: src/window.cr:229
-msgid "Other filesystems / Network"
-msgstr "Inne systemy plików / Sieć"
-
-#: src/window.cr:237
-msgid "%{count} drive"
-msgid_plural "%{count} drives"
-msgstr[0] "%{count} dysk"
-msgstr[1] "%{count} dyski"
-msgstr[2] "%{count} dysków"
-
-#: src/window.cr:237
-msgid "%{drives} · Updated %{time}"
-msgstr "%{drives} · Zaktualizowano o %{time}"
-
-#: src/window.cr:239
-msgid "Could not read drives: %{error}"
-msgstr "Nie można odczytać dysków: %{error}"
-
-#: src/window.cr:269
+#: src/DiskView/MainWindow.cs:464
 msgid "Reading …"
 msgstr "Odczytywanie…"
 
-#: src/window.cr:296
+#: src/DiskView/MainWindow.cs:492
 msgid "System filesystems cannot be unmounted here."
 msgstr "Nie można tutaj odmontować systemowych systemów plików."
 
-#: src/window.cr:298
+#: src/DiskView/MainWindow.cs:494
 msgid "No mountable filesystem"
 msgstr "Brak systemu plików do zamontowania"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Unmount all filesystems"
 msgstr "Odmontuj wszystkie systemy plików"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Mount all filesystems"
 msgstr "Zamontuj wszystkie systemy plików"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Unmount filesystem"
 msgstr "Odmontuj system plików"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Mount filesystem"
 msgstr "Zamontuj system plików"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:520
 msgid "Mounting filesystems …"
 msgstr "Montowanie systemów plików…"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:521
 msgid "Unmounting filesystems …"
 msgstr "Odmontowywanie systemów plików…"
 
-#: src/window.cr:322
+#: src/DiskView/MainWindow.cs:538
 msgid "Filesystem operation completed"
 msgstr "Operacja na systemach plików zakończona"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:543
 msgid "Filesystem operation failed"
 msgstr "Operacja na systemach plików nie powiodła się"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:544
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -132,43 +161,44 @@ msgstr ""
 "Następujące operacje nie powiodły się:\n"
 "%{errors}"
 
-#: src/window.cr:384 src/window.cr:425 src/window.cr:464
+#: src/DiskView/MainWindow.cs:638 src/DiskView/MainWindow.cs:699
+#: src/DiskView/MainWindow.cs:772
 msgid "%{size} total"
 msgstr "%{size} łącznie"
 
-#: src/window.cr:385 src/window.cr:451
+#: src/DiskView/MainWindow.cs:639 src/DiskView/MainWindow.cs:751
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Zajętość nieznana"
 
-#: src/window.cr:411
+#: src/DiskView/MainWindow.cs:678
 msgid "Not mounted · usage unavailable"
 msgstr "Niezamontowany · zajętość niedostępna"
 
-#: src/window.cr:413
+#: src/DiskView/MainWindow.cs:679
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Zajętość nieznana · brak systemów plików możliwych do zmierzenia"
 
-#: src/window.cr:417 src/window.cr:462
+#: src/DiskView/MainWindow.cs:685 src/DiskView/MainWindow.cs:768
 msgid "%{size} used (%{percent} %%)"
 msgstr "%{size} zajęte (%{percent} %%)"
 
-#: src/window.cr:419
+#: src/DiskView/MainWindow.cs:686
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Co najmniej %{size} zajęte (%{percent} %%)"
 
-#: src/window.cr:421 src/window.cr:463
+#: src/DiskView/MainWindow.cs:687 src/DiskView/MainWindow.cs:769
 msgid "%{size} available"
 msgstr "%{size} dostępne"
 
-#: src/window.cr:422 src/window.cr:465
+#: src/DiskView/MainWindow.cs:690 src/DiskView/MainWindow.cs:777
 msgid "%{size} reserved"
 msgstr "%{size} zarezerwowane"
 
-#: src/window.cr:423
+#: src/DiskView/MainWindow.cs:695
 msgid "%{known}/%{total} measured"
 msgstr "%{known}/%{total} zmierzono"
 
-#: src/window.cr:427
+#: src/DiskView/MainWindow.cs:703
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -178,7 +208,7 @@ msgstr ""
 "systemy plików oraz systemy plików obejmujące wiele urządzeń są wyłączone z "
 "sumy. Miejsce bez partycji nie jest dostępnym miejscem systemu plików."
 
-#: src/window.cr:428
+#: src/DiskView/MainWindow.cs:706
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -186,162 +216,242 @@ msgstr ""
 "Partycje zarezerwowane przez Microsoft nie mają systemu plików i nie są "
 "uwzględniane w całkowitej zajętości."
 
-#: src/window.cr:449
+#: src/DiskView/MainWindow.cs:750
 msgid "Reserved partition · no filesystem"
 msgstr "Partycja zarezerwowana · brak systemu plików"
 
-#: src/window.cr:453
+#: src/DiskView/MainWindow.cs:754
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Zamontuj ten system plików, aby odczytać zajętość miejsca."
 
-#: src/window.cr:466
+#: src/DiskView/MainWindow.cs:781
 msgid "%{size} filesystem size"
 msgstr "%{size} — rozmiar systemu plików"
 
-#: src/window.cr:471
+#: src/DiskView/MainWindow.cs:788
 msgid "Usage unavailable"
 msgstr "Zajętość niedostępna"
 
-#: src/window.cr:481
+#: src/DiskView/MainWindow.cs:798 src/DiskView/MainWindow.cs:802
 msgid "Not mounted"
 msgstr "Niezamontowany"
 
-#: src/window.cr:483
+#: src/DiskView/MainWindow.cs:799
 msgid "Used by %{devices}"
 msgstr "Używany przez %{devices}"
 
-#: src/window.cr:485
+#: src/DiskView/MainWindow.cs:800
 msgid "Swap (active)"
 msgstr "Pamięć wymiany (aktywna)"
 
-#: src/window.cr:487
+#: src/DiskView/MainWindow.cs:801
 msgid "Encrypted (locked)"
 msgstr "Zaszyfrowany (zablokowany)"
 
-#: src/window.cr:494
+#: src/DiskView/MainWindow.cs:807
 msgid "Microsoft reserved (MSR)"
 msgstr "Zarezerwowana przez Microsoft (MSR)"
 
-#: src/window.cr:495
+#: src/DiskView/MainWindow.cs:808
 msgid "Microsoft basic data"
 msgstr "Podstawowe dane Microsoft"
 
-#: src/window.cr:496
+#: src/DiskView/MainWindow.cs:809
 msgid "Windows recovery"
 msgstr "Odzyskiwanie Windows"
 
-#: src/window.cr:497
+#: src/DiskView/MainWindow.cs:810
 msgid "EFI system partition"
 msgstr "Partycja systemowa EFI"
 
-#: src/window.cr:510
-msgid "The filesystem does not report disk usage."
-msgstr "System plików nie udostępnia informacji o zajętości miejsca."
-
-#: src/window.cr:523
-msgid "Could not read filesystem."
-msgstr "Nie można odczytać systemu plików."
-
-#: src/window.cr:554
-msgid "Could not open %{app}."
-msgstr "Nie udało się otworzyć %{app}."
-
-#: src/window.cr:565 src/window.cr:573
-msgid "Checking for updates…"
-msgstr "Sprawdzanie aktualizacji…"
-
-#: src/window.cr:597
-msgid "Version %{version} is available"
-msgstr "Dostępna jest wersja %{version}"
-
-#: src/window.cr:598
-msgid "Update…"
-msgstr "Aktualizuj…"
-
-#: src/window.cr:606
-msgid "Disk View is up to date (%{version})."
-msgstr "Disk View jest aktualny (%{version})."
-
-#: src/window.cr:611
-msgid "Could not check for updates: %{reason}"
-msgstr "Nie udało się sprawdzić aktualizacji: %{reason}"
-
-#: src/window.cr:626
+#: src/DiskView/UpdateDialogs.cs:25
 msgid "Update Available"
 msgstr "Dostępna aktualizacja"
 
-#: src/window.cr:642
+#: src/DiskView/UpdateDialogs.cs:42
 msgid "New Version"
 msgstr "Nowa wersja"
 
-#: src/window.cr:648
+#: src/DiskView/UpdateDialogs.cs:50
 msgid "Package"
 msgstr "Pakiet"
 
-#: src/window.cr:655
+#: src/DiskView/UpdateDialogs.cs:61
 msgid "What's New"
 msgstr "Co nowego"
 
-#: src/window.cr:711 src/window.cr:800
+#: src/DiskView/UpdateDialogs.cs:120 src/DiskView/UpdateDialogs.cs:223
 msgid "Later"
 msgstr "Później"
 
-#: src/window.cr:715
+#: src/DiskView/UpdateDialogs.cs:124
 msgid "Download & Install"
 msgstr "Pobierz i zainstaluj"
 
-#: src/window.cr:720
+#: src/DiskView/UpdateDialogs.cs:129
 msgid "Restart Now"
 msgstr "Uruchom ponownie teraz"
 
-#: src/window.cr:729
+#: src/DiskView/UpdateDialogs.cs:140
 msgid "Cancelling update…"
 msgstr "Anulowanie aktualizacji…"
 
-#: src/window.cr:751 src/window.cr:784
+#: src/DiskView/UpdateDialogs.cs:170 src/DiskView/UpdateDialogs.cs:198
 msgid "Downloading update…"
 msgstr "Pobieranie aktualizacji…"
 
-#: src/window.cr:753
+#: src/DiskView/UpdateDialogs.cs:172
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: src/window.cr:785
+#: src/DiskView/UpdateDialogs.cs:199
 msgid "Verifying SHA-256 checksum…"
 msgstr "Weryfikowanie sumy kontrolnej SHA-256…"
 
-#: src/window.cr:786
+#: src/DiskView/UpdateDialogs.cs:200
 msgid "Installing update…"
 msgstr "Instalowanie aktualizacji…"
 
-#: src/window.cr:809
+#: src/DiskView/UpdateDialogs.cs:231
 msgid "Update installed. Restart Disk View to use version %{version}."
-msgstr "Zainstalowano aktualizację. Uruchom ponownie Disk View, aby używać wersji %{version}."
+msgstr ""
+"Zainstalowano aktualizację. Uruchom ponownie Disk View, aby używać wersji %"
+"{version}."
 
-#: src/window.cr:818
+#: src/DiskView/UpdateDialogs.cs:241
 msgid "Update failed."
 msgstr "Aktualizacja nie powiodła się."
 
-#: src/window.cr:834
+#: src/DiskView/UpdateDialogs.cs:257
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Aktualizacje w aplikacji są dostępne tylko dla pakietu AppImage."
 
-#: src/window.cr:844
+#: src/DiskView/UpdateDialogs.cs:267
 msgid "Open Release Page"
 msgstr "Otwórz stronę wydania"
 
-#: src/window.cr:869
+#: src/DiskView/UpdateDialogs.cs:296
 msgid "Could not open release page."
 msgstr "Nie udało się otworzyć strony wydania."
 
-#: src/mount_service.cr:32
-msgid "UDisks2 is unavailable."
-msgstr "UDisks2 jest niedostępny."
+#: src/DiskView/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "Polecenie CLI"
 
-#: src/mount_service.cr:46
+#: src/DiskView/CliCommandDialog.cs:27
+msgid ""
+"Make the disk-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Udostępnia polecenie disk-view w terminalu, aby uruchamiać polecenia CLI bezpośrednio bez wpisywania flatpak run ani ścieżki do AppImage."
+
+#: src/DiskView/CliCommandDialog.cs:39
+msgid "Status"
+msgstr "Stan"
+
+#: src/DiskView/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Bieżący użytkownik"
+
+#: src/DiskView/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Dla całego systemu"
+
+#: src/DiskView/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Usuń"
+
+#: src/DiskView/CliCommandDialog.cs:72 src/DiskView/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Zainstaluj dla całego systemu"
+
+#: src/DiskView/CliCommandDialog.cs:76 src/DiskView/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Zainstaluj dla użytkownika"
+
+#: src/DiskView/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Zainstalowano dla całego systemu (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Zainstalowano dla całego systemu, wymaga aktualizacji (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Zainstalowano dla bieżącego użytkownika (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Zainstalowano dla bieżącego użytkownika, wymaga aktualizacji (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Zarządzane przez inną instalację"
+
+#: src/DiskView/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Nie zainstalowano"
+
+#: src/DiskView/CliCommandDialog.cs:113 src/DiskView/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Istniejący niezarządzany plik w %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:115 src/DiskView/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Nieaktualne w %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:116 src/DiskView/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Nie zainstalowano (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Uwaga: %{dir} nie znajduje się obecnie w zmiennej PATH. Zainstaluj dla całego systemu lub dodaj ten katalog do profilu powłoki."
+
+#: src/DiskView/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Zaktualizuj dla użytkownika"
+
+#: src/DiskView/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Zaktualizuj dla całego systemu"
+
+#: src/DiskView/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Uwierzytelnianie zostało anulowane."
+
+#: src/DiskView/CliCommandDialog.cs:189 src/DiskView/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Nie udało się zainstalować polecenia CLI."
+
+#: src/DiskView/CliCommandDialog.cs:191 src/DiskView/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "Zainstalowano polecenie CLI w %{path}."
+
+#: src/DiskView/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Nie udało się usunąć polecenia CLI."
+
+#: src/DiskView/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "Usunięto polecenie CLI."
+
+#: src/DiskView.Core/Storage/MountService.cs:72
+msgid "This filesystem cannot be mounted or unmounted here."
+msgstr "Tego systemu plików nie można tutaj zamontować ani odmontować."
+
+#: src/DiskView.Core/Storage/MountService.cs:127
 msgid "The filesystem is no longer available."
 msgstr "System plików nie jest już dostępny."
 
-#: src/mount_service.cr:84
-msgid "This filesystem cannot be mounted or unmounted here."
-msgstr "Tego systemu plików nie można tutaj zamontować ani odmontować."
+#: src/DiskView.Core/Storage/MountService.cs:158
+msgid "UDisks2 is unavailable."
+msgstr "UDisks2 jest niedostępny."
+
+#~ msgid "The filesystem does not report disk usage."
+#~ msgstr "System plików nie udostępnia informacji o zajętości miejsca."
+
+#~ msgid "Could not read filesystem."
+#~ msgstr "Nie można odczytać systemu plików."

@@ -1,4 +1,5 @@
 using DiskView;
+using DiskView.Core.Cli;
 using DiskView.Core.Models;
 using DiskView.Core.Updater;
 
@@ -44,6 +45,15 @@ public static class Program
             "https://github.com/magynhard/disk-view/releases/download/9.9.9/Disk_View-9.9.9-x86_64.AppImage.sha256",
             45_000_000UL);
 
+        var fakeAppImage = Path.Combine(tempDir, "fake.AppImage");
+        var cliCmdMgr = new CliCommandManager(
+            userBinDir: Path.Combine(tempDir, "user-bin"),
+            systemBinDir: Path.Combine(tempDir, "sys-bin"),
+            optOutPath: Path.Combine(tempDir, "cli-command-disabled"),
+            runtime: RuntimeKind.AppImage,
+            execTarget: fakeAppImage,
+            pathEnvOverride: Path.Combine(tempDir, "user-bin"));
+
         var options = new MainWindowOptions(
             InventoryLoader: () => inventory,
             UsageLoader: (disk, _) => disk.Source switch
@@ -56,8 +66,9 @@ public static class Program
             UpdateState: new UpdateState(Path.Combine(tempDir, "update-check.json")),
             UpdateRuntime: RuntimeKind.AppImage,
             AutoCheckUpdates: false,
-            UpdateChecker: _ => new UpdateCheckResult(Metadata.Version, true, rel, RuntimeKind.AppImage, Path.Combine(tempDir, "fake.AppImage")),
-            EnableAutoRefresh: false);
+            UpdateChecker: _ => new UpdateCheckResult(Metadata.Version, true, rel, RuntimeKind.AppImage, fakeAppImage),
+            EnableAutoRefresh: false,
+            CliCommandManager: cliCmdMgr);
 
         var app = new DiskViewApp(options);
         var passed = false;
@@ -108,7 +119,12 @@ public static class Program
                             throw new InvalidOperationException("Update banner did not reveal after update check.");
                         }
 
-                        Console.WriteLine("PASS: DiskView GTK4/libadwaita UI smoke test (drives, expansion preservation, GiB/GB toggle, update banner)");
+                        if (!CliCommandManager.IsManagedWrapper(cliCmdMgr.UserCommandPath))
+                        {
+                            throw new InvalidOperationException("Startup auto-install did not create disk-view CLI command wrapper.");
+                        }
+
+                        Console.WriteLine("PASS: DiskView GTK4/libadwaita UI smoke test (drives, expansion preservation, GiB/GB toggle, update banner, CLI command auto-install)");
                         passed = true;
                     }
                     catch (Exception ex)

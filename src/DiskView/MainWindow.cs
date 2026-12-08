@@ -30,6 +30,8 @@ public sealed class MainWindow
     private readonly Func<UpdateReleaseInfo, string, CancellationToken, Action<UpdateProgress>, string> _updateInstaller;
     private readonly Func<SoftwareCenterInfo, bool> _softwareCenterLauncher;
     private readonly Func<string, bool> _appRelauncher;
+    private readonly CliCommandManager _cliCommandManager;
+    private readonly bool _autoInstallCliCommand;
 
     private SizeUnit _sizeUnit;
     private bool _closed;
@@ -56,6 +58,8 @@ public sealed class MainWindow
         _updateInstaller = options.UpdateInstaller ?? ((rel, target, ct, onProg) => Updater.InstallAppImageUpdate(rel, target, onProg, ct));
         _softwareCenterLauncher = options.SoftwareCenterLauncher ?? Updater.LaunchSoftwareCenter;
         _appRelauncher = options.AppRelauncher ?? Updater.RelaunchAppImage;
+        _cliCommandManager = options.CliCommandManager ?? new CliCommandManager(runtime: _updateRuntime);
+        _autoInstallCliCommand = options.AutoInstallCliCommand;
 
         _sizeUnit = UserPreferences.LoadSizeUnit();
 
@@ -83,6 +87,7 @@ public sealed class MainWindow
         menuBtn.SetTooltipText(Translate("Main menu"));
         var menuModel = Gio.Menu.New();
         menuModel.Append(Translate("Refresh"), "win.refresh");
+        menuModel.Append(Translate("CLI Command…"), "win.cli-command");
         if (_updateRuntime != RuntimeKind.Flatpak || _softwareCenter is not null)
         {
             menuModel.Append(Translate("Check for Updates"), "win.check-updates");
@@ -210,6 +215,7 @@ public sealed class MainWindow
 
         Reload();
         ScheduleDailyUpdateCheck();
+        ScheduleAutoCliCommandSync();
     }
 
     public void Present() => Window.Present();
@@ -372,6 +378,10 @@ public sealed class MainWindow
         var refresh = Gio.SimpleAction.New("refresh", null);
         refresh.OnActivate += (_, _) => Reload();
         Window.AddAction(refresh);
+
+        var cliCommand = Gio.SimpleAction.New("cli-command", null);
+        cliCommand.OnActivate += (_, _) => CliCommandDialog.Present(Window, _cliCommandManager, () => _closed, ShowToast);
+        Window.AddAction(cliCommand);
 
         var checkUpdates = Gio.SimpleAction.New("check-updates", null);
         checkUpdates.OnActivate += (_, _) => HandleCheckUpdatesAction();
@@ -876,6 +886,17 @@ public sealed class MainWindow
         }
 
         TriggerUpdateCheck(manual: false);
+    }
+
+    private void ScheduleAutoCliCommandSync()
+    {
+        if (!_autoInstallCliCommand)
+        {
+            return;
+        }
+
+        var manager = _cliCommandManager;
+        _ = Task.Run(() => manager.SyncOnStartup());
     }
 
     private void OpenUpdateDialog(UpdateCheckResult result)

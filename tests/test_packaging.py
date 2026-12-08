@@ -64,6 +64,7 @@ class PackagingTests(unittest.TestCase):
             permissions = manifest["finish-args"]
             self.assertIn("--filesystem=host-root:ro", permissions)
             self.assertIn("--filesystem=/run/udev:ro", permissions)
+            self.assertIn("--filesystem=~/.local/bin:create", permissions)
             self.assertIn("--talk-name=org.freedesktop.Flatpak", permissions)
             self.assertIn("--system-talk-name=org.freedesktop.UDisks2", permissions)
             self.assertIn("--require-version=1.17.0", permissions)

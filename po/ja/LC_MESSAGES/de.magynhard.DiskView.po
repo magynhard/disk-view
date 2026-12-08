@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
-"POT-Creation-Date: 2026-12-02 17:57+0100\n"
+"POT-Creation-Date: 2026-12-08 06:23+0100\n"
 "PO-Revision-Date: 2026-10-25 00:00+0000\n"
 "Last-Translator: Matthäus J. N. Beyrle\n"
 "Language-Team: Japanese\n"
@@ -12,47 +12,93 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/window.cr:68 src/window.cr:75
+#: src/DiskView/MainWindow.cs:81 src/DiskView/MainWindow.cs:89
 msgid "Refresh"
 msgstr "更新"
 
-#: src/window.cr:73
+#: src/DiskView/MainWindow.cs:87
 msgid "Main menu"
 msgstr "メインメニュー"
 
-#: src/window.cr:77
+#: src/DiskView/MainWindow.cs:90
+msgid "CLI Command…"
+msgstr "CLI コマンド…"
+
+#: src/DiskView/MainWindow.cs:93
 msgid "Check for Updates"
 msgstr "更新を確認"
 
-#: src/window.cr:79
+#: src/DiskView/MainWindow.cs:96
 msgid "About Disk View"
 msgstr "Disk View について"
 
-#: src/window.cr:80 src/window.cr:325 src/window.cr:840
+#: src/DiskView/MainWindow.cs:97 src/DiskView/MainWindow.cs:545
+#: src/DiskView/UpdateDialogs.cs:263
 msgid "Close"
 msgstr "閉じる"
 
-#: src/window.cr:91
+#: src/DiskView/MainWindow.cs:109
 msgid "Drives & Partitions"
 msgstr "ドライブとパーティション"
 
-#: src/window.cr:97
+#: src/DiskView/MainWindow.cs:116
 msgid "Size units"
 msgstr "サイズの単位"
 
-#: src/window.cr:100
+#: src/DiskView/MainWindow.cs:120
 msgid "Gibibytes (GiB)"
 msgstr "ギビバイト (GiB)"
 
-#: src/window.cr:102
+#: src/DiskView/MainWindow.cs:122
 msgid "Gigabytes (GB)"
 msgstr "ギガバイト (GB)"
 
-#: src/window.cr:118
+#: src/DiskView/MainWindow.cs:148
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "使用済み領域 · 15秒ごとに自動更新"
 
-#: src/window.cr:200
+#: src/DiskView/MainWindow.cs:260
+msgid "Other filesystems / Network"
+msgstr "その他のファイルシステム / ネットワーク"
+
+#: src/DiskView/MainWindow.cs:272
+msgid "%{count} drive"
+msgid_plural "%{count} drives"
+msgstr[0] "%{count} 台のドライブ"
+
+#: src/DiskView/MainWindow.cs:271
+msgid "%{drives} · Updated %{time}"
+msgstr "%{drives} · 更新時刻 %{time}"
+
+#: src/DiskView/MainWindow.cs:277
+msgid "Could not read drives: %{error}"
+msgstr "ドライブを読み取れませんでした：%{error}"
+
+#: src/DiskView/MainWindow.cs:287
+msgid "Could not open %{app}."
+msgstr "%{app} を開けませんでした。"
+
+#: src/DiskView/MainWindow.cs:302 src/DiskView/MainWindow.cs:315
+msgid "Checking for updates…"
+msgstr "更新を確認中…"
+
+#: src/DiskView/MainWindow.cs:347
+msgid "Version %{version} is available"
+msgstr "バージョン %{version} が利用可能です"
+
+#: src/DiskView/MainWindow.cs:348
+msgid "Update…"
+msgstr "更新…"
+
+#: src/DiskView/MainWindow.cs:362
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View は最新です (%{version})。"
+
+#: src/DiskView/MainWindow.cs:368
+msgid "Could not check for updates: %{reason}"
+msgstr "更新を確認できませんでした: %{reason}"
+
+#: src/DiskView/MainWindow.cs:413
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with C#, GTK4 and libadwaita."
@@ -60,68 +106,51 @@ msgstr ""
 "ドライブ、パーティション、ディスク使用量をひと目で確認できます。\n"
 "C#、GTK4、libadwaita で開発されています。"
 
-#: src/window.cr:229
-msgid "Other filesystems / Network"
-msgstr "その他のファイルシステム / ネットワーク"
-
-#: src/window.cr:237
-msgid "%{count} drive"
-msgid_plural "%{count} drives"
-msgstr[0] "%{count} 台のドライブ"
-
-#: src/window.cr:237
-msgid "%{drives} · Updated %{time}"
-msgstr "%{drives} · 更新時刻 %{time}"
-
-#: src/window.cr:239
-msgid "Could not read drives: %{error}"
-msgstr "ドライブを読み取れませんでした：%{error}"
-
-#: src/window.cr:269
+#: src/DiskView/MainWindow.cs:464
 msgid "Reading …"
 msgstr "読み取り中…"
 
-#: src/window.cr:296
+#: src/DiskView/MainWindow.cs:492
 msgid "System filesystems cannot be unmounted here."
 msgstr "システムのファイルシステムはここではマウント解除できません。"
 
-#: src/window.cr:298
+#: src/DiskView/MainWindow.cs:494
 msgid "No mountable filesystem"
 msgstr "マウント可能なファイルシステムがありません"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Unmount all filesystems"
 msgstr "すべてのファイルシステムをマウント解除"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Mount all filesystems"
 msgstr "すべてのファイルシステムをマウント"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Unmount filesystem"
 msgstr "ファイルシステムをマウント解除"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Mount filesystem"
 msgstr "ファイルシステムをマウント"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:520
 msgid "Mounting filesystems …"
 msgstr "ファイルシステムをマウント中…"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:521
 msgid "Unmounting filesystems …"
 msgstr "ファイルシステムをマウント解除中…"
 
-#: src/window.cr:322
+#: src/DiskView/MainWindow.cs:538
 msgid "Filesystem operation completed"
 msgstr "ファイルシステムの操作が完了しました"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:543
 msgid "Filesystem operation failed"
 msgstr "ファイルシステムの操作に失敗しました"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:544
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -129,43 +158,44 @@ msgstr ""
 "次の操作に失敗しました：\n"
 "%{errors}"
 
-#: src/window.cr:384 src/window.cr:425 src/window.cr:464
+#: src/DiskView/MainWindow.cs:638 src/DiskView/MainWindow.cs:699
+#: src/DiskView/MainWindow.cs:772
 msgid "%{size} total"
 msgstr "合計 %{size}"
 
-#: src/window.cr:385 src/window.cr:451
+#: src/DiskView/MainWindow.cs:639 src/DiskView/MainWindow.cs:751
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · 使用量不明"
 
-#: src/window.cr:411
+#: src/DiskView/MainWindow.cs:678
 msgid "Not mounted · usage unavailable"
 msgstr "未マウント · 使用量を取得できません"
 
-#: src/window.cr:413
+#: src/DiskView/MainWindow.cs:679
 msgid "Usage unknown · no measurable filesystems"
 msgstr "使用量不明 · 測定可能なファイルシステムがありません"
 
-#: src/window.cr:417 src/window.cr:462
+#: src/DiskView/MainWindow.cs:685 src/DiskView/MainWindow.cs:768
 msgid "%{size} used (%{percent} %%)"
 msgstr "%{size} 使用中（%{percent} %%）"
 
-#: src/window.cr:419
+#: src/DiskView/MainWindow.cs:686
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "少なくとも %{size} 使用中（%{percent} %%）"
 
-#: src/window.cr:421 src/window.cr:463
+#: src/DiskView/MainWindow.cs:687 src/DiskView/MainWindow.cs:769
 msgid "%{size} available"
 msgstr "%{size} 利用可能"
 
-#: src/window.cr:422 src/window.cr:465
+#: src/DiskView/MainWindow.cs:690 src/DiskView/MainWindow.cs:777
 msgid "%{size} reserved"
 msgstr "%{size} 予約済み"
 
-#: src/window.cr:423
+#: src/DiskView/MainWindow.cs:695
 msgid "%{known}/%{total} measured"
 msgstr "%{known}/%{total} 測定済み"
 
-#: src/window.cr:427
+#: src/DiskView/MainWindow.cs:703
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -175,7 +205,7 @@ msgstr ""
 "テムや複数のデバイスにまたがるファイルシステムは合計に含まれません。未割り当"
 "て領域はファイルシステムの利用可能領域ではありません。"
 
-#: src/window.cr:428
+#: src/DiskView/MainWindow.cs:706
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -183,163 +213,243 @@ msgstr ""
 "Microsoft 予約パーティションにはファイルシステムがないため、合計使用量から除"
 "外されます。"
 
-#: src/window.cr:449
+#: src/DiskView/MainWindow.cs:750
 msgid "Reserved partition · no filesystem"
 msgstr "予約パーティション · ファイルシステムなし"
 
-#: src/window.cr:453
+#: src/DiskView/MainWindow.cs:754
 msgid "Mount this filesystem to read its disk usage."
 msgstr ""
 "ディスク使用量を確認するには、このファイルシステムをマウントしてください。"
 
-#: src/window.cr:466
+#: src/DiskView/MainWindow.cs:781
 msgid "%{size} filesystem size"
 msgstr "ファイルシステムのサイズ %{size}"
 
-#: src/window.cr:471
+#: src/DiskView/MainWindow.cs:788
 msgid "Usage unavailable"
 msgstr "使用量を取得できません"
 
-#: src/window.cr:481
+#: src/DiskView/MainWindow.cs:798 src/DiskView/MainWindow.cs:802
 msgid "Not mounted"
 msgstr "未マウント"
 
-#: src/window.cr:483
+#: src/DiskView/MainWindow.cs:799
 msgid "Used by %{devices}"
 msgstr "%{devices} が使用中"
 
-#: src/window.cr:485
+#: src/DiskView/MainWindow.cs:800
 msgid "Swap (active)"
 msgstr "スワップ（有効）"
 
-#: src/window.cr:487
+#: src/DiskView/MainWindow.cs:801
 msgid "Encrypted (locked)"
 msgstr "暗号化済み（ロック中）"
 
-#: src/window.cr:494
+#: src/DiskView/MainWindow.cs:807
 msgid "Microsoft reserved (MSR)"
 msgstr "Microsoft 予約（MSR）"
 
-#: src/window.cr:495
+#: src/DiskView/MainWindow.cs:808
 msgid "Microsoft basic data"
 msgstr "Microsoft 基本データ"
 
-#: src/window.cr:496
+#: src/DiskView/MainWindow.cs:809
 msgid "Windows recovery"
 msgstr "Windows 回復"
 
-#: src/window.cr:497
+#: src/DiskView/MainWindow.cs:810
 msgid "EFI system partition"
 msgstr "EFI システムパーティション"
 
-#: src/window.cr:510
-msgid "The filesystem does not report disk usage."
-msgstr "このファイルシステムはディスク使用量を報告しません。"
-
-#: src/window.cr:523
-msgid "Could not read filesystem."
-msgstr "ファイルシステムを読み取れませんでした。"
-
-#: src/window.cr:554
-msgid "Could not open %{app}."
-msgstr "%{app} を開けませんでした。"
-
-#: src/window.cr:565 src/window.cr:573
-msgid "Checking for updates…"
-msgstr "更新を確認中…"
-
-#: src/window.cr:597
-msgid "Version %{version} is available"
-msgstr "バージョン %{version} が利用可能です"
-
-#: src/window.cr:598
-msgid "Update…"
-msgstr "更新…"
-
-#: src/window.cr:606
-msgid "Disk View is up to date (%{version})."
-msgstr "Disk View は最新です (%{version})。"
-
-#: src/window.cr:611
-msgid "Could not check for updates: %{reason}"
-msgstr "更新を確認できませんでした: %{reason}"
-
-#: src/window.cr:626
+#: src/DiskView/UpdateDialogs.cs:25
 msgid "Update Available"
 msgstr "更新があります"
 
-#: src/window.cr:642
+#: src/DiskView/UpdateDialogs.cs:42
 msgid "New Version"
 msgstr "新しいバージョン"
 
-#: src/window.cr:648
+#: src/DiskView/UpdateDialogs.cs:50
 msgid "Package"
 msgstr "パッケージ"
 
-#: src/window.cr:655
+#: src/DiskView/UpdateDialogs.cs:61
 msgid "What's New"
 msgstr "更新内容"
 
-#: src/window.cr:711 src/window.cr:800
+#: src/DiskView/UpdateDialogs.cs:120 src/DiskView/UpdateDialogs.cs:223
 msgid "Later"
 msgstr "後で"
 
-#: src/window.cr:715
+#: src/DiskView/UpdateDialogs.cs:124
 msgid "Download & Install"
 msgstr "ダウンロードしてインストール"
 
-#: src/window.cr:720
+#: src/DiskView/UpdateDialogs.cs:129
 msgid "Restart Now"
 msgstr "今すぐ再起動"
 
-#: src/window.cr:729
+#: src/DiskView/UpdateDialogs.cs:140
 msgid "Cancelling update…"
 msgstr "更新をキャンセル中…"
 
-#: src/window.cr:751 src/window.cr:784
+#: src/DiskView/UpdateDialogs.cs:170 src/DiskView/UpdateDialogs.cs:198
 msgid "Downloading update…"
 msgstr "更新をダウンロード中…"
 
-#: src/window.cr:753
+#: src/DiskView/UpdateDialogs.cs:172
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: src/window.cr:785
+#: src/DiskView/UpdateDialogs.cs:199
 msgid "Verifying SHA-256 checksum…"
 msgstr "SHA-256 チェックサムを検証中…"
 
-#: src/window.cr:786
+#: src/DiskView/UpdateDialogs.cs:200
 msgid "Installing update…"
 msgstr "更新をインストール中…"
 
-#: src/window.cr:809
+#: src/DiskView/UpdateDialogs.cs:231
 msgid "Update installed. Restart Disk View to use version %{version}."
-msgstr "更新をインストールしました。バージョン %{version} を使用するには Disk View を再起動してください。"
+msgstr ""
+"更新をインストールしました。バージョン %{version} を使用するには Disk View を"
+"再起動してください。"
 
-#: src/window.cr:818
+#: src/DiskView/UpdateDialogs.cs:241
 msgid "Update failed."
 msgstr "更新に失敗しました。"
 
-#: src/window.cr:834
+#: src/DiskView/UpdateDialogs.cs:257
 msgid "In-app updates are only available for the AppImage package."
 msgstr "アプリ内更新は AppImage パッケージでのみ利用できます。"
 
-#: src/window.cr:844
+#: src/DiskView/UpdateDialogs.cs:267
 msgid "Open Release Page"
 msgstr "リリースページを開く"
 
-#: src/window.cr:869
+#: src/DiskView/UpdateDialogs.cs:296
 msgid "Could not open release page."
 msgstr "リリースページを開けませんでした。"
 
-#: src/mount_service.cr:32
-msgid "UDisks2 is unavailable."
-msgstr "UDisks2 は利用できません。"
+#: src/DiskView/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI コマンド"
 
-#: src/mount_service.cr:46
+#: src/DiskView/CliCommandDialog.cs:27
+msgid ""
+"Make the disk-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "flatpak run や AppImage のパスを入力せずにターミナルから直接 CLI コマンドを実行できるよう、disk-view コマンドを利用可能にします。"
+
+#: src/DiskView/CliCommandDialog.cs:39
+msgid "Status"
+msgstr "状態"
+
+#: src/DiskView/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "現在のユーザー"
+
+#: src/DiskView/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "システム全体"
+
+#: src/DiskView/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "削除"
+
+#: src/DiskView/CliCommandDialog.cs:72 src/DiskView/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "システム全体にインストール"
+
+#: src/DiskView/CliCommandDialog.cs:76 src/DiskView/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "ユーザー用にインストール"
+
+#: src/DiskView/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "システム全体にインストール済み (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "システム全体にインストール済み・更新が必要 (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "現在のユーザーにインストール済み (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "現在のユーザーにインストール済み・更新が必要 (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "別のインストールによって管理されています"
+
+#: src/DiskView/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "未インストール"
+
+#: src/DiskView/CliCommandDialog.cs:113 src/DiskView/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "%{path} に管理対象外のファイルが存在します"
+
+#: src/DiskView/CliCommandDialog.cs:115 src/DiskView/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "%{path} は古い状態です"
+
+#: src/DiskView/CliCommandDialog.cs:116 src/DiskView/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "未インストール (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "注意: %{dir} は現在 PATH に含まれていません。システム全体にインストールするか、シェルプロファイルに追加してください。"
+
+#: src/DiskView/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "ユーザー用に更新"
+
+#: src/DiskView/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "システム全体を更新"
+
+#: src/DiskView/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "認証がキャンセルされました。"
+
+#: src/DiskView/CliCommandDialog.cs:189 src/DiskView/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "CLI コマンドをインストールできませんでした。"
+
+#: src/DiskView/CliCommandDialog.cs:191 src/DiskView/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI コマンドを %{path} にインストールしました。"
+
+#: src/DiskView/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "CLI コマンドを削除できませんでした。"
+
+#: src/DiskView/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI コマンドを削除しました。"
+
+#: src/DiskView.Core/Storage/MountService.cs:72
+msgid "This filesystem cannot be mounted or unmounted here."
+msgstr "このファイルシステムはここではマウントまたはマウント解除できません。"
+
+#: src/DiskView.Core/Storage/MountService.cs:127
 msgid "The filesystem is no longer available."
 msgstr "このファイルシステムは利用できなくなりました。"
 
-#: src/mount_service.cr:84
-msgid "This filesystem cannot be mounted or unmounted here."
-msgstr "このファイルシステムはここではマウントまたはマウント解除できません。"
+#: src/DiskView.Core/Storage/MountService.cs:158
+msgid "UDisks2 is unavailable."
+msgstr "UDisks2 は利用できません。"
+
+#~ msgid "The filesystem does not report disk usage."
+#~ msgstr "このファイルシステムはディスク使用量を報告しません。"
+
+#~ msgid "Could not read filesystem."
+#~ msgstr "ファイルシステムを読み取れませんでした。"

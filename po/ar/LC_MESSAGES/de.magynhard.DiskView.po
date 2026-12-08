@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
-"POT-Creation-Date: 2026-12-02 17:57+0100\n"
+"POT-Creation-Date: 2026-12-08 06:23+0100\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -10,59 +10,56 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
 
-#: src/window.cr:68 src/window.cr:75
+#: src/DiskView/MainWindow.cs:81 src/DiskView/MainWindow.cs:89
 msgid "Refresh"
 msgstr "حدّث"
 
-#: src/window.cr:73
+#: src/DiskView/MainWindow.cs:87
 msgid "Main menu"
 msgstr "القائمة الرئيسية"
 
-#: src/window.cr:77
+#: src/DiskView/MainWindow.cs:90
+msgid "CLI Command…"
+msgstr "أمر سطر الأوامر…"
+
+#: src/DiskView/MainWindow.cs:93
 msgid "Check for Updates"
 msgstr "التحقق من التحديثات"
 
-#: src/window.cr:79
+#: src/DiskView/MainWindow.cs:96
 msgid "About Disk View"
 msgstr "عن Disk View"
 
-#: src/window.cr:80 src/window.cr:325 src/window.cr:840
+#: src/DiskView/MainWindow.cs:97 src/DiskView/MainWindow.cs:545
+#: src/DiskView/UpdateDialogs.cs:263
 msgid "Close"
 msgstr "أغلق"
 
-#: src/window.cr:91
+#: src/DiskView/MainWindow.cs:109
 msgid "Drives & Partitions"
 msgstr "الأقراص والأقسام"
 
-#: src/window.cr:97
+#: src/DiskView/MainWindow.cs:116
 msgid "Size units"
 msgstr "وحدات الحجم"
 
-#: src/window.cr:100
+#: src/DiskView/MainWindow.cs:120
 msgid "Gibibytes (GiB)"
 msgstr "غيبيبايت (GiB)"
 
-#: src/window.cr:102
+#: src/DiskView/MainWindow.cs:122
 msgid "Gigabytes (GB)"
 msgstr "غيغابايت (GB)"
 
-#: src/window.cr:118
+#: src/DiskView/MainWindow.cs:148
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "المساحة المستخدمة · تتحدث تلقائيًا كل 15 ثانية"
 
-#: src/window.cr:200
-msgid ""
-"Drives, partitions and disk usage at a glance.\n"
-"Built with C#, GTK4 and libadwaita."
-msgstr ""
-"نظرة عامة على الأقراص والأقسام واستخدام المساحة.\n"
-"بُني باستخدام C# وGTK4 وlibadwaita."
-
-#: src/window.cr:229
+#: src/DiskView/MainWindow.cs:260
 msgid "Other filesystems / Network"
 msgstr "أنظمة ملفات أخرى / الشبكة"
 
-#: src/window.cr:237
+#: src/DiskView/MainWindow.cs:272
 msgid "%{count} drive"
 msgid_plural "%{count} drives"
 msgstr[0] "%{count} قرص"
@@ -72,59 +69,91 @@ msgstr[3] "%{count} أقراص"
 msgstr[4] "%{count} قرصًا"
 msgstr[5] "%{count} قرص"
 
-#: src/window.cr:237
+#: src/DiskView/MainWindow.cs:271
 msgid "%{drives} · Updated %{time}"
 msgstr "%{drives} · حُدّث في %{time}"
 
-#: src/window.cr:239
+#: src/DiskView/MainWindow.cs:277
 msgid "Could not read drives: %{error}"
 msgstr "تعذرت قراءة الأقراص: %{error}"
 
-#: src/window.cr:269
+#: src/DiskView/MainWindow.cs:287
+msgid "Could not open %{app}."
+msgstr "تعذّر فتح %{app}."
+
+#: src/DiskView/MainWindow.cs:302 src/DiskView/MainWindow.cs:315
+msgid "Checking for updates…"
+msgstr "جارٍ التحقق من التحديثات…"
+
+#: src/DiskView/MainWindow.cs:347
+msgid "Version %{version} is available"
+msgstr "الإصدار %{version} متاح"
+
+#: src/DiskView/MainWindow.cs:348
+msgid "Update…"
+msgstr "تحديث…"
+
+#: src/DiskView/MainWindow.cs:362
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View محدّث إلى آخر إصدار (%{version})."
+
+#: src/DiskView/MainWindow.cs:368
+msgid "Could not check for updates: %{reason}"
+msgstr "تعذّر التحقق من التحديثات: %{reason}"
+
+#: src/DiskView/MainWindow.cs:413
+msgid ""
+"Drives, partitions and disk usage at a glance.\n"
+"Built with C#, GTK4 and libadwaita."
+msgstr ""
+"نظرة عامة على الأقراص والأقسام واستخدام المساحة.\n"
+"بُني باستخدام C# وGTK4 وlibadwaita."
+
+#: src/DiskView/MainWindow.cs:464
 msgid "Reading …"
 msgstr "جارٍ القراءة …"
 
-#: src/window.cr:296
+#: src/DiskView/MainWindow.cs:492
 msgid "System filesystems cannot be unmounted here."
 msgstr "لا يمكن إلغاء ضم أنظمة ملفات النظام من هنا."
 
-#: src/window.cr:298
+#: src/DiskView/MainWindow.cs:494
 msgid "No mountable filesystem"
 msgstr "لا يوجد نظام ملفات قابل للضم"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Unmount all filesystems"
 msgstr "ألغِ ضم جميع أنظمة الملفات"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Mount all filesystems"
 msgstr "ضم جميع أنظمة الملفات"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Unmount filesystem"
 msgstr "ألغِ ضم نظام الملفات"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Mount filesystem"
 msgstr "ضم نظام الملفات"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:520
 msgid "Mounting filesystems …"
 msgstr "جارٍ ضم أنظمة الملفات …"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:521
 msgid "Unmounting filesystems …"
 msgstr "جارٍ إلغاء ضم أنظمة الملفات …"
 
-#: src/window.cr:322
+#: src/DiskView/MainWindow.cs:538
 msgid "Filesystem operation completed"
 msgstr "اكتملت عملية نظام الملفات"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:543
 msgid "Filesystem operation failed"
 msgstr "فشلت عملية نظام الملفات"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:544
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -132,43 +161,44 @@ msgstr ""
 "فشلت العمليات التالية:\n"
 "%{errors}"
 
-#: src/window.cr:384 src/window.cr:425 src/window.cr:464
+#: src/DiskView/MainWindow.cs:638 src/DiskView/MainWindow.cs:699
+#: src/DiskView/MainWindow.cs:772
 msgid "%{size} total"
 msgstr "%{size} إجمالًا"
 
-#: src/window.cr:385 src/window.cr:451
+#: src/DiskView/MainWindow.cs:639 src/DiskView/MainWindow.cs:751
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · الاستخدام غير معروف"
 
-#: src/window.cr:411
+#: src/DiskView/MainWindow.cs:678
 msgid "Not mounted · usage unavailable"
 msgstr "غير مضموم · معلومات الاستخدام غير متاحة"
 
-#: src/window.cr:413
+#: src/DiskView/MainWindow.cs:679
 msgid "Usage unknown · no measurable filesystems"
 msgstr "الاستخدام غير معروف · لا توجد أنظمة ملفات قابلة للقياس"
 
-#: src/window.cr:417 src/window.cr:462
+#: src/DiskView/MainWindow.cs:685 src/DiskView/MainWindow.cs:768
 msgid "%{size} used (%{percent} %%)"
 msgstr "%{size} مستخدم (%{percent} %%)"
 
-#: src/window.cr:419
+#: src/DiskView/MainWindow.cs:686
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "%{size} مستخدم على الأقل (%{percent} %%)"
 
-#: src/window.cr:421 src/window.cr:463
+#: src/DiskView/MainWindow.cs:687 src/DiskView/MainWindow.cs:769
 msgid "%{size} available"
 msgstr "%{size} متاح"
 
-#: src/window.cr:422 src/window.cr:465
+#: src/DiskView/MainWindow.cs:690 src/DiskView/MainWindow.cs:777
 msgid "%{size} reserved"
 msgstr "%{size} محجوز"
 
-#: src/window.cr:423
+#: src/DiskView/MainWindow.cs:695
 msgid "%{known}/%{total} measured"
 msgstr "قيس %{known}/%{total}"
 
-#: src/window.cr:427
+#: src/DiskView/MainWindow.cs:703
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -178,7 +208,7 @@ msgstr ""
 "المضمومة أو الممتدة عبر أجهزة متعددة في الإجمالي. المساحة غير المقسمة ليست "
 "مساحة متاحة في نظام ملفات."
 
-#: src/window.cr:428
+#: src/DiskView/MainWindow.cs:706
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -186,162 +216,240 @@ msgstr ""
 "لا تحتوي الأقسام المحجوزة من Microsoft على نظام ملفات ولا تُدرج في إجمالي "
 "الاستخدام."
 
-#: src/window.cr:449
+#: src/DiskView/MainWindow.cs:750
 msgid "Reserved partition · no filesystem"
 msgstr "قسم محجوز · لا يوجد نظام ملفات"
 
-#: src/window.cr:453
+#: src/DiskView/MainWindow.cs:754
 msgid "Mount this filesystem to read its disk usage."
 msgstr "ضم نظام الملفات هذا لعرض استخدامه لمساحة القرص."
 
-#: src/window.cr:466
+#: src/DiskView/MainWindow.cs:781
 msgid "%{size} filesystem size"
 msgstr "حجم نظام الملفات: %{size}"
 
-#: src/window.cr:471
+#: src/DiskView/MainWindow.cs:788
 msgid "Usage unavailable"
 msgstr "معلومات الاستخدام غير متاحة"
 
-#: src/window.cr:481
+#: src/DiskView/MainWindow.cs:798 src/DiskView/MainWindow.cs:802
 msgid "Not mounted"
 msgstr "غير مضموم"
 
-#: src/window.cr:483
+#: src/DiskView/MainWindow.cs:799
 msgid "Used by %{devices}"
 msgstr "يستخدمه %{devices}"
 
-#: src/window.cr:485
+#: src/DiskView/MainWindow.cs:800
 msgid "Swap (active)"
 msgstr "مساحة المبادلة (نشطة)"
 
-#: src/window.cr:487
+#: src/DiskView/MainWindow.cs:801
 msgid "Encrypted (locked)"
 msgstr "مشفّر (مقفل)"
 
-#: src/window.cr:494
+#: src/DiskView/MainWindow.cs:807
 msgid "Microsoft reserved (MSR)"
 msgstr "محجوز من Microsoft ‏(MSR)"
 
-#: src/window.cr:495
+#: src/DiskView/MainWindow.cs:808
 msgid "Microsoft basic data"
 msgstr "بيانات Microsoft الأساسية"
 
-#: src/window.cr:496
+#: src/DiskView/MainWindow.cs:809
 msgid "Windows recovery"
 msgstr "استرداد Windows"
 
-#: src/window.cr:497
+#: src/DiskView/MainWindow.cs:810
 msgid "EFI system partition"
 msgstr "قسم نظام EFI"
 
-#: src/window.cr:510
-msgid "The filesystem does not report disk usage."
-msgstr "لا يوفّر نظام الملفات معلومات استخدام مساحة القرص."
-
-#: src/window.cr:523
-msgid "Could not read filesystem."
-msgstr "تعذرت قراءة نظام الملفات."
-
-#: src/window.cr:554
-msgid "Could not open %{app}."
-msgstr "تعذّر فتح %{app}."
-
-#: src/window.cr:565 src/window.cr:573
-msgid "Checking for updates…"
-msgstr "جارٍ التحقق من التحديثات…"
-
-#: src/window.cr:597
-msgid "Version %{version} is available"
-msgstr "الإصدار %{version} متاح"
-
-#: src/window.cr:598
-msgid "Update…"
-msgstr "تحديث…"
-
-#: src/window.cr:606
-msgid "Disk View is up to date (%{version})."
-msgstr "Disk View محدّث إلى آخر إصدار (%{version})."
-
-#: src/window.cr:611
-msgid "Could not check for updates: %{reason}"
-msgstr "تعذّر التحقق من التحديثات: %{reason}"
-
-#: src/window.cr:626
+#: src/DiskView/UpdateDialogs.cs:25
 msgid "Update Available"
 msgstr "يتوفر تحديث"
 
-#: src/window.cr:642
+#: src/DiskView/UpdateDialogs.cs:42
 msgid "New Version"
 msgstr "الإصدار الجديد"
 
-#: src/window.cr:648
+#: src/DiskView/UpdateDialogs.cs:50
 msgid "Package"
 msgstr "الحزمة"
 
-#: src/window.cr:655
+#: src/DiskView/UpdateDialogs.cs:61
 msgid "What's New"
 msgstr "ما الجديد"
 
-#: src/window.cr:711 src/window.cr:800
+#: src/DiskView/UpdateDialogs.cs:120 src/DiskView/UpdateDialogs.cs:223
 msgid "Later"
 msgstr "لاحقًا"
 
-#: src/window.cr:715
+#: src/DiskView/UpdateDialogs.cs:124
 msgid "Download & Install"
 msgstr "تنزيل وتثبيت"
 
-#: src/window.cr:720
+#: src/DiskView/UpdateDialogs.cs:129
 msgid "Restart Now"
 msgstr "إعادة التشغيل الآن"
 
-#: src/window.cr:729
+#: src/DiskView/UpdateDialogs.cs:140
 msgid "Cancelling update…"
 msgstr "جارٍ إلغاء التحديث…"
 
-#: src/window.cr:751 src/window.cr:784
+#: src/DiskView/UpdateDialogs.cs:170 src/DiskView/UpdateDialogs.cs:198
 msgid "Downloading update…"
 msgstr "جارٍ تنزيل التحديث…"
 
-#: src/window.cr:753
+#: src/DiskView/UpdateDialogs.cs:172
 msgid "Cancel"
 msgstr "إلغاء"
 
-#: src/window.cr:785
+#: src/DiskView/UpdateDialogs.cs:199
 msgid "Verifying SHA-256 checksum…"
 msgstr "جارٍ التحقق من المجموع الاختباري SHA-256…"
 
-#: src/window.cr:786
+#: src/DiskView/UpdateDialogs.cs:200
 msgid "Installing update…"
 msgstr "جارٍ تثبيت التحديث…"
 
-#: src/window.cr:809
+#: src/DiskView/UpdateDialogs.cs:231
 msgid "Update installed. Restart Disk View to use version %{version}."
 msgstr "تم تثبيت التحديث. أعد تشغيل Disk View لاستخدام الإصدار %{version}."
 
-#: src/window.cr:818
+#: src/DiskView/UpdateDialogs.cs:241
 msgid "Update failed."
 msgstr "فشل التحديث."
 
-#: src/window.cr:834
+#: src/DiskView/UpdateDialogs.cs:257
 msgid "In-app updates are only available for the AppImage package."
 msgstr "التحديثات داخل التطبيق متاحة فقط لحزمة AppImage."
 
-#: src/window.cr:844
+#: src/DiskView/UpdateDialogs.cs:267
 msgid "Open Release Page"
 msgstr "فتح صفحة الإصدار"
 
-#: src/window.cr:869
+#: src/DiskView/UpdateDialogs.cs:296
 msgid "Could not open release page."
 msgstr "تعذّر فتح صفحة الإصدار."
 
-#: src/mount_service.cr:32
-msgid "UDisks2 is unavailable."
-msgstr "خدمة UDisks2 غير متاحة."
+#: src/DiskView/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "أمر سطر الأوامر"
 
-#: src/mount_service.cr:46
+#: src/DiskView/CliCommandDialog.cs:27
+msgid ""
+"Make the disk-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "يتيح الأمر disk-view في الطرفية لتتمكن من تشغيل أوامر CLI مباشرة دون كتابة flatpak run أو مسار ملف AppImage."
+
+#: src/DiskView/CliCommandDialog.cs:39
+msgid "Status"
+msgstr "الحالة"
+
+#: src/DiskView/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "المستخدم الحالي"
+
+#: src/DiskView/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "على مستوى النظام"
+
+#: src/DiskView/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "إزالة"
+
+#: src/DiskView/CliCommandDialog.cs:72 src/DiskView/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "تثبيت على مستوى النظام"
+
+#: src/DiskView/CliCommandDialog.cs:76 src/DiskView/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "تثبيت للمستخدم"
+
+#: src/DiskView/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "مثبّت على مستوى النظام (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "مثبّت على مستوى النظام ويحتاج إلى تحديث (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "مثبّت للمستخدم الحالي (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "مثبّت للمستخدم الحالي ويحتاج إلى تحديث (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "تُدار بواسطة تثبيت آخر"
+
+#: src/DiskView/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "غير مثبّت"
+
+#: src/DiskView/CliCommandDialog.cs:113 src/DiskView/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "يوجد ملف غير مُدار في %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:115 src/DiskView/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "قديم في %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:116 src/DiskView/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "غير مثبّت (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "ملاحظة: المجلد %{dir} غير موجود حاليًا في PATH. ثبّت على مستوى النظام أو أضفه إلى ملف تعريف الصدفة."
+
+#: src/DiskView/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "تحديث للمستخدم"
+
+#: src/DiskView/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "تحديث على مستوى النظام"
+
+#: src/DiskView/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "أُلغيت المصادقة."
+
+#: src/DiskView/CliCommandDialog.cs:189 src/DiskView/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "تعذّر تثبيت أمر سطر الأوامر."
+
+#: src/DiskView/CliCommandDialog.cs:191 src/DiskView/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "تم تثبيت أمر سطر الأوامر في %{path}."
+
+#: src/DiskView/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "تعذّرت إزالة أمر سطر الأوامر."
+
+#: src/DiskView/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "تمت إزالة أمر سطر الأوامر."
+
+#: src/DiskView.Core/Storage/MountService.cs:72
+msgid "This filesystem cannot be mounted or unmounted here."
+msgstr "لا يمكن ضم نظام الملفات هذا أو إلغاء ضمه من هنا."
+
+#: src/DiskView.Core/Storage/MountService.cs:127
 msgid "The filesystem is no longer available."
 msgstr "لم يعد نظام الملفات متاحًا."
 
-#: src/mount_service.cr:84
-msgid "This filesystem cannot be mounted or unmounted here."
-msgstr "لا يمكن ضم نظام الملفات هذا أو إلغاء ضمه من هنا."
+#: src/DiskView.Core/Storage/MountService.cs:158
+msgid "UDisks2 is unavailable."
+msgstr "خدمة UDisks2 غير متاحة."
+
+#~ msgid "The filesystem does not report disk usage."
+#~ msgstr "لا يوفّر نظام الملفات معلومات استخدام مساحة القرص."
+
+#~ msgid "Could not read filesystem."
+#~ msgstr "تعذرت قراءة نظام الملفات."

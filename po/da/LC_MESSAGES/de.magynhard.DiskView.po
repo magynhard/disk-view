@@ -2,54 +2,101 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
-"POT-Creation-Date: 2026-12-02 17:57+0100\n"
+"POT-Creation-Date: 2026-12-08 06:23+0100\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:68 src/window.cr:75
+#: src/DiskView/MainWindow.cs:81 src/DiskView/MainWindow.cs:89
 msgid "Refresh"
 msgstr "Opdater"
 
-#: src/window.cr:73
+#: src/DiskView/MainWindow.cs:87
 msgid "Main menu"
 msgstr "Hovedmenu"
 
-#: src/window.cr:77
+#: src/DiskView/MainWindow.cs:90
+msgid "CLI Command…"
+msgstr "CLI-kommando…"
+
+#: src/DiskView/MainWindow.cs:93
 msgid "Check for Updates"
 msgstr "Søg efter opdateringer"
 
-#: src/window.cr:79
+#: src/DiskView/MainWindow.cs:96
 msgid "About Disk View"
 msgstr "Om Disk View"
 
-#: src/window.cr:80 src/window.cr:325 src/window.cr:840
+#: src/DiskView/MainWindow.cs:97 src/DiskView/MainWindow.cs:545
+#: src/DiskView/UpdateDialogs.cs:263
 msgid "Close"
 msgstr "Luk"
 
-#: src/window.cr:91
+#: src/DiskView/MainWindow.cs:109
 msgid "Drives & Partitions"
 msgstr "Drev og partitioner"
 
-#: src/window.cr:97
+#: src/DiskView/MainWindow.cs:116
 msgid "Size units"
 msgstr "Størrelsesenheder"
 
-#: src/window.cr:100
+#: src/DiskView/MainWindow.cs:120
 msgid "Gibibytes (GiB)"
 msgstr "Gibibyte (GiB)"
 
-#: src/window.cr:102
+#: src/DiskView/MainWindow.cs:122
 msgid "Gigabytes (GB)"
 msgstr "Gigabyte (GB)"
 
-#: src/window.cr:118
+#: src/DiskView/MainWindow.cs:148
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Brugt plads · opdateres automatisk hvert 15. sekund"
 
-#: src/window.cr:200
+#: src/DiskView/MainWindow.cs:260
+msgid "Other filesystems / Network"
+msgstr "Andre filsystemer / Netværk"
+
+#: src/DiskView/MainWindow.cs:272
+msgid "%{count} drive"
+msgid_plural "%{count} drives"
+msgstr[0] "%{count} drev"
+msgstr[1] "%{count} drev"
+
+#: src/DiskView/MainWindow.cs:271
+msgid "%{drives} · Updated %{time}"
+msgstr "%{drives} · Opdateret %{time}"
+
+#: src/DiskView/MainWindow.cs:277
+msgid "Could not read drives: %{error}"
+msgstr "Kunne ikke læse drevene: %{error}"
+
+#: src/DiskView/MainWindow.cs:287
+msgid "Could not open %{app}."
+msgstr "Kunne ikke åbne %{app}."
+
+#: src/DiskView/MainWindow.cs:302 src/DiskView/MainWindow.cs:315
+msgid "Checking for updates…"
+msgstr "Søger efter opdateringer…"
+
+#: src/DiskView/MainWindow.cs:347
+msgid "Version %{version} is available"
+msgstr "Version %{version} er tilgængelig"
+
+#: src/DiskView/MainWindow.cs:348
+msgid "Update…"
+msgstr "Opdatér…"
+
+#: src/DiskView/MainWindow.cs:362
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View er opdateret (%{version})."
+
+#: src/DiskView/MainWindow.cs:368
+msgid "Could not check for updates: %{reason}"
+msgstr "Kunne ikke søge efter opdateringer: %{reason}"
+
+#: src/DiskView/MainWindow.cs:413
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with C#, GTK4 and libadwaita."
@@ -57,69 +104,51 @@ msgstr ""
 "Overblik over drev, partitioner og diskforbrug.\n"
 "Bygget med C#, GTK4 og libadwaita."
 
-#: src/window.cr:229
-msgid "Other filesystems / Network"
-msgstr "Andre filsystemer / Netværk"
-
-#: src/window.cr:237
-msgid "%{count} drive"
-msgid_plural "%{count} drives"
-msgstr[0] "%{count} drev"
-msgstr[1] "%{count} drev"
-
-#: src/window.cr:237
-msgid "%{drives} · Updated %{time}"
-msgstr "%{drives} · Opdateret %{time}"
-
-#: src/window.cr:239
-msgid "Could not read drives: %{error}"
-msgstr "Kunne ikke læse drevene: %{error}"
-
-#: src/window.cr:269
+#: src/DiskView/MainWindow.cs:464
 msgid "Reading …"
 msgstr "Læser …"
 
-#: src/window.cr:296
+#: src/DiskView/MainWindow.cs:492
 msgid "System filesystems cannot be unmounted here."
 msgstr "Systemfilsystemer kan ikke afmonteres her."
 
-#: src/window.cr:298
+#: src/DiskView/MainWindow.cs:494
 msgid "No mountable filesystem"
 msgstr "Intet filsystem, der kan monteres"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Unmount all filesystems"
 msgstr "Afmontér alle filsystemer"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Mount all filesystems"
 msgstr "Montér alle filsystemer"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Unmount filesystem"
 msgstr "Afmontér filsystem"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Mount filesystem"
 msgstr "Montér filsystem"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:520
 msgid "Mounting filesystems …"
 msgstr "Monterer filsystemer …"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:521
 msgid "Unmounting filesystems …"
 msgstr "Afmonterer filsystemer …"
 
-#: src/window.cr:322
+#: src/DiskView/MainWindow.cs:538
 msgid "Filesystem operation completed"
 msgstr "Filsystemhandlingen er fuldført"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:543
 msgid "Filesystem operation failed"
 msgstr "Filsystemhandlingen mislykkedes"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:544
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -127,43 +156,44 @@ msgstr ""
 "Følgende handlinger mislykkedes:\n"
 "%{errors}"
 
-#: src/window.cr:384 src/window.cr:425 src/window.cr:464
+#: src/DiskView/MainWindow.cs:638 src/DiskView/MainWindow.cs:699
+#: src/DiskView/MainWindow.cs:772
 msgid "%{size} total"
 msgstr "%{size} i alt"
 
-#: src/window.cr:385 src/window.cr:451
+#: src/DiskView/MainWindow.cs:639 src/DiskView/MainWindow.cs:751
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Forbrug ukendt"
 
-#: src/window.cr:411
+#: src/DiskView/MainWindow.cs:678
 msgid "Not mounted · usage unavailable"
 msgstr "Ikke monteret · forbrug utilgængeligt"
 
-#: src/window.cr:413
+#: src/DiskView/MainWindow.cs:679
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Forbrug ukendt · ingen målbare filsystemer"
 
-#: src/window.cr:417 src/window.cr:462
+#: src/DiskView/MainWindow.cs:685 src/DiskView/MainWindow.cs:768
 msgid "%{size} used (%{percent} %%)"
 msgstr "%{size} brugt (%{percent} %%)"
 
-#: src/window.cr:419
+#: src/DiskView/MainWindow.cs:686
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Mindst %{size} brugt (%{percent} %%)"
 
-#: src/window.cr:421 src/window.cr:463
+#: src/DiskView/MainWindow.cs:687 src/DiskView/MainWindow.cs:769
 msgid "%{size} available"
 msgstr "%{size} tilgængeligt"
 
-#: src/window.cr:422 src/window.cr:465
+#: src/DiskView/MainWindow.cs:690 src/DiskView/MainWindow.cs:777
 msgid "%{size} reserved"
 msgstr "%{size} reserveret"
 
-#: src/window.cr:423
+#: src/DiskView/MainWindow.cs:695
 msgid "%{known}/%{total} measured"
 msgstr "%{known}/%{total} målt"
 
-#: src/window.cr:427
+#: src/DiskView/MainWindow.cs:703
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -173,7 +203,7 @@ msgstr ""
 "filsystemer og filsystemer på flere enheder indgår ikke i totalen. "
 "Upartitioneret plads er ikke tilgængelig plads på et filsystem."
 
-#: src/window.cr:428
+#: src/DiskView/MainWindow.cs:706
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -181,162 +211,241 @@ msgstr ""
 "Partitioner reserveret af Microsoft har intet filsystem og indgår ikke i det "
 "samlede forbrug."
 
-#: src/window.cr:449
+#: src/DiskView/MainWindow.cs:750
 msgid "Reserved partition · no filesystem"
 msgstr "Reserveret partition · intet filsystem"
 
-#: src/window.cr:453
+#: src/DiskView/MainWindow.cs:754
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Montér filsystemet for at se dets diskforbrug."
 
-#: src/window.cr:466
+#: src/DiskView/MainWindow.cs:781
 msgid "%{size} filesystem size"
 msgstr "Filsystemstørrelse: %{size}"
 
-#: src/window.cr:471
+#: src/DiskView/MainWindow.cs:788
 msgid "Usage unavailable"
 msgstr "Forbrug utilgængeligt"
 
-#: src/window.cr:481
+#: src/DiskView/MainWindow.cs:798 src/DiskView/MainWindow.cs:802
 msgid "Not mounted"
 msgstr "Ikke monteret"
 
-#: src/window.cr:483
+#: src/DiskView/MainWindow.cs:799
 msgid "Used by %{devices}"
 msgstr "Bruges af %{devices}"
 
-#: src/window.cr:485
+#: src/DiskView/MainWindow.cs:800
 msgid "Swap (active)"
 msgstr "Swap (aktiv)"
 
-#: src/window.cr:487
+#: src/DiskView/MainWindow.cs:801
 msgid "Encrypted (locked)"
 msgstr "Krypteret (låst)"
 
-#: src/window.cr:494
+#: src/DiskView/MainWindow.cs:807
 msgid "Microsoft reserved (MSR)"
 msgstr "Reserveret af Microsoft (MSR)"
 
-#: src/window.cr:495
+#: src/DiskView/MainWindow.cs:808
 msgid "Microsoft basic data"
 msgstr "Grundlæggende Microsoft-data"
 
-#: src/window.cr:496
+#: src/DiskView/MainWindow.cs:809
 msgid "Windows recovery"
 msgstr "Windows-gendannelse"
 
-#: src/window.cr:497
+#: src/DiskView/MainWindow.cs:810
 msgid "EFI system partition"
 msgstr "EFI-systempartition"
 
-#: src/window.cr:510
-msgid "The filesystem does not report disk usage."
-msgstr "Filsystemet rapporterer ikke diskforbrug."
-
-#: src/window.cr:523
-msgid "Could not read filesystem."
-msgstr "Kunne ikke læse filsystemet."
-
-#: src/window.cr:554
-msgid "Could not open %{app}."
-msgstr "Kunne ikke åbne %{app}."
-
-#: src/window.cr:565 src/window.cr:573
-msgid "Checking for updates…"
-msgstr "Søger efter opdateringer…"
-
-#: src/window.cr:597
-msgid "Version %{version} is available"
-msgstr "Version %{version} er tilgængelig"
-
-#: src/window.cr:598
-msgid "Update…"
-msgstr "Opdatér…"
-
-#: src/window.cr:606
-msgid "Disk View is up to date (%{version})."
-msgstr "Disk View er opdateret (%{version})."
-
-#: src/window.cr:611
-msgid "Could not check for updates: %{reason}"
-msgstr "Kunne ikke søge efter opdateringer: %{reason}"
-
-#: src/window.cr:626
+#: src/DiskView/UpdateDialogs.cs:25
 msgid "Update Available"
 msgstr "Opdatering tilgængelig"
 
-#: src/window.cr:642
+#: src/DiskView/UpdateDialogs.cs:42
 msgid "New Version"
 msgstr "Ny version"
 
-#: src/window.cr:648
+#: src/DiskView/UpdateDialogs.cs:50
 msgid "Package"
 msgstr "Pakke"
 
-#: src/window.cr:655
+#: src/DiskView/UpdateDialogs.cs:61
 msgid "What's New"
 msgstr "Nyheder"
 
-#: src/window.cr:711 src/window.cr:800
+#: src/DiskView/UpdateDialogs.cs:120 src/DiskView/UpdateDialogs.cs:223
 msgid "Later"
 msgstr "Senere"
 
-#: src/window.cr:715
+#: src/DiskView/UpdateDialogs.cs:124
 msgid "Download & Install"
 msgstr "Hent og installér"
 
-#: src/window.cr:720
+#: src/DiskView/UpdateDialogs.cs:129
 msgid "Restart Now"
 msgstr "Genstart nu"
 
-#: src/window.cr:729
+#: src/DiskView/UpdateDialogs.cs:140
 msgid "Cancelling update…"
 msgstr "Annullerer opdatering…"
 
-#: src/window.cr:751 src/window.cr:784
+#: src/DiskView/UpdateDialogs.cs:170 src/DiskView/UpdateDialogs.cs:198
 msgid "Downloading update…"
 msgstr "Henter opdatering…"
 
-#: src/window.cr:753
+#: src/DiskView/UpdateDialogs.cs:172
 msgid "Cancel"
 msgstr "Annullér"
 
-#: src/window.cr:785
+#: src/DiskView/UpdateDialogs.cs:199
 msgid "Verifying SHA-256 checksum…"
 msgstr "Verificerer SHA-256-kontrolsum…"
 
-#: src/window.cr:786
+#: src/DiskView/UpdateDialogs.cs:200
 msgid "Installing update…"
 msgstr "Installerer opdatering…"
 
-#: src/window.cr:809
+#: src/DiskView/UpdateDialogs.cs:231
 msgid "Update installed. Restart Disk View to use version %{version}."
-msgstr "Opdatering installeret. Genstart Disk View for at bruge version %{version}."
+msgstr ""
+"Opdatering installeret. Genstart Disk View for at bruge version %{version}."
 
-#: src/window.cr:818
+#: src/DiskView/UpdateDialogs.cs:241
 msgid "Update failed."
 msgstr "Opdateringen mislykkedes."
 
-#: src/window.cr:834
+#: src/DiskView/UpdateDialogs.cs:257
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Opdateringer i appen er kun tilgængelige for AppImage-pakken."
 
-#: src/window.cr:844
+#: src/DiskView/UpdateDialogs.cs:267
 msgid "Open Release Page"
 msgstr "Åbn udgivelsesside"
 
-#: src/window.cr:869
+#: src/DiskView/UpdateDialogs.cs:296
 msgid "Could not open release page."
 msgstr "Kunne ikke åbne udgivelsessiden."
 
-#: src/mount_service.cr:32
-msgid "UDisks2 is unavailable."
-msgstr "UDisks2 er ikke tilgængelig."
+#: src/DiskView/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI-kommando"
 
-#: src/mount_service.cr:46
+#: src/DiskView/CliCommandDialog.cs:27
+msgid ""
+"Make the disk-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Gør kommandoen disk-view tilgængelig i terminalen, så du kan køre CLI-kommandoer direkte uden at skrive flatpak run eller stien til AppImage."
+
+#: src/DiskView/CliCommandDialog.cs:39
+msgid "Status"
+msgstr "Status"
+
+#: src/DiskView/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Nuværende bruger"
+
+#: src/DiskView/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "For hele systemet"
+
+#: src/DiskView/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Fjern"
+
+#: src/DiskView/CliCommandDialog.cs:72 src/DiskView/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Installer for hele systemet"
+
+#: src/DiskView/CliCommandDialog.cs:76 src/DiskView/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Installer for bruger"
+
+#: src/DiskView/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Installeret for hele systemet (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Installeret for hele systemet, kræver opdatering (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Installeret for nuværende bruger (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Installeret for nuværende bruger, kræver opdatering (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Administreres af en anden installation"
+
+#: src/DiskView/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Ikke installeret"
+
+#: src/DiskView/CliCommandDialog.cs:113 src/DiskView/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Eksisterende ikke-administreret fil ved %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:115 src/DiskView/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Forældet ved %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:116 src/DiskView/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Ikke installeret (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Bemærk: %{dir} findes ikke i din PATH i øjeblikket. Installer for hele systemet, eller tilføj mappen til din shell-profil."
+
+#: src/DiskView/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Opdater for bruger"
+
+#: src/DiskView/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Opdater for hele systemet"
+
+#: src/DiskView/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Godkendelsen blev annulleret."
+
+#: src/DiskView/CliCommandDialog.cs:189 src/DiskView/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Kunne ikke installere CLI-kommandoen."
+
+#: src/DiskView/CliCommandDialog.cs:191 src/DiskView/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI-kommando installeret ved %{path}."
+
+#: src/DiskView/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Kunne ikke fjerne CLI-kommandoen."
+
+#: src/DiskView/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI-kommando fjernet."
+
+#: src/DiskView.Core/Storage/MountService.cs:72
+msgid "This filesystem cannot be mounted or unmounted here."
+msgstr "Dette filsystem kan ikke monteres eller afmonteres her."
+
+#: src/DiskView.Core/Storage/MountService.cs:127
 msgid "The filesystem is no longer available."
 msgstr "Filsystemet er ikke længere tilgængeligt."
 
-#: src/mount_service.cr:84
-msgid "This filesystem cannot be mounted or unmounted here."
-msgstr "Dette filsystem kan ikke monteres eller afmonteres her."
+#: src/DiskView.Core/Storage/MountService.cs:158
+msgid "UDisks2 is unavailable."
+msgstr "UDisks2 er ikke tilgængelig."
+
+#~ msgid "The filesystem does not report disk usage."
+#~ msgstr "Filsystemet rapporterer ikke diskforbrug."
+
+#~ msgid "Could not read filesystem."
+#~ msgstr "Kunne ikke læse filsystemet."

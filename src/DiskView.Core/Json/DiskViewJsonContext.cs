@@ -14,6 +14,7 @@ namespace DiskView.Core.Json;
 [JsonSerializable(typeof(CliCheckUpdateDto))]
 [JsonSerializable(typeof(CliSelfUpdateUpToDateDto))]
 [JsonSerializable(typeof(CliSelfUpdateDoneDto))]
+[JsonSerializable(typeof(CliCommandStatusDto))]
 [JsonSerializable(typeof(SummaryReportDto))]
 [JsonSerializable(typeof(DetailsReportDto))]
 public sealed partial class DiskViewJsonContext : JsonSerializerContext;

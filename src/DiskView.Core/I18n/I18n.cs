@@ -19,10 +19,10 @@ public static partial class I18n
     private static partial nint NativeBindTextDomainCodeset(string domainName, string codeset);
 
     [LibraryImport("libc", EntryPoint = "dgettext", StringMarshalling = StringMarshalling.Utf8)]
-    private static partial nint NativeDGettext(string domainName, string messageId);
+    private static partial nint NativeDGettext(string domainName, nint messageId);
 
     [LibraryImport("libc", EntryPoint = "dngettext", StringMarshalling = StringMarshalling.Utf8)]
-    private static partial nint NativeDNGettext(string domainName, string singular, string plural, nuint n);
+    private static partial nint NativeDNGettext(string domainName, nint singular, nint plural, nuint n);
 
     [LibraryImport("libc", EntryPoint = "setenv", StringMarshalling = StringMarshalling.Utf8)]
     private static partial int NativeSetEnv(string name, string value, int overwrite);
@@ -118,8 +118,21 @@ public static partial class I18n
 
     public static string Translate(string message)
     {
-        var ptr = NativeDGettext(Domain, message);
-        return ptr == 0 ? message : (Marshal.PtrToStringUTF8(ptr) ?? message);
+        var msgPtr = Marshal.StringToCoTaskMemUTF8(message);
+        try
+        {
+            var resPtr = NativeDGettext(Domain, msgPtr);
+            if (resPtr == 0 || resPtr == msgPtr)
+            {
+                return message;
+            }
+
+            return Marshal.PtrToStringUTF8(resPtr) ?? message;
+        }
+        finally
+        {
+            Marshal.FreeCoTaskMem(msgPtr);
+        }
     }
 
     public static string Translate(string message, params (string Key, object? Value)[] values)
@@ -135,9 +148,36 @@ public static partial class I18n
 
     public static string TranslateCount(string singular, string plural, int count)
     {
-        var ptr = NativeDNGettext(Domain, singular, plural, (nuint)Math.Max(0, count));
-        var template = ptr == 0 ? (count == 1 ? singular : plural) : (Marshal.PtrToStringUTF8(ptr) ?? singular);
-        return FormatNamed(template, ("count", count));
+        var singularPtr = Marshal.StringToCoTaskMemUTF8(singular);
+        var pluralPtr = Marshal.StringToCoTaskMemUTF8(plural);
+        try
+        {
+            var resPtr = NativeDNGettext(Domain, singularPtr, pluralPtr, (nuint)Math.Max(0, count));
+            string template;
+            if (resPtr == 0)
+            {
+                template = count == 1 ? singular : plural;
+            }
+            else if (resPtr == singularPtr)
+            {
+                template = singular;
+            }
+            else if (resPtr == pluralPtr)
+            {
+                template = plural;
+            }
+            else
+            {
+                template = Marshal.PtrToStringUTF8(resPtr) ?? (count == 1 ? singular : plural);
+            }
+
+            return FormatNamed(template, ("count", count));
+        }
+        finally
+        {
+            Marshal.FreeCoTaskMem(singularPtr);
+            Marshal.FreeCoTaskMem(pluralPtr);
+        }
     }
 
     private static string FormatNamed(string template, params (string Key, object? Value)[] values)

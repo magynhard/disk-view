@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
-"POT-Creation-Date: 2026-12-02 17:57+0100\n"
+"POT-Creation-Date: 2026-12-08 06:23+0100\n"
 "PO-Revision-Date: 2026-10-25 00:00+0000\n"
 "Last-Translator: Matthäus J. N. Beyrle\n"
 "Language-Team: English\n"
@@ -12,334 +12,442 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/window.cr:68 src/window.cr:75
+#: src/DiskView/MainWindow.cs:81 src/DiskView/MainWindow.cs:89
 msgid "Refresh"
 msgstr "Refresh"
 
-#: src/window.cr:73
+#: src/DiskView/MainWindow.cs:87
 msgid "Main menu"
 msgstr "Main menu"
 
-#: src/window.cr:77
+#: src/DiskView/MainWindow.cs:90
+msgid "CLI Command…"
+msgstr "CLI Command…"
+
+#: src/DiskView/MainWindow.cs:93
 msgid "Check for Updates"
 msgstr "Check for Updates"
 
-#: src/window.cr:79
+#: src/DiskView/MainWindow.cs:96
 msgid "About Disk View"
 msgstr "About Disk View"
 
-#: src/window.cr:80 src/window.cr:325 src/window.cr:840
+#: src/DiskView/MainWindow.cs:97 src/DiskView/MainWindow.cs:545
+#: src/DiskView/UpdateDialogs.cs:263
 msgid "Close"
 msgstr "Close"
 
-#: src/window.cr:91
+#: src/DiskView/MainWindow.cs:109
 msgid "Drives & Partitions"
 msgstr "Drives & Partitions"
 
-#: src/window.cr:97
+#: src/DiskView/MainWindow.cs:116
 msgid "Size units"
 msgstr "Size units"
 
-#: src/window.cr:100
+#: src/DiskView/MainWindow.cs:120
 msgid "Gibibytes (GiB)"
 msgstr "Gibibytes (GiB)"
 
-#: src/window.cr:102
+#: src/DiskView/MainWindow.cs:122
 msgid "Gigabytes (GB)"
 msgstr "Gigabytes (GB)"
 
-#: src/window.cr:118
+#: src/DiskView/MainWindow.cs:148
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Used space · refreshes automatically every 15 seconds"
 
-#: src/window.cr:200
-msgid ""
-"Drives, partitions and disk usage at a glance.\n"
-"Built with C#, GTK4 and libadwaita."
-msgstr ""
-"Drives, partitions and disk usage at a glance.\n"
-"Built with C#, GTK4 and libadwaita."
-
-#: src/window.cr:229
+#: src/DiskView/MainWindow.cs:260
 msgid "Other filesystems / Network"
 msgstr "Other filesystems / Network"
 
-#: src/window.cr:237
+#: src/DiskView/MainWindow.cs:272
 msgid "%{count} drive"
 msgid_plural "%{count} drives"
 msgstr[0] "%{count} drive"
 msgstr[1] "%{count} drives"
 
-#: src/window.cr:237
+#: src/DiskView/MainWindow.cs:271
 msgid "%{drives} · Updated %{time}"
 msgstr "%{drives} · Updated %{time}"
 
-#: src/window.cr:239
+#: src/DiskView/MainWindow.cs:277
 msgid "Could not read drives: %{error}"
 msgstr "Could not read drives: %{error}"
 
-#: src/window.cr:269
-msgid "Reading …"
-msgstr "Reading …"
-
-#: src/window.cr:296
-msgid "System filesystems cannot be unmounted here."
-msgstr "System filesystems cannot be unmounted here."
-
-#: src/window.cr:298
-msgid "No mountable filesystem"
-msgstr "No mountable filesystem"
-
-#: src/window.cr:300
-msgid "Unmount all filesystems"
-msgstr "Unmount all filesystems"
-
-#: src/window.cr:300
-msgid "Mount all filesystems"
-msgstr "Mount all filesystems"
-
-#: src/window.cr:302
-msgid "Unmount filesystem"
-msgstr "Unmount filesystem"
-
-#: src/window.cr:302
-msgid "Mount filesystem"
-msgstr "Mount filesystem"
-
-#: src/window.cr:316
-msgid "Mounting filesystems …"
-msgstr "Mounting filesystems …"
-
-#: src/window.cr:316
-msgid "Unmounting filesystems …"
-msgstr "Unmounting filesystems …"
-
-#: src/window.cr:322
-msgid "Filesystem operation completed"
-msgstr "Filesystem operation completed"
-
-#: src/window.cr:324
-msgid "Filesystem operation failed"
-msgstr "Filesystem operation failed"
-
-#: src/window.cr:324
-msgid ""
-"The following operations failed:\n"
-"%{errors}"
-msgstr ""
-"The following operations failed:\n"
-"%{errors}"
-
-#: src/window.cr:384 src/window.cr:425 src/window.cr:464
-msgid "%{size} total"
-msgstr "%{size} total"
-
-#: src/window.cr:385 src/window.cr:451
-msgid "%{state} · Usage unknown"
-msgstr "%{state} · Usage unknown"
-
-#: src/window.cr:411
-msgid "Not mounted · usage unavailable"
-msgstr "Not mounted · usage unavailable"
-
-#: src/window.cr:413
-msgid "Usage unknown · no measurable filesystems"
-msgstr "Usage unknown · no measurable filesystems"
-
-#: src/window.cr:417 src/window.cr:462
-msgid "%{size} used (%{percent} %%)"
-msgstr "%{size} used (%{percent} %%)"
-
-#: src/window.cr:419
-msgid "At least %{size} used (%{percent} %%)"
-msgstr "At least %{size} used (%{percent} %%)"
-
-#: src/window.cr:421 src/window.cr:463
-msgid "%{size} available"
-msgstr "%{size} available"
-
-#: src/window.cr:422 src/window.cr:465
-msgid "%{size} reserved"
-msgstr "%{size} reserved"
-
-#: src/window.cr:423
-msgid "%{known}/%{total} measured"
-msgstr "%{known}/%{total} measured"
-
-#: src/window.cr:427
-msgid ""
-"Usage is relative to the full drive capacity. Unmounted or multi-device "
-"filesystems are excluded from the total. Unpartitioned space is not "
-"available filesystem space."
-msgstr ""
-"Usage is relative to the full drive capacity. Unmounted or multi-device "
-"filesystems are excluded from the total. Unpartitioned space is not "
-"available filesystem space."
-
-#: src/window.cr:428
-msgid ""
-"Microsoft reserved partitions have no filesystem and are excluded from usage "
-"totals."
-msgstr ""
-"Microsoft reserved partitions have no filesystem and are excluded from usage "
-"totals."
-
-#: src/window.cr:449
-msgid "Reserved partition · no filesystem"
-msgstr "Reserved partition · no filesystem"
-
-#: src/window.cr:453
-msgid "Mount this filesystem to read its disk usage."
-msgstr "Mount this filesystem to read its disk usage."
-
-#: src/window.cr:466
-msgid "%{size} filesystem size"
-msgstr "%{size} filesystem size"
-
-#: src/window.cr:471
-msgid "Usage unavailable"
-msgstr "Usage unavailable"
-
-#: src/window.cr:481
-msgid "Not mounted"
-msgstr "Not mounted"
-
-#: src/window.cr:483
-msgid "Used by %{devices}"
-msgstr "Used by %{devices}"
-
-#: src/window.cr:485
-msgid "Swap (active)"
-msgstr "Swap (active)"
-
-#: src/window.cr:487
-msgid "Encrypted (locked)"
-msgstr "Encrypted (locked)"
-
-#: src/window.cr:494
-msgid "Microsoft reserved (MSR)"
-msgstr "Microsoft reserved (MSR)"
-
-#: src/window.cr:495
-msgid "Microsoft basic data"
-msgstr "Microsoft basic data"
-
-#: src/window.cr:496
-msgid "Windows recovery"
-msgstr "Windows recovery"
-
-#: src/window.cr:497
-msgid "EFI system partition"
-msgstr "EFI system partition"
-
-#: src/window.cr:510
-msgid "The filesystem does not report disk usage."
-msgstr "The filesystem does not report disk usage."
-
-#: src/window.cr:523
-msgid "Could not read filesystem."
-msgstr "Could not read filesystem."
-
-#: src/window.cr:554
+#: src/DiskView/MainWindow.cs:287
 msgid "Could not open %{app}."
 msgstr "Could not open %{app}."
 
-#: src/window.cr:565 src/window.cr:573
+#: src/DiskView/MainWindow.cs:302 src/DiskView/MainWindow.cs:315
 msgid "Checking for updates…"
 msgstr "Checking for updates…"
 
-#: src/window.cr:597
+#: src/DiskView/MainWindow.cs:347
 msgid "Version %{version} is available"
 msgstr "Version %{version} is available"
 
-#: src/window.cr:598
+#: src/DiskView/MainWindow.cs:348
 msgid "Update…"
 msgstr "Update…"
 
-#: src/window.cr:606
+#: src/DiskView/MainWindow.cs:362
 msgid "Disk View is up to date (%{version})."
 msgstr "Disk View is up to date (%{version})."
 
-#: src/window.cr:611
+#: src/DiskView/MainWindow.cs:368
 msgid "Could not check for updates: %{reason}"
 msgstr "Could not check for updates: %{reason}"
 
-#: src/window.cr:626
+#: src/DiskView/MainWindow.cs:413
+msgid ""
+"Drives, partitions and disk usage at a glance.\n"
+"Built with C#, GTK4 and libadwaita."
+msgstr ""
+"Drives, partitions and disk usage at a glance.\n"
+"Built with C#, GTK4 and libadwaita."
+
+#: src/DiskView/MainWindow.cs:464
+msgid "Reading …"
+msgstr "Reading …"
+
+#: src/DiskView/MainWindow.cs:492
+msgid "System filesystems cannot be unmounted here."
+msgstr "System filesystems cannot be unmounted here."
+
+#: src/DiskView/MainWindow.cs:494
+msgid "No mountable filesystem"
+msgstr "No mountable filesystem"
+
+#: src/DiskView/MainWindow.cs:496
+msgid "Unmount all filesystems"
+msgstr "Unmount all filesystems"
+
+#: src/DiskView/MainWindow.cs:496
+msgid "Mount all filesystems"
+msgstr "Mount all filesystems"
+
+#: src/DiskView/MainWindow.cs:497
+msgid "Unmount filesystem"
+msgstr "Unmount filesystem"
+
+#: src/DiskView/MainWindow.cs:497
+msgid "Mount filesystem"
+msgstr "Mount filesystem"
+
+#: src/DiskView/MainWindow.cs:520
+msgid "Mounting filesystems …"
+msgstr "Mounting filesystems …"
+
+#: src/DiskView/MainWindow.cs:521
+msgid "Unmounting filesystems …"
+msgstr "Unmounting filesystems …"
+
+#: src/DiskView/MainWindow.cs:538
+msgid "Filesystem operation completed"
+msgstr "Filesystem operation completed"
+
+#: src/DiskView/MainWindow.cs:543
+msgid "Filesystem operation failed"
+msgstr "Filesystem operation failed"
+
+#: src/DiskView/MainWindow.cs:544
+msgid ""
+"The following operations failed:\n"
+"%{errors}"
+msgstr ""
+"The following operations failed:\n"
+"%{errors}"
+
+#: src/DiskView/MainWindow.cs:638 src/DiskView/MainWindow.cs:699
+#: src/DiskView/MainWindow.cs:772
+msgid "%{size} total"
+msgstr "%{size} total"
+
+#: src/DiskView/MainWindow.cs:639 src/DiskView/MainWindow.cs:751
+msgid "%{state} · Usage unknown"
+msgstr "%{state} · Usage unknown"
+
+#: src/DiskView/MainWindow.cs:678
+msgid "Not mounted · usage unavailable"
+msgstr "Not mounted · usage unavailable"
+
+#: src/DiskView/MainWindow.cs:679
+msgid "Usage unknown · no measurable filesystems"
+msgstr "Usage unknown · no measurable filesystems"
+
+#: src/DiskView/MainWindow.cs:685 src/DiskView/MainWindow.cs:768
+msgid "%{size} used (%{percent} %%)"
+msgstr "%{size} used (%{percent} %%)"
+
+#: src/DiskView/MainWindow.cs:686
+msgid "At least %{size} used (%{percent} %%)"
+msgstr "At least %{size} used (%{percent} %%)"
+
+#: src/DiskView/MainWindow.cs:687 src/DiskView/MainWindow.cs:769
+msgid "%{size} available"
+msgstr "%{size} available"
+
+#: src/DiskView/MainWindow.cs:690 src/DiskView/MainWindow.cs:777
+msgid "%{size} reserved"
+msgstr "%{size} reserved"
+
+#: src/DiskView/MainWindow.cs:695
+msgid "%{known}/%{total} measured"
+msgstr "%{known}/%{total} measured"
+
+#: src/DiskView/MainWindow.cs:703
+msgid ""
+"Usage is relative to the full drive capacity. Unmounted or multi-device "
+"filesystems are excluded from the total. Unpartitioned space is not "
+"available filesystem space."
+msgstr ""
+"Usage is relative to the full drive capacity. Unmounted or multi-device "
+"filesystems are excluded from the total. Unpartitioned space is not "
+"available filesystem space."
+
+#: src/DiskView/MainWindow.cs:706
+msgid ""
+"Microsoft reserved partitions have no filesystem and are excluded from usage "
+"totals."
+msgstr ""
+"Microsoft reserved partitions have no filesystem and are excluded from usage "
+"totals."
+
+#: src/DiskView/MainWindow.cs:750
+msgid "Reserved partition · no filesystem"
+msgstr "Reserved partition · no filesystem"
+
+#: src/DiskView/MainWindow.cs:754
+msgid "Mount this filesystem to read its disk usage."
+msgstr "Mount this filesystem to read its disk usage."
+
+#: src/DiskView/MainWindow.cs:781
+msgid "%{size} filesystem size"
+msgstr "%{size} filesystem size"
+
+#: src/DiskView/MainWindow.cs:788
+msgid "Usage unavailable"
+msgstr "Usage unavailable"
+
+#: src/DiskView/MainWindow.cs:798 src/DiskView/MainWindow.cs:802
+msgid "Not mounted"
+msgstr "Not mounted"
+
+#: src/DiskView/MainWindow.cs:799
+msgid "Used by %{devices}"
+msgstr "Used by %{devices}"
+
+#: src/DiskView/MainWindow.cs:800
+msgid "Swap (active)"
+msgstr "Swap (active)"
+
+#: src/DiskView/MainWindow.cs:801
+msgid "Encrypted (locked)"
+msgstr "Encrypted (locked)"
+
+#: src/DiskView/MainWindow.cs:807
+msgid "Microsoft reserved (MSR)"
+msgstr "Microsoft reserved (MSR)"
+
+#: src/DiskView/MainWindow.cs:808
+msgid "Microsoft basic data"
+msgstr "Microsoft basic data"
+
+#: src/DiskView/MainWindow.cs:809
+msgid "Windows recovery"
+msgstr "Windows recovery"
+
+#: src/DiskView/MainWindow.cs:810
+msgid "EFI system partition"
+msgstr "EFI system partition"
+
+#: src/DiskView/UpdateDialogs.cs:25
 msgid "Update Available"
 msgstr "Update Available"
 
-#: src/window.cr:642
+#: src/DiskView/UpdateDialogs.cs:42
 msgid "New Version"
 msgstr "New Version"
 
-#: src/window.cr:648
+#: src/DiskView/UpdateDialogs.cs:50
 msgid "Package"
 msgstr "Package"
 
-#: src/window.cr:655
+#: src/DiskView/UpdateDialogs.cs:61
 msgid "What's New"
 msgstr "What's New"
 
-#: src/window.cr:711 src/window.cr:800
+#: src/DiskView/UpdateDialogs.cs:120 src/DiskView/UpdateDialogs.cs:223
 msgid "Later"
 msgstr "Later"
 
-#: src/window.cr:715
+#: src/DiskView/UpdateDialogs.cs:124
 msgid "Download & Install"
 msgstr "Download & Install"
 
-#: src/window.cr:720
+#: src/DiskView/UpdateDialogs.cs:129
 msgid "Restart Now"
 msgstr "Restart Now"
 
-#: src/window.cr:729
+#: src/DiskView/UpdateDialogs.cs:140
 msgid "Cancelling update…"
 msgstr "Cancelling update…"
 
-#: src/window.cr:751 src/window.cr:784
+#: src/DiskView/UpdateDialogs.cs:170 src/DiskView/UpdateDialogs.cs:198
 msgid "Downloading update…"
 msgstr "Downloading update…"
 
-#: src/window.cr:753
+#: src/DiskView/UpdateDialogs.cs:172
 msgid "Cancel"
 msgstr "Cancel"
 
-#: src/window.cr:785
+#: src/DiskView/UpdateDialogs.cs:199
 msgid "Verifying SHA-256 checksum…"
 msgstr "Verifying SHA-256 checksum…"
 
-#: src/window.cr:786
+#: src/DiskView/UpdateDialogs.cs:200
 msgid "Installing update…"
 msgstr "Installing update…"
 
-#: src/window.cr:809
+#: src/DiskView/UpdateDialogs.cs:231
 msgid "Update installed. Restart Disk View to use version %{version}."
 msgstr "Update installed. Restart Disk View to use version %{version}."
 
-#: src/window.cr:818
+#: src/DiskView/UpdateDialogs.cs:241
 msgid "Update failed."
 msgstr "Update failed."
 
-#: src/window.cr:834
+#: src/DiskView/UpdateDialogs.cs:257
 msgid "In-app updates are only available for the AppImage package."
 msgstr "In-app updates are only available for the AppImage package."
 
-#: src/window.cr:844
+#: src/DiskView/UpdateDialogs.cs:267
 msgid "Open Release Page"
 msgstr "Open Release Page"
 
-#: src/window.cr:869
+#: src/DiskView/UpdateDialogs.cs:296
 msgid "Could not open release page."
 msgstr "Could not open release page."
 
-#: src/mount_service.cr:32
-msgid "UDisks2 is unavailable."
-msgstr "UDisks2 is unavailable."
+#: src/DiskView/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "CLI Command"
 
-#: src/mount_service.cr:46
+#: src/DiskView/CliCommandDialog.cs:27
+msgid ""
+"Make the disk-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Make the disk-view command available in your terminal so you can run CLI commands directly without typing flatpak run or the AppImage path."
+
+#: src/DiskView/CliCommandDialog.cs:39
+msgid "Status"
+msgstr "Status"
+
+#: src/DiskView/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Current User"
+
+#: src/DiskView/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "System-Wide"
+
+#: src/DiskView/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Remove"
+
+#: src/DiskView/CliCommandDialog.cs:72 src/DiskView/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Install System-Wide"
+
+#: src/DiskView/CliCommandDialog.cs:76 src/DiskView/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Install for User"
+
+#: src/DiskView/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Installed system-wide (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Installed system-wide, needs update (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Installed for current user (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Installed for current user, needs update (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Managed by another installation"
+
+#: src/DiskView/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Not installed"
+
+#: src/DiskView/CliCommandDialog.cs:113 src/DiskView/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Existing unmanaged file at %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:115 src/DiskView/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Outdated at %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:116 src/DiskView/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Not installed (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Note: %{dir} is not currently in your PATH. Install system-wide or add it to your shell profile."
+
+#: src/DiskView/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Update for User"
+
+#: src/DiskView/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Update System-Wide"
+
+#: src/DiskView/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Authorization was cancelled."
+
+#: src/DiskView/CliCommandDialog.cs:189 src/DiskView/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Could not install CLI command."
+
+#: src/DiskView/CliCommandDialog.cs:191 src/DiskView/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "CLI command installed at %{path}."
+
+#: src/DiskView/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Could not remove CLI command."
+
+#: src/DiskView/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "CLI command removed."
+
+#: src/DiskView.Core/Storage/MountService.cs:72
+msgid "This filesystem cannot be mounted or unmounted here."
+msgstr "This filesystem cannot be mounted or unmounted here."
+
+#: src/DiskView.Core/Storage/MountService.cs:127
 msgid "The filesystem is no longer available."
 msgstr "The filesystem is no longer available."
 
-#: src/mount_service.cr:84
-msgid "This filesystem cannot be mounted or unmounted here."
-msgstr "This filesystem cannot be mounted or unmounted here."
+#: src/DiskView.Core/Storage/MountService.cs:158
+msgid "UDisks2 is unavailable."
+msgstr "UDisks2 is unavailable."
+
+#~ msgid "The filesystem does not report disk usage."
+#~ msgstr "The filesystem does not report disk usage."
+
+#~ msgid "Could not read filesystem."
+#~ msgstr "Could not read filesystem."

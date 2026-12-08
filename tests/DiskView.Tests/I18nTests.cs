@@ -111,6 +111,11 @@ public sealed partial class I18nTests
             ["ja"] = "ドライブとパーティション",
         };
 
+        var cognates = new HashSet<(string Language, string Message)>
+        {
+            ("de", "Status"),
+        };
+
         foreach (var (language, heading) in expectedHeadings)
         {
             WithLanguage(language, locale, () =>
@@ -122,7 +127,7 @@ public sealed partial class I18nTests
                     var expectedPlaceholders = PlaceholderRegex().Matches(message).Select(m => m.Value).OrderBy(v => v, StringComparer.Ordinal).ToArray();
                     var actualPlaceholders = PlaceholderRegex().Matches(translated).Select(m => m.Value).OrderBy(v => v, StringComparer.Ordinal).ToArray();
                     Assert.Equal(expectedPlaceholders, actualPlaceholders);
-                    if (language != "en")
+                    if (language != "en" && !cognates.Contains((language, message)))
                     {
                         Assert.NotEqual(message, translated);
                     }

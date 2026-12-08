@@ -1,3 +1,4 @@
+using DiskView.Core.Cli;
 using DiskView.Core.Models;
 using DiskView.Core.Updater;
 
@@ -14,4 +15,6 @@ public sealed record MainWindowOptions(
     Func<UpdateReleaseInfo, string, CancellationToken, Action<UpdateProgress>, string>? UpdateInstaller = null,
     Func<SoftwareCenterInfo, bool>? SoftwareCenterLauncher = null,
     Func<string, bool>? AppRelauncher = null,
-    bool EnableAutoRefresh = true);
+    bool EnableAutoRefresh = true,
+    CliCommandManager? CliCommandManager = null,
+    bool AutoInstallCliCommand = true);

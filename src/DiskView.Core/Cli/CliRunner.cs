@@ -45,8 +45,12 @@ public static class CliRunner
           --check-update               Check GitHub Releases for a newer Disk View version.
           --self-update                Download, SHA-256 verify, and replace the running AppImage.
           --yes                        Confirm --self-update without interactive prompts.
+          --cli-command                Inspect or manage the 'disk-view' shell command wrapper.
+          --install                    Install or update 'disk-view' in ~/.local/bin (with --cli-command).
+          --system                     Target /usr/local/bin via pkexec (with --cli-command --install).
+          --remove                     Remove managed 'disk-view' wrapper(s) (with --cli-command).
 
-        Disk View does not mount, unmount, or request elevated privileges on the command line.
+        Disk View does not mount, unmount, or request elevated privileges for reports on the command line.
 
         Examples:
           disk-view --summary
@@ -55,6 +59,9 @@ public static class CliRunner
           disk-view --details --units=gib
           disk-view --check-update --format=json
           disk-view --self-update --yes
+          disk-view --cli-command --install
+          disk-view --cli-command --install --system
+          disk-view --cli-command --remove
         """;
 
     public static int Run(
@@ -64,7 +71,8 @@ public static class CliRunner
         Func<Inventory>? inventoryLoader = null,
         Func<Disk, (Usage? Usage, string? Error)>? usageLoader = null,
         Func<UpdateCheckResult>? updateChecker = null,
-        Func<UpdateReleaseInfo, string, Action<UpdateProgress>, string>? updateInstaller = null)
+        Func<UpdateReleaseInfo, string, Action<UpdateProgress>, string>? updateInstaller = null,
+        CliCommandManager? cliCommandManager = null)
     {
         if (args.Count == 1 && args[0] == "--help")
         {
@@ -83,6 +91,10 @@ public static class CliRunner
         SizeUnit? units = null;
         string? updateMode = null;
         var assumeYes = false;
+        var cliCommandMode = false;
+        var cliInstall = false;
+        var cliRemove = false;
+        var cliSystem = false;
 
         foreach (var arg in args)
         {
@@ -108,6 +120,18 @@ public static class CliRunner
                     break;
                 case "--yes":
                     assumeYes = true;
+                    break;
+                case "--cli-command":
+                    cliCommandMode = true;
+                    break;
+                case "--install":
+                    cliInstall = true;
+                    break;
+                case "--remove":
+                    cliRemove = true;
+                    break;
+                case "--system":
+                    cliSystem = true;
                     break;
                 case "--format=text":
                 case "--format=json":
@@ -138,6 +162,48 @@ public static class CliRunner
                             : $"Unknown option or argument: \"{arg}\".";
                     return UsageError(error, message);
             }
+        }
+
+        if (cliCommandMode)
+        {
+            if (report is not null || updateMode is not null)
+            {
+                return UsageError(error, "--cli-command cannot be combined with report or update options.");
+            }
+
+            if (units is not null)
+            {
+                return UsageError(error, "--units cannot be combined with --cli-command.");
+            }
+
+            if (assumeYes)
+            {
+                return UsageError(error, "--yes is only valid with --self-update.");
+            }
+
+            if (cliInstall && cliRemove)
+            {
+                return UsageError(error, "Cannot combine --install and --remove.");
+            }
+
+            if (cliSystem && !cliInstall)
+            {
+                return UsageError(error, "--system requires --install.");
+            }
+
+            return HandleCliCommand(
+                cliInstall,
+                cliRemove,
+                cliSystem,
+                format == "--format=json",
+                output,
+                error,
+                cliCommandManager);
+        }
+
+        if (cliInstall || cliRemove || cliSystem)
+        {
+            return UsageError(error, "--install, --remove, and --system require --cli-command.");
         }
 
         if (updateMode is not null)
@@ -174,7 +240,7 @@ public static class CliRunner
 
         if (report is null)
         {
-            return UsageError(error, "Choose --summary, --details, --check-update, or --self-update.");
+            return UsageError(error, "Choose --summary, --details, --check-update, --self-update, or --cli-command.");
         }
 
         try
@@ -321,6 +387,93 @@ public static class CliRunner
             error.WriteLine($"disk-view: Update failed: {ex.Message}");
             return 1;
         }
+    }
+
+    private static int HandleCliCommand(
+        bool installMode,
+        bool removeMode,
+        bool systemMode,
+        bool jsonMode,
+        TextWriter output,
+        TextWriter error,
+        CliCommandManager? cliCommandManager)
+    {
+        try
+        {
+            var manager = cliCommandManager ?? new CliCommandManager();
+            CliCommandActionResult? actionResult = null;
+            CliCommandStatus status;
+
+            if (installMode)
+            {
+                actionResult = systemMode ? manager.InstallSystem() : manager.InstallUser();
+                status = actionResult.Status;
+            }
+            else if (removeMode)
+            {
+                actionResult = manager.RemoveAll();
+                status = actionResult.Status;
+            }
+            else
+            {
+                status = manager.InspectStatus();
+            }
+
+            if (jsonMode)
+            {
+                var dto = CliCommandManager.ToDto(status, actionResult);
+                output.WriteLine(JsonSerializer.Serialize(dto, DiskViewJsonContext.Default.CliCommandStatusDto));
+                return 0;
+            }
+
+            if (actionResult is not null)
+            {
+                output.WriteLine(actionResult.Message);
+                if (installMode && !systemMode && !status.UserBinInPath)
+                {
+                    output.WriteLine($"Note: {Path.GetDirectoryName(status.UserPath)} is not currently in your PATH.");
+                }
+
+                return 0;
+            }
+
+            output.WriteLine($"Command:  {CliCommandManager.CommandName}");
+            output.WriteLine($"Runtime:  {status.Runtime}");
+            output.WriteLine($"User:     {FormatCliSlot(status.UserPath, status.UserInstalled, status.UserUpToDate, status.UserConflict)}");
+            output.WriteLine($"System:   {FormatCliSlot(status.SystemPath, status.SystemInstalled, status.SystemUpToDate, status.SystemConflict)}");
+            if (!status.UserBinInPath)
+            {
+                output.WriteLine($"PATH:     {Path.GetDirectoryName(status.UserPath)} is not in PATH");
+            }
+
+            return 0;
+        }
+        catch (CliCommandException ex)
+        {
+            var msg = ex.Cancelled ? "Authorization was cancelled." : ex.Message;
+            error.WriteLine($"disk-view: {msg}");
+            return 1;
+        }
+        catch (Exception ex)
+        {
+            error.WriteLine($"disk-view: {ex.Message}");
+            return 1;
+        }
+    }
+
+    private static string FormatCliSlot(string path, bool installed, bool upToDate, bool conflict)
+    {
+        if (conflict)
+        {
+            return $"external file at {path}";
+        }
+
+        if (!installed)
+        {
+            return $"not installed ({path})";
+        }
+
+        return upToDate ? $"installed ({path})" : $"outdated ({path})";
     }
 
     private static int UsageError(TextWriter error, string message)

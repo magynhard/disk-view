@@ -2,54 +2,100 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Disk View 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/magynhard/disk-view/issues\n"
-"POT-Creation-Date: 2026-12-02 17:57+0100\n"
+"POT-Creation-Date: 2026-12-08 06:23+0100\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/window.cr:68 src/window.cr:75
+#: src/DiskView/MainWindow.cs:81 src/DiskView/MainWindow.cs:89
 msgid "Refresh"
 msgstr "Làm mới"
 
-#: src/window.cr:73
+#: src/DiskView/MainWindow.cs:87
 msgid "Main menu"
 msgstr "Trình đơn chính"
 
-#: src/window.cr:77
+#: src/DiskView/MainWindow.cs:90
+msgid "CLI Command…"
+msgstr "Lệnh CLI…"
+
+#: src/DiskView/MainWindow.cs:93
 msgid "Check for Updates"
 msgstr "Kiểm tra cập nhật"
 
-#: src/window.cr:79
+#: src/DiskView/MainWindow.cs:96
 msgid "About Disk View"
 msgstr "Giới thiệu Disk View"
 
-#: src/window.cr:80 src/window.cr:325 src/window.cr:840
+#: src/DiskView/MainWindow.cs:97 src/DiskView/MainWindow.cs:545
+#: src/DiskView/UpdateDialogs.cs:263
 msgid "Close"
 msgstr "Đóng"
 
-#: src/window.cr:91
+#: src/DiskView/MainWindow.cs:109
 msgid "Drives & Partitions"
 msgstr "Ổ đĩa và phân vùng"
 
-#: src/window.cr:97
+#: src/DiskView/MainWindow.cs:116
 msgid "Size units"
 msgstr "Đơn vị dung lượng"
 
-#: src/window.cr:100
+#: src/DiskView/MainWindow.cs:120
 msgid "Gibibytes (GiB)"
 msgstr "Gibibyte (GiB)"
 
-#: src/window.cr:102
+#: src/DiskView/MainWindow.cs:122
 msgid "Gigabytes (GB)"
 msgstr "Gigabyte (GB)"
 
-#: src/window.cr:118
+#: src/DiskView/MainWindow.cs:148
 msgid "Used space · refreshes automatically every 15 seconds"
 msgstr "Dung lượng đã dùng · tự động làm mới sau mỗi 15 giây"
 
-#: src/window.cr:200
+#: src/DiskView/MainWindow.cs:260
+msgid "Other filesystems / Network"
+msgstr "Hệ thống tệp khác / Mạng"
+
+#: src/DiskView/MainWindow.cs:272
+msgid "%{count} drive"
+msgid_plural "%{count} drives"
+msgstr[0] "%{count} ổ đĩa"
+
+#: src/DiskView/MainWindow.cs:271
+msgid "%{drives} · Updated %{time}"
+msgstr "%{drives} · Đã cập nhật lúc %{time}"
+
+#: src/DiskView/MainWindow.cs:277
+msgid "Could not read drives: %{error}"
+msgstr "Không thể đọc ổ đĩa: %{error}"
+
+#: src/DiskView/MainWindow.cs:287
+msgid "Could not open %{app}."
+msgstr "Không thể mở %{app}."
+
+#: src/DiskView/MainWindow.cs:302 src/DiskView/MainWindow.cs:315
+msgid "Checking for updates…"
+msgstr "Đang kiểm tra cập nhật…"
+
+#: src/DiskView/MainWindow.cs:347
+msgid "Version %{version} is available"
+msgstr "Đã có phiên bản %{version}"
+
+#: src/DiskView/MainWindow.cs:348
+msgid "Update…"
+msgstr "Cập nhật…"
+
+#: src/DiskView/MainWindow.cs:362
+msgid "Disk View is up to date (%{version})."
+msgstr "Disk View đã ở phiên bản mới nhất (%{version})."
+
+#: src/DiskView/MainWindow.cs:368
+msgid "Could not check for updates: %{reason}"
+msgstr "Không thể kiểm tra cập nhật: %{reason}"
+
+#: src/DiskView/MainWindow.cs:413
 msgid ""
 "Drives, partitions and disk usage at a glance.\n"
 "Built with C#, GTK4 and libadwaita."
@@ -57,68 +103,51 @@ msgstr ""
 "Tổng quan về ổ đĩa, phân vùng và mức sử dụng đĩa.\n"
 "Được xây dựng bằng C#, GTK4 và libadwaita."
 
-#: src/window.cr:229
-msgid "Other filesystems / Network"
-msgstr "Hệ thống tệp khác / Mạng"
-
-#: src/window.cr:237
-msgid "%{count} drive"
-msgid_plural "%{count} drives"
-msgstr[0] "%{count} ổ đĩa"
-
-#: src/window.cr:237
-msgid "%{drives} · Updated %{time}"
-msgstr "%{drives} · Đã cập nhật lúc %{time}"
-
-#: src/window.cr:239
-msgid "Could not read drives: %{error}"
-msgstr "Không thể đọc ổ đĩa: %{error}"
-
-#: src/window.cr:269
+#: src/DiskView/MainWindow.cs:464
 msgid "Reading …"
 msgstr "Đang đọc …"
 
-#: src/window.cr:296
+#: src/DiskView/MainWindow.cs:492
 msgid "System filesystems cannot be unmounted here."
 msgstr "Không thể bỏ gắn kết hệ thống tệp của hệ thống tại đây."
 
-#: src/window.cr:298
+#: src/DiskView/MainWindow.cs:494
 msgid "No mountable filesystem"
 msgstr "Không có hệ thống tệp có thể gắn kết"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Unmount all filesystems"
 msgstr "Bỏ gắn kết tất cả hệ thống tệp"
 
-#: src/window.cr:300
+#: src/DiskView/MainWindow.cs:496
 msgid "Mount all filesystems"
 msgstr "Gắn kết tất cả hệ thống tệp"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Unmount filesystem"
 msgstr "Bỏ gắn kết hệ thống tệp"
 
-#: src/window.cr:302
+#: src/DiskView/MainWindow.cs:497
 msgid "Mount filesystem"
 msgstr "Gắn kết hệ thống tệp"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:520
 msgid "Mounting filesystems …"
 msgstr "Đang gắn kết hệ thống tệp …"
 
-#: src/window.cr:316
+#: src/DiskView/MainWindow.cs:521
 msgid "Unmounting filesystems …"
 msgstr "Đang bỏ gắn kết hệ thống tệp …"
 
-#: src/window.cr:322
+#: src/DiskView/MainWindow.cs:538
 msgid "Filesystem operation completed"
 msgstr "Đã hoàn tất thao tác với hệ thống tệp"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:543
 msgid "Filesystem operation failed"
 msgstr "Thao tác với hệ thống tệp thất bại"
 
-#: src/window.cr:324
+#: src/DiskView/MainWindow.cs:544
 msgid ""
 "The following operations failed:\n"
 "%{errors}"
@@ -126,43 +155,44 @@ msgstr ""
 "Các thao tác sau đã thất bại:\n"
 "%{errors}"
 
-#: src/window.cr:384 src/window.cr:425 src/window.cr:464
+#: src/DiskView/MainWindow.cs:638 src/DiskView/MainWindow.cs:699
+#: src/DiskView/MainWindow.cs:772
 msgid "%{size} total"
 msgstr "Tổng cộng %{size}"
 
-#: src/window.cr:385 src/window.cr:451
+#: src/DiskView/MainWindow.cs:639 src/DiskView/MainWindow.cs:751
 msgid "%{state} · Usage unknown"
 msgstr "%{state} · Không rõ mức sử dụng"
 
-#: src/window.cr:411
+#: src/DiskView/MainWindow.cs:678
 msgid "Not mounted · usage unavailable"
 msgstr "Chưa gắn kết · không có thông tin sử dụng"
 
-#: src/window.cr:413
+#: src/DiskView/MainWindow.cs:679
 msgid "Usage unknown · no measurable filesystems"
 msgstr "Không rõ mức sử dụng · không có hệ thống tệp đo được"
 
-#: src/window.cr:417 src/window.cr:462
+#: src/DiskView/MainWindow.cs:685 src/DiskView/MainWindow.cs:768
 msgid "%{size} used (%{percent} %%)"
 msgstr "Đã dùng %{size} (%{percent} %%)"
 
-#: src/window.cr:419
+#: src/DiskView/MainWindow.cs:686
 msgid "At least %{size} used (%{percent} %%)"
 msgstr "Đã dùng ít nhất %{size} (%{percent} %%)"
 
-#: src/window.cr:421 src/window.cr:463
+#: src/DiskView/MainWindow.cs:687 src/DiskView/MainWindow.cs:769
 msgid "%{size} available"
 msgstr "Còn trống %{size}"
 
-#: src/window.cr:422 src/window.cr:465
+#: src/DiskView/MainWindow.cs:690 src/DiskView/MainWindow.cs:777
 msgid "%{size} reserved"
 msgstr "Đã dành riêng %{size}"
 
-#: src/window.cr:423
+#: src/DiskView/MainWindow.cs:695
 msgid "%{known}/%{total} measured"
 msgstr "Đã đo %{known}/%{total}"
 
-#: src/window.cr:427
+#: src/DiskView/MainWindow.cs:703
 msgid ""
 "Usage is relative to the full drive capacity. Unmounted or multi-device "
 "filesystems are excluded from the total. Unpartitioned space is not "
@@ -172,7 +202,7 @@ msgstr ""
 "gắn kết hoặc trải trên nhiều thiết bị không được tính vào tổng số. Dung "
 "lượng chưa phân vùng không phải là dung lượng còn trống của hệ thống tệp."
 
-#: src/window.cr:428
+#: src/DiskView/MainWindow.cs:706
 msgid ""
 "Microsoft reserved partitions have no filesystem and are excluded from usage "
 "totals."
@@ -180,162 +210,242 @@ msgstr ""
 "Phân vùng dành riêng của Microsoft không có hệ thống tệp và không được tính "
 "vào tổng mức sử dụng."
 
-#: src/window.cr:449
+#: src/DiskView/MainWindow.cs:750
 msgid "Reserved partition · no filesystem"
 msgstr "Phân vùng dành riêng · không có hệ thống tệp"
 
-#: src/window.cr:453
+#: src/DiskView/MainWindow.cs:754
 msgid "Mount this filesystem to read its disk usage."
 msgstr "Gắn kết hệ thống tệp này để xem mức sử dụng đĩa."
 
-#: src/window.cr:466
+#: src/DiskView/MainWindow.cs:781
 msgid "%{size} filesystem size"
 msgstr "Dung lượng hệ thống tệp: %{size}"
 
-#: src/window.cr:471
+#: src/DiskView/MainWindow.cs:788
 msgid "Usage unavailable"
 msgstr "Không có thông tin sử dụng"
 
-#: src/window.cr:481
+#: src/DiskView/MainWindow.cs:798 src/DiskView/MainWindow.cs:802
 msgid "Not mounted"
 msgstr "Chưa gắn kết"
 
-#: src/window.cr:483
+#: src/DiskView/MainWindow.cs:799
 msgid "Used by %{devices}"
 msgstr "Được sử dụng bởi %{devices}"
 
-#: src/window.cr:485
+#: src/DiskView/MainWindow.cs:800
 msgid "Swap (active)"
 msgstr "Vùng hoán đổi (đang hoạt động)"
 
-#: src/window.cr:487
+#: src/DiskView/MainWindow.cs:801
 msgid "Encrypted (locked)"
 msgstr "Đã mã hóa (đã khóa)"
 
-#: src/window.cr:494
+#: src/DiskView/MainWindow.cs:807
 msgid "Microsoft reserved (MSR)"
 msgstr "Dành riêng cho Microsoft (MSR)"
 
-#: src/window.cr:495
+#: src/DiskView/MainWindow.cs:808
 msgid "Microsoft basic data"
 msgstr "Dữ liệu cơ bản Microsoft"
 
-#: src/window.cr:496
+#: src/DiskView/MainWindow.cs:809
 msgid "Windows recovery"
 msgstr "Khôi phục Windows"
 
-#: src/window.cr:497
+#: src/DiskView/MainWindow.cs:810
 msgid "EFI system partition"
 msgstr "Phân vùng hệ thống EFI"
 
-#: src/window.cr:510
-msgid "The filesystem does not report disk usage."
-msgstr "Hệ thống tệp không cung cấp thông tin sử dụng đĩa."
-
-#: src/window.cr:523
-msgid "Could not read filesystem."
-msgstr "Không thể đọc hệ thống tệp."
-
-#: src/window.cr:554
-msgid "Could not open %{app}."
-msgstr "Không thể mở %{app}."
-
-#: src/window.cr:565 src/window.cr:573
-msgid "Checking for updates…"
-msgstr "Đang kiểm tra cập nhật…"
-
-#: src/window.cr:597
-msgid "Version %{version} is available"
-msgstr "Đã có phiên bản %{version}"
-
-#: src/window.cr:598
-msgid "Update…"
-msgstr "Cập nhật…"
-
-#: src/window.cr:606
-msgid "Disk View is up to date (%{version})."
-msgstr "Disk View đã ở phiên bản mới nhất (%{version})."
-
-#: src/window.cr:611
-msgid "Could not check for updates: %{reason}"
-msgstr "Không thể kiểm tra cập nhật: %{reason}"
-
-#: src/window.cr:626
+#: src/DiskView/UpdateDialogs.cs:25
 msgid "Update Available"
 msgstr "Có bản cập nhật mới"
 
-#: src/window.cr:642
+#: src/DiskView/UpdateDialogs.cs:42
 msgid "New Version"
 msgstr "Phiên bản mới"
 
-#: src/window.cr:648
+#: src/DiskView/UpdateDialogs.cs:50
 msgid "Package"
 msgstr "Gói"
 
-#: src/window.cr:655
+#: src/DiskView/UpdateDialogs.cs:61
 msgid "What's New"
 msgstr "Có gì mới"
 
-#: src/window.cr:711 src/window.cr:800
+#: src/DiskView/UpdateDialogs.cs:120 src/DiskView/UpdateDialogs.cs:223
 msgid "Later"
 msgstr "Để sau"
 
-#: src/window.cr:715
+#: src/DiskView/UpdateDialogs.cs:124
 msgid "Download & Install"
 msgstr "Tải xuống & Cài đặt"
 
-#: src/window.cr:720
+#: src/DiskView/UpdateDialogs.cs:129
 msgid "Restart Now"
 msgstr "Khởi động lại ngay"
 
-#: src/window.cr:729
+#: src/DiskView/UpdateDialogs.cs:140
 msgid "Cancelling update…"
 msgstr "Đang hủy cập nhật…"
 
-#: src/window.cr:751 src/window.cr:784
+#: src/DiskView/UpdateDialogs.cs:170 src/DiskView/UpdateDialogs.cs:198
 msgid "Downloading update…"
 msgstr "Đang tải xuống bản cập nhật…"
 
-#: src/window.cr:753
+#: src/DiskView/UpdateDialogs.cs:172
 msgid "Cancel"
 msgstr "Hủy"
 
-#: src/window.cr:785
+#: src/DiskView/UpdateDialogs.cs:199
 msgid "Verifying SHA-256 checksum…"
 msgstr "Đang xác minh mã kiểm tra SHA-256…"
 
-#: src/window.cr:786
+#: src/DiskView/UpdateDialogs.cs:200
 msgid "Installing update…"
 msgstr "Đang cài đặt bản cập nhật…"
 
-#: src/window.cr:809
+#: src/DiskView/UpdateDialogs.cs:231
 msgid "Update installed. Restart Disk View to use version %{version}."
-msgstr "Đã cài đặt bản cập nhật. Khởi động lại Disk View để sử dụng phiên bản %{version}."
+msgstr ""
+"Đã cài đặt bản cập nhật. Khởi động lại Disk View để sử dụng phiên bản %"
+"{version}."
 
-#: src/window.cr:818
+#: src/DiskView/UpdateDialogs.cs:241
 msgid "Update failed."
 msgstr "Cập nhật thất bại."
 
-#: src/window.cr:834
+#: src/DiskView/UpdateDialogs.cs:257
 msgid "In-app updates are only available for the AppImage package."
 msgstr "Cập nhật trong ứng dụng chỉ khả dụng cho gói AppImage."
 
-#: src/window.cr:844
+#: src/DiskView/UpdateDialogs.cs:267
 msgid "Open Release Page"
 msgstr "Mở trang phát hành"
 
-#: src/window.cr:869
+#: src/DiskView/UpdateDialogs.cs:296
 msgid "Could not open release page."
 msgstr "Không thể mở trang phát hành."
 
-#: src/mount_service.cr:32
-msgid "UDisks2 is unavailable."
-msgstr "UDisks2 không khả dụng."
+#: src/DiskView/CliCommandDialog.cs:15
+msgid "CLI Command"
+msgstr "Lệnh CLI"
 
-#: src/mount_service.cr:46
+#: src/DiskView/CliCommandDialog.cs:27
+msgid ""
+"Make the disk-view command available in your terminal so you can run CLI "
+"commands directly without typing flatpak run or the AppImage path."
+msgstr "Thiết lập lệnh disk-view trong terminal để bạn có thể chạy trực tiếp các lệnh CLI mà không cần gõ flatpak run hay đường dẫn AppImage."
+
+#: src/DiskView/CliCommandDialog.cs:39
+msgid "Status"
+msgstr "Trạng thái"
+
+#: src/DiskView/CliCommandDialog.cs:44
+msgid "Current User"
+msgstr "Người dùng hiện tại"
+
+#: src/DiskView/CliCommandDialog.cs:49
+msgid "System-Wide"
+msgstr "Toàn hệ thống"
+
+#: src/DiskView/CliCommandDialog.cs:67
+msgid "Remove"
+msgstr "Xóa"
+
+#: src/DiskView/CliCommandDialog.cs:72 src/DiskView/CliCommandDialog.cs:135
+msgid "Install System-Wide"
+msgstr "Cài cho toàn hệ thống"
+
+#: src/DiskView/CliCommandDialog.cs:76 src/DiskView/CliCommandDialog.cs:134
+msgid "Install for User"
+msgstr "Cài cho người dùng"
+
+#: src/DiskView/CliCommandDialog.cs:94
+msgid "Installed system-wide (%{path})"
+msgstr "Đã cài cho toàn hệ thống (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:95
+msgid "Installed system-wide, needs update (%{path})"
+msgstr "Đã cài cho toàn hệ thống, cần cập nhật (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:100
+msgid "Installed for current user (%{path})"
+msgstr "Đã cài cho người dùng hiện tại (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:101
+msgid "Installed for current user, needs update (%{path})"
+msgstr "Đã cài cho người dùng hiện tại, cần cập nhật (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:105
+msgid "Managed by another installation"
+msgstr "Được quản lý bởi bản cài đặt khác"
+
+#: src/DiskView/CliCommandDialog.cs:109
+msgid "Not installed"
+msgstr "Chưa cài đặt"
+
+#: src/DiskView/CliCommandDialog.cs:113 src/DiskView/CliCommandDialog.cs:119
+msgid "Existing unmanaged file at %{path}"
+msgstr "Đã có tệp không được quản lý tại %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:115 src/DiskView/CliCommandDialog.cs:121
+msgid "Outdated at %{path}"
+msgstr "Đã cũ tại %{path}"
+
+#: src/DiskView/CliCommandDialog.cs:116 src/DiskView/CliCommandDialog.cs:122
+msgid "Not installed (%{path})"
+msgstr "Chưa cài đặt (%{path})"
+
+#: src/DiskView/CliCommandDialog.cs:126
+msgid ""
+"Note: %{dir} is not currently in your PATH. Install system-wide or add it to "
+"your shell profile."
+msgstr "Lưu ý: %{dir} hiện không có trong PATH của bạn. Hãy cài cho toàn hệ thống hoặc thêm vào cấu hình shell."
+
+#: src/DiskView/CliCommandDialog.cs:134
+msgid "Update for User"
+msgstr "Cập nhật cho người dùng"
+
+#: src/DiskView/CliCommandDialog.cs:135
+msgid "Update System-Wide"
+msgstr "Cập nhật cho toàn hệ thống"
+
+#: src/DiskView/CliCommandDialog.cs:157
+msgid "Authorization was cancelled."
+msgstr "Đã hủy xác thực."
+
+#: src/DiskView/CliCommandDialog.cs:189 src/DiskView/CliCommandDialog.cs:194
+msgid "Could not install CLI command."
+msgstr "Không thể cài đặt lệnh CLI."
+
+#: src/DiskView/CliCommandDialog.cs:191 src/DiskView/CliCommandDialog.cs:196
+msgid "CLI command installed at %{path}."
+msgstr "Đã cài đặt lệnh CLI tại %{path}."
+
+#: src/DiskView/CliCommandDialog.cs:199
+msgid "Could not remove CLI command."
+msgstr "Không thể gỡ bỏ lệnh CLI."
+
+#: src/DiskView/CliCommandDialog.cs:201
+msgid "CLI command removed."
+msgstr "Đã gỡ bỏ lệnh CLI."
+
+#: src/DiskView.Core/Storage/MountService.cs:72
+msgid "This filesystem cannot be mounted or unmounted here."
+msgstr "Không thể gắn kết hoặc bỏ gắn kết hệ thống tệp này tại đây."
+
+#: src/DiskView.Core/Storage/MountService.cs:127
 msgid "The filesystem is no longer available."
 msgstr "Hệ thống tệp không còn khả dụng."
 
-#: src/mount_service.cr:84
-msgid "This filesystem cannot be mounted or unmounted here."
-msgstr "Không thể gắn kết hoặc bỏ gắn kết hệ thống tệp này tại đây."
+#: src/DiskView.Core/Storage/MountService.cs:158
+msgid "UDisks2 is unavailable."
+msgstr "UDisks2 không khả dụng."
+
+#~ msgid "The filesystem does not report disk usage."
+#~ msgstr "Hệ thống tệp không cung cấp thông tin sử dụng đĩa."
+
+#~ msgid "Could not read filesystem."
+#~ msgstr "Không thể đọc hệ thống tệp."
